@@ -1,0 +1,1471 @@
+Emp ID,Attrition,Business Travel,Department,Experience,Designation,Job Satisfaction,Monthly Income,Performance Rating,Trainig session,Work Life Balance,Tenure,Overtime Per Month,Year
+1.0,Yes,Travel_Rarely,Sales,1-3 yrs,Sales Executive,Very High,5993,Low,0.0,Bad,6.0,6.0,2009.0
+2.0,No,Travel_Frequently,Research & Development,1-3 yrs,Research Scientist,Medium,5130,High,3.0,Better,10.0,8.0,2005.0
+4.0,Yes,Travel_Rarely,Research & Development,5+ yrs,Laboratory Technician,High,2090,Medium,3.0,Better,0.0,10.0,2010.0
+5.0,No,Travel_Frequently,Research & Development,0-1 yrs,Research Scientist,High,2909,Medium,3.0,Better,8.0,9.0,2011.0
+7.0,No,Travel_Rarely,Research & Development,5+ yrs,Laboratory Technician,Medium,3468,High,3.0,Better,2.0,2.0,2015.0
+8.0,No,Travel_Frequently,Research & Development,5+ yrs,Laboratory Technician,Very High,3068,High,2.0,Good,7.0,2.0,2009.0
+10.0,No,Travel_Rarely,Research & Development,0-1 yrs,Laboratory Technician,Low,2670,Low,3.0,Good,1.0,3.0,2006.0
+11.0,No,Travel_Rarely,Research & Development,5+ yrs,Laboratory Technician,High,2693,Medium,2.0,Better,1.0,9.0,2008.0
+12.0,No,Travel_Frequently,Research & Development,1-3 yrs,Manufacturing Director,High,9526,Medium,2.0,Better,9.0,2.0,2005.0
+13.0,No,Travel_Rarely,Research & Development,1-3 yrs,Healthcare Representative,High,5237,High,3.0,Good,7.0,5.0,2018.0
+14.0,No,Travel_Rarely,Research & Development,5+ yrs,Laboratory Technician,Medium,2426,High,5.0,Better,5.0,7.0,2011.0
+15.0,No,Travel_Rarely,Research & Development,5+ yrs,Laboratory Technician,High,4193,High,3.0,Better,9.0,10.0,2015.0
+16.0,No,Travel_Rarely,Research & Development,1-3 yrs,Research Scientist,High,2911,Low,1.0,Good,5.0,3.0,2007.0
+18.0,No,Travel_Rarely,Research & Development,1-3 yrs,Laboratory Technician,Very High,2661,Low,2.0,Better,2.0,10.0,2009.0
+19.0,Yes,Travel_Rarely,Research & Development,5+ yrs,Laboratory Technician,High,2028,Low,4.0,Better,4.0,10.0,2015.0
+20.0,No,Travel_Rarely,Research & Development,1-3 yrs,Manufacturing Director,Low,9980,Low,1.0,Better,10.0,6.0,2007.0
+21.0,No,Travel_Rarely,Research & Development,0-1 yrs,Research Scientist,Medium,3298,Low,5.0,Good,6.0,4.0,2022.0
+22.0,No,Non-Travel,Research & Development,5+ yrs,Laboratory Technician,Very High,2935,Low,2.0,Good,1.0,8.0,2009.0
+23.0,No,Travel_Rarely,Sales,5+ yrs,Manager,Very High,15427,High,3.0,Better,25.0,8.0,2015.0
+24.0,No,Travel_Rarely,Research & Development,0-1 yrs,Research Scientist,Very High,3944,Low,3.0,Better,3.0,2.0,2021.0
+26.0,No,Non-Travel,Research & Development,0-1 yrs,Manufacturing Director,High,4011,Low,5.0,Good,4.0,9.0,2009.0
+27.0,Yes,Travel_Rarely,Sales,0-1 yrs,Sales Representative,Low,3407,High,4.0,Better,5.0,2.0,2026.0
+28.0,No,Travel_Rarely,Research & Development,0-1 yrs,Research Director,Medium,11994,High,4.0,Better,12.0,2.0,2010.0
+30.0,No,Travel_Rarely,Research & Development,1-3 yrs,Research Scientist,Very High,1232,Low,6.0,Better,0.0,8.0,2012.0
+31.0,Yes,Travel_Rarely,Research & Development,0-1 yrs,Research Scientist,Low,2960,Medium,2.0,Better,4.0,6.0,2025.0
+32.0,No,Travel_Rarely,Research & Development,0-1 yrs,Manager,High,19094,High,3.0,Good,14.0,3.0,2012.0
+33.0,Yes,Travel_Frequently,Research & Development,5+ yrs,Research Scientist,Low,3919,High,5.0,Better,10.0,8.0,2026.0
+35.0,No,Travel_Rarely,Sales,0-1 yrs,Sales Executive,Medium,6825,Medium,2.0,Better,9.0,2.0,2016.0
+36.0,No,Travel_Rarely,Research & Development,1-3 yrs,Healthcare Representative,Very High,10248,High,4.0,Better,22.0,7.0,2005.0
+38.0,No,Travel_Rarely,Sales,5+ yrs,Manager,Low,18947,High,2.0,Good,2.0,7.0,2020.0
+39.0,No,Travel_Rarely,Research & Development,0-1 yrs,Laboratory Technician,Very High,2496,Low,3.0,Better,1.0,2.0,2015.0
+40.0,No,Travel_Rarely,Research & Development,0-1 yrs,Healthcare Representative,Very High,6465,Low,5.0,Best,4.0,9.0,2026.0
+41.0,No,Travel_Rarely,Research & Development,5+ yrs,Laboratory Technician,High,2206,Low,5.0,Better,10.0,4.0,2005.0
+42.0,Yes,Travel_Rarely,Sales,5+ yrs,Sales Representative,Very High,2086,Low,6.0,Best,1.0,1.0,2005.0
+45.0,Yes,Travel_Rarely,Research & Development,1-3 yrs,Research Scientist,Very High,2293,Low,2.0,Good,2.0,1.0,2005.0
+46.0,No,Travel_Rarely,Research & Development,1-3 yrs,Research Scientist,High,2645,Medium,3.0,Good,5.0,4.0,2007.0
+47.0,Yes,Travel_Rarely,Sales,5+ yrs,Sales Representative,High,2683,Medium,2.0,Better,3.0,2.0,2007.0
+49.0,No,Travel_Rarely,Sales,5+ yrs,Sales Representative,Very High,2014,High,3.0,Better,2.0,2.0,2009.0
+51.0,No,Travel_Rarely,Research & Development,1-3 yrs,Research Scientist,Low,3419,Medium,3.0,Best,1.0,6.0,2026.0
+52.0,No,Travel_Frequently,Sales,5+ yrs,Sales Executive,Low,5376,Medium,3.0,Better,5.0,4.0,2015.0
+53.0,No,Travel_Rarely,Research & Development,1-3 yrs,Laboratory Technician,Very High,1951,Medium,3.0,Better,1.0,10.0,2008.0
+54.0,No,Travel_Rarely,Research & Development,1-3 yrs,Laboratory Technician,Low,2341,Low,6.0,Better,1.0,7.0,2008.0
+55.0,Yes,Travel_Rarely,Research & Development,1-3 yrs,Laboratory Technician,High,2293,Medium,2.0,Good,1.0,6.0,2013.0
+56.0,No,Travel_Frequently,Sales,1-3 yrs,Sales Executive,High,8726,Medium,0.0,Better,9.0,8.0,2026.0
+57.0,No,Travel_Frequently,Research & Development,5+ yrs,Laboratory Technician,Very High,4011,Medium,2.0,Better,12.0,10.0,2009.0
+58.0,Yes,Travel_Rarely,Research & Development,5+ yrs,Research Director,High,19545,Medium,0.0,Better,22.0,10.0,2007.0
+60.0,No,Non-Travel,Sales,0-1 yrs,Sales Executive,High,4568,Low,2.0,Better,9.0,5.0,2014.0
+61.0,No,Travel_Rarely,Research & Development,1-3 yrs,Research Scientist,Medium,3022,Low,1.0,Better,1.0,6.0,2023.0
+62.0,No,Travel_Frequently,Sales,0-1 yrs,Sales Executive,Very High,5772,Low,4.0,Better,9.0,2.0,2012.0
+63.0,No,Travel_Rarely,Research & Development,1-3 yrs,Laboratory Technician,Very High,2269,Medium,2.0,Better,1.0,7.0,2007.0
+64.0,Yes,Travel_Rarely,Research & Development,1-3 yrs,Laboratory Technician,High,5381,Low,2.0,Better,1.0,2.0,2026.0
+65.0,Yes,Travel_Rarely,Research & Development,0-1 yrs,Laboratory Technician,High,3441,High,3.0,Good,2.0,8.0,2011.0
+68.0,No,Travel_Rarely,Sales,0-1 yrs,Sales Executive,Low,5454,Low,2.0,Good,4.0,9.0,2018.0
+70.0,No,Non-Travel,Research & Development,1-3 yrs,Healthcare Representative,Low,9884,Medium,3.0,Better,4.0,6.0,2010.0
+72.0,No,Travel_Rarely,Sales,0-1 yrs,Sales Executive,Very High,4157,High,2.0,Good,2.0,5.0,2005.0
+73.0,No,Travel_Frequently,Research & Development,1-3 yrs,Research Director,Very High,13458,Low,1.0,Better,15.0,10.0,2005.0
+74.0,No,Travel_Frequently,Sales,5+ yrs,Sales Executive,Low,9069,High,3.0,Good,9.0,9.0,2023.0
+75.0,No,Travel_Rarely,Research & Development,0-1 yrs,Laboratory Technician,Low,4014,Medium,3.0,Better,2.0,6.0,2007.0
+76.0,No,Travel_Rarely,Research & Development,1-3 yrs,Laboratory Technician,Very High,5915,High,3.0,Good,7.0,10.0,2018.0
+77.0,No,Travel_Rarely,Research & Development,1-3 yrs,Manufacturing Director,High,5993,High,2.0,Best,7.0,4.0,2005.0
+78.0,No,Travel_Rarely,Research & Development,5+ yrs,Manufacturing Director,Very High,6162,High,3.0,Better,9.0,9.0,2011.0
+79.0,No,Travel_Frequently,Research & Development,1-3 yrs,Laboratory Technician,Very High,2406,Medium,2.0,Better,10.0,2.0,2018.0
+80.0,No,Travel_Rarely,Research & Development,0-1 yrs,Research Director,High,18740,High,2.0,Good,27.0,3.0,2012.0
+81.0,No,Travel_Rarely,Sales,0-1 yrs,Sales Executive,Low,7637,Medium,3.0,Good,21.0,7.0,2015.0
+83.0,No,Travel_Rarely,Research & Development,0-1 yrs,Healthcare Representative,High,10096,High,2.0,Better,17.0,1.0,2019.0
+84.0,No,Travel_Rarely,Research & Development,0-1 yrs,Manager,High,14756,Low,2.0,Better,5.0,8.0,2005.0
+85.0,No,Travel_Frequently,Research & Development,1-3 yrs,Manufacturing Director,Medium,6499,Low,3.0,Better,6.0,9.0,2012.0
+86.0,No,Travel_Rarely,Research & Development,0-1 yrs,Research Scientist,Low,9724,Medium,2.0,Better,1.0,6.0,2020.0
+88.0,No,Travel_Frequently,Research & Development,5+ yrs,Research Scientist,Low,2194,Low,2.0,Good,3.0,3.0,2018.0
+90.0,Yes,Travel_Rarely,Research & Development,5+ yrs,Research Scientist,High,3388,High,0.0,Good,1.0,6.0,2017.0
+91.0,No,Travel_Frequently,Sales,1-3 yrs,Sales Executive,High,5473,Medium,2.0,Good,4.0,1.0,2005.0
+94.0,No,Travel_Rarely,Research & Development,0-1 yrs,Research Scientist,Medium,2703,Medium,3.0,Better,5.0,3.0,2015.0
+95.0,No,Travel_Rarely,Research & Development,5+ yrs,Research Scientist,Medium,2501,Medium,4.0,Better,1.0,9.0,2008.0
+96.0,No,Travel_Rarely,Research & Development,1-3 yrs,Research Scientist,Medium,6220,High,3.0,Better,10.0,2.0,2017.0
+97.0,No,Travel_Rarely,Research & Development,0-1 yrs,Laboratory Technician,Very High,3038,High,3.0,Better,1.0,4.0,2012.0
+98.0,No,Travel_Rarely,Research & Development,0-1 yrs,Manufacturing Director,Very High,4424,Low,2.0,Better,11.0,10.0,2024.0
+100.0,No,Travel_Rarely,Sales,1-3 yrs,Sales Executive,Low,4312,Low,2.0,Better,15.0,5.0,2008.0
+101.0,No,Travel_Rarely,Research & Development,1-3 yrs,Research Director,Low,13245,Low,3.0,Best,0.0,7.0,2008.0
+102.0,No,Travel_Rarely,Research & Development,0-1 yrs,Research Director,High,13664,High,3.0,Best,5.0,2.0,2021.0
+103.0,No,Travel_Rarely,Human Resources,5+ yrs,Human Resources,Medium,5021,Medium,2.0,Better,4.0,9.0,2024.0
+104.0,No,Travel_Rarely,Research & Development,0-1 yrs,Laboratory Technician,Very High,5126,Medium,1.0,Good,10.0,8.0,2022.0
+105.0,No,Travel_Rarely,Research & Development,1-3 yrs,Research Scientist,High,2859,Medium,3.0,Better,6.0,6.0,2025.0
+106.0,No,Travel_Rarely,Sales,0-1 yrs,Sales Executive,Very High,10239,Low,4.0,Better,1.0,10.0,2015.0
+107.0,No,Non-Travel,Research & Development,0-1 yrs,Research Scientist,Very High,5329,Low,3.0,Better,13.0,10.0,2005.0
+110.0,No,Travel_Rarely,Research & Development,5+ yrs,Manufacturing Director,Medium,4325,Low,2.0,Better,5.0,5.0,2011.0
+112.0,No,Travel_Rarely,Research & Development,1-3 yrs,Manufacturing Director,Very High,7260,Low,3.0,Good,6.0,7.0,2013.0
+113.0,No,Travel_Rarely,Sales,1-3 yrs,Sales Representative,Low,2322,Medium,3.0,Better,0.0,7.0,2019.0
+116.0,No,Travel_Rarely,Research & Development,0-1 yrs,Laboratory Technician,Very High,2075,High,4.0,Better,4.0,4.0,2005.0
+117.0,No,Travel_Rarely,Research & Development,5+ yrs,Healthcare Representative,Very High,4152,Low,3.0,Better,11.0,6.0,2026.0
+118.0,Yes,Travel_Rarely,Sales,5+ yrs,Sales Executive,Very High,9619,Medium,3.0,Better,9.0,5.0,2007.0
+119.0,No,Travel_Frequently,Research & Development,1-3 yrs,Healthcare Representative,Medium,13503,Low,3.0,Good,22.0,4.0,2024.0
+120.0,No,Travel_Rarely,Sales,5+ yrs,Sales Executive,Very High,5441,Medium,2.0,Bad,10.0,10.0,2015.0
+121.0,No,Travel_Rarely,Sales,5+ yrs,Sales Executive,Medium,5209,Low,4.0,Good,11.0,2.0,2008.0
+124.0,No,Travel_Frequently,Research & Development,5+ yrs,Healthcare Representative,Low,10673,Medium,5.0,Good,10.0,3.0,2017.0
+125.0,No,Travel_Rarely,Sales,0-1 yrs,Sales Executive,High,5010,High,0.0,Better,11.0,4.0,2018.0
+126.0,No,Travel_Rarely,Research & Development,1-3 yrs,Research Director,High,13549,Medium,5.0,Bad,4.0,2.0,2005.0
+128.0,No,Travel_Rarely,Sales,1-3 yrs,Sales Executive,High,4999,Medium,2.0,Good,3.0,6.0,2021.0
+129.0,No,Non-Travel,Sales,1-3 yrs,Sales Executive,High,4221,High,3.0,Best,5.0,3.0,2017.0
+131.0,No,Travel_Rarely,Sales,5+ yrs,Sales Executive,High,13872,High,1.0,Good,37.0,2.0,2012.0
+132.0,No,Non-Travel,Research & Development,1-3 yrs,Laboratory Technician,Medium,2042,Low,3.0,Best,3.0,6.0,2026.0
+133.0,Yes,Travel_Rarely,Human Resources,1-3 yrs,Human Resources,Low,2073,Medium,3.0,Better,3.0,6.0,2014.0
+134.0,No,Travel_Rarely,Research & Development,1-3 yrs,Research Scientist,Low,2956,Medium,2.0,Better,1.0,8.0,2018.0
+137.0,Yes,Travel_Frequently,Research & Development,1-3 yrs,Laboratory Technician,Very High,2926,Low,5.0,Better,1.0,4.0,2005.0
+138.0,No,Travel_Rarely,Research & Development,1-3 yrs,Research Scientist,High,4809,Medium,3.0,Better,16.0,4.0,2006.0
+139.0,No,Non-Travel,Research & Development,0-1 yrs,Healthcare Representative,Very High,5163,Low,2.0,Best,1.0,4.0,2024.0
+140.0,No,Non-Travel,Human Resources,1-3 yrs,Manager,Very High,18844,Medium,3.0,Better,3.0,7.0,2013.0
+141.0,No,Travel_Frequently,Research & Development,1-3 yrs,Research Director,Medium,18172,High,1.0,Good,8.0,3.0,2005.0
+142.0,Yes,Travel_Rarely,Sales,0-1 yrs,Sales Executive,High,5744,High,1.0,Better,6.0,3.0,2005.0
+143.0,No,Travel_Rarely,Research & Development,5+ yrs,Research Scientist,Very High,2889,Low,2.0,Better,2.0,1.0,2006.0
+144.0,No,Travel_Rarely,Research & Development,1-3 yrs,Laboratory Technician,Very High,2871,High,5.0,Better,0.0,8.0,2014.0
+145.0,No,Travel_Frequently,Research & Development,1-3 yrs,Healthcare Representative,Low,7484,High,1.0,Good,13.0,5.0,2016.0
+147.0,Yes,Travel_Frequently,Research & Development,5+ yrs,Laboratory Technician,High,6074,High,3.0,Better,9.0,6.0,2016.0
+148.0,No,Non-Travel,Human Resources,0-1 yrs,Manager,Very High,17328,Low,3.0,Better,5.0,7.0,2009.0
+150.0,No,Travel_Rarely,Research & Development,5+ yrs,Laboratory Technician,High,2774,Medium,2.0,Better,5.0,7.0,2021.0
+151.0,No,Travel_Rarely,Research & Development,5+ yrs,Research Scientist,Medium,4505,Low,3.0,Better,1.0,3.0,2026.0
+152.0,No,Travel_Rarely,Sales,0-1 yrs,Sales Executive,Very High,7428,Medium,3.0,Better,5.0,4.0,2024.0
+153.0,No,Travel_Rarely,Research & Development,1-3 yrs,Manager,Low,11631,Low,6.0,Better,11.0,9.0,2014.0
+154.0,No,Travel_Frequently,Sales,0-1 yrs,Sales Executive,Very High,9738,Medium,6.0,Better,9.0,3.0,2015.0
+155.0,No,Travel_Rarely,Research & Development,0-1 yrs,Laboratory Technician,Very High,2835,Medium,2.0,Better,1.0,1.0,2014.0
+158.0,No,Travel_Frequently,Sales,0-1 yrs,Manager,Very High,16959,Low,3.0,Best,25.0,5.0,2026.0
+159.0,No,Travel_Frequently,Research & Development,5+ yrs,Research Scientist,High,2613,Medium,2.0,Good,10.0,9.0,2018.0
+160.0,No,Non-Travel,Sales,0-1 yrs,Sales Executive,Medium,6146,High,2.0,Best,7.0,3.0,2007.0
+161.0,Yes,Travel_Rarely,Research & Development,0-1 yrs,Research Scientist,Medium,4963,High,2.0,Better,5.0,7.0,2014.0
+162.0,No,Travel_Rarely,Research & Development,1-3 yrs,Research Director,High,19537,Medium,5.0,Better,20.0,8.0,2023.0
+163.0,Yes,Travel_Rarely,Sales,5+ yrs,Sales Executive,High,6172,Medium,3.0,Good,7.0,2.0,2026.0
+164.0,No,Travel_Rarely,Research & Development,5+ yrs,Research Scientist,Medium,2368,Low,3.0,Good,5.0,10.0,2024.0
+165.0,Yes,Travel_Rarely,Research & Development,1-3 yrs,Healthcare Representative,Very High,10312,Medium,3.0,Good,40.0,3.0,2019.0
+167.0,Yes,Travel_Rarely,Sales,5+ yrs,Sales Representative,High,1675,Medium,2.0,Good,0.0,8.0,2019.0
+169.0,No,Travel_Rarely,Research & Development,0-1 yrs,Laboratory Technician,Very High,2523,Low,2.0,Better,2.0,4.0,2008.0
+170.0,No,Travel_Rarely,Research & Development,1-3 yrs,Manufacturing Director,Low,6567,Medium,2.0,Good,15.0,2.0,2015.0
+171.0,No,Travel_Frequently,Research & Development,5+ yrs,Research Scientist,High,4739,High,2.0,Better,3.0,3.0,2023.0
+174.0,No,Travel_Frequently,Sales,0-1 yrs,Sales Executive,Very High,9208,Low,3.0,Better,2.0,2.0,2018.0
+175.0,Yes,Travel_Rarely,Sales,1-3 yrs,Sales Executive,High,4559,Low,2.0,Better,2.0,7.0,2022.0
+176.0,No,Travel_Rarely,Sales,1-3 yrs,Sales Executive,High,8189,High,2.0,Better,9.0,6.0,2011.0
+177.0,No,Travel_Rarely,Human Resources,0-1 yrs,Human Resources,High,2942,High,3.0,Better,8.0,3.0,2023.0
+178.0,No,Travel_Rarely,Research & Development,1-3 yrs,Manufacturing Director,Medium,4941,Low,0.0,Better,3.0,4.0,2015.0
+179.0,Yes,Travel_Frequently,Research & Development,1-3 yrs,Manufacturing Director,Very High,10650,Low,2.0,Better,4.0,4.0,2005.0
+182.0,No,Travel_Rarely,Sales,1-3 yrs,Sales Executive,High,5902,Medium,1.0,Best,15.0,5.0,2010.0
+183.0,No,Travel_Rarely,Sales,0-1 yrs,Sales Executive,High,8639,High,3.0,Better,2.0,3.0,2023.0
+184.0,No,Travel_Rarely,Human Resources,1-3 yrs,Human Resources,Very High,6347,High,2.0,Bad,11.0,8.0,2009.0
+190.0,Yes,Travel_Rarely,Research & Development,5+ yrs,Laboratory Technician,Low,4200,Medium,2.0,Best,5.0,9.0,2015.0
+192.0,No,Travel_Rarely,Research & Development,1-3 yrs,Research Scientist,Very High,3452,High,2.0,Good,6.0,1.0,2018.0
+193.0,No,Travel_Rarely,Research & Development,5+ yrs,Research Scientist,High,4317,Low,2.0,Better,3.0,6.0,2021.0
+194.0,No,Travel_Rarely,Research & Development,5+ yrs,Research Scientist,High,2632,High,4.0,Good,5.0,5.0,2016.0
+195.0,No,Travel_Frequently,Sales,0-1 yrs,Sales Executive,Very High,4668,Medium,2.0,Best,8.0,3.0,2019.0
+197.0,No,Travel_Rarely,Research & Development,1-3 yrs,Research Scientist,Low,3204,Medium,3.0,Better,3.0,3.0,2007.0
+198.0,No,Travel_Rarely,Research & Development,0-1 yrs,Laboratory Technician,Very High,2720,Low,3.0,Better,5.0,2.0,2011.0
+199.0,No,Travel_Frequently,Research & Development,0-1 yrs,Manager,Low,17181,Low,2.0,Good,7.0,10.0,2019.0
+200.0,No,Travel_Rarely,Research & Development,0-1 yrs,Laboratory Technician,Low,2238,Medium,2.0,Better,5.0,4.0,2026.0
+201.0,No,Travel_Rarely,Research & Development,5+ yrs,Laboratory Technician,Medium,1483,Medium,3.0,Better,1.0,9.0,2011.0
+202.0,No,Travel_Frequently,Research & Development,5+ yrs,Research Scientist,Medium,5605,High,2.0,Better,20.0,7.0,2010.0
+204.0,No,Travel_Rarely,Sales,1-3 yrs,Sales Executive,Medium,7295,Low,3.0,Better,10.0,7.0,2007.0
+205.0,No,Travel_Rarely,Sales,5+ yrs,Sales Representative,High,2306,High,3.0,Bad,7.0,8.0,2017.0
+206.0,No,Travel_Rarely,Research & Development,0-1 yrs,Laboratory Technician,Medium,2348,High,2.0,Bad,17.0,5.0,2010.0
+207.0,No,Travel_Frequently,Sales,0-1 yrs,Sales Executive,Very High,8998,Medium,2.0,Better,9.0,10.0,2020.0
+208.0,No,Non-Travel,Research & Development,1-3 yrs,Manufacturing Director,High,4319,High,1.0,Better,10.0,3.0,2017.0
+211.0,No,Travel_Rarely,Research & Development,0-1 yrs,Manufacturing Director,High,6132,Low,2.0,Better,1.0,6.0,2018.0
+214.0,No,Travel_Rarely,Research & Development,0-1 yrs,Research Scientist,Medium,3346,Low,3.0,Good,1.0,6.0,2009.0
+215.0,No,Travel_Rarely,Sales,0-1 yrs,Sales Executive,Very High,10855,Low,2.0,Good,12.0,6.0,2017.0
+216.0,No,Travel_Frequently,Sales,5+ yrs,Sales Representative,High,2231,Low,3.0,Better,4.0,2.0,2005.0
+217.0,No,Travel_Rarely,Research & Development,0-1 yrs,Research Scientist,Very High,2323,Low,6.0,Better,2.0,7.0,2023.0
+218.0,No,Non-Travel,Research & Development,5+ yrs,Research Scientist,Medium,2024,High,1.0,Bad,2.0,10.0,2019.0
+221.0,No,Travel_Rarely,Research & Development,5+ yrs,Research Scientist,Very High,2713,Medium,2.0,Bad,5.0,7.0,2015.0
+223.0,No,Travel_Rarely,Research & Development,1-3 yrs,Healthcare Representative,Very High,9439,High,2.0,Bad,5.0,4.0,2011.0
+224.0,No,Non-Travel,Research & Development,5+ yrs,Research Scientist,High,2566,Medium,2.0,Good,1.0,3.0,2022.0
+226.0,No,Travel_Rarely,Research & Development,0-1 yrs,Manager,Medium,19926,High,5.0,Better,5.0,7.0,2016.0
+227.0,No,Travel_Rarely,Research & Development,1-3 yrs,Research Scientist,High,2451,Low,2.0,Better,9.0,1.0,2012.0
+228.0,No,Travel_Rarely,Sales,0-1 yrs,Sales Executive,Very High,9419,High,2.0,Better,10.0,4.0,2023.0
+230.0,No,Travel_Rarely,Sales,0-1 yrs,Sales Executive,Very High,8686,High,2.0,Best,8.0,10.0,2009.0
+231.0,No,Travel_Rarely,Research & Development,1-3 yrs,Research Scientist,High,3038,High,2.0,Better,5.0,10.0,2013.0
+233.0,No,Travel_Rarely,Research & Development,5+ yrs,Research Scientist,Medium,3058,Low,3.0,Good,5.0,2.0,2009.0
+235.0,Yes,Travel_Frequently,Sales,1-3 yrs,Sales Representative,Low,2325,Medium,5.0,Best,0.0,9.0,2011.0
+238.0,No,Travel_Frequently,Research & Development,5+ yrs,Laboratory Technician,Medium,2088,Low,3.0,Good,8.0,10.0,2026.0
+239.0,No,Non-Travel,Research & Development,5+ yrs,Laboratory Technician,Low,3072,Low,4.0,Better,12.0,7.0,2015.0
+240.0,No,Travel_Rarely,Sales,1-3 yrs,Sales Executive,Low,5006,High,3.0,Best,5.0,8.0,2018.0
+241.0,No,Travel_Rarely,Research & Development,0-1 yrs,Research Scientist,Low,4257,High,3.0,Better,2.0,4.0,2017.0
+242.0,No,Travel_Rarely,Research & Development,5+ yrs,Research Scientist,Very High,2500,High,2.0,Best,3.0,5.0,2026.0
+243.0,Yes,Travel_Rarely,Research & Development,0-1 yrs,Laboratory Technician,Very High,1102,Medium,3.0,Good,1.0,4.0,2005.0
+244.0,No,Travel_Rarely,Sales,1-3 yrs,Sales Executive,Low,10453,High,2.0,Better,24.0,4.0,2008.0
+245.0,No,Travel_Rarely,Research & Development,5+ yrs,Laboratory Technician,Very High,2288,High,3.0,Better,2.0,1.0,2021.0
+246.0,No,Travel_Rarely,Research & Development,0-1 yrs,Research Scientist,Very High,3929,Low,0.0,Better,4.0,3.0,2016.0
+247.0,No,Travel_Rarely,Research & Development,5+ yrs,Research Scientist,Medium,2311,Medium,3.0,Better,3.0,8.0,2017.0
+248.0,Yes,Travel_Rarely,Sales,1-3 yrs,Sales Representative,Medium,3140,Medium,5.0,Good,4.0,6.0,2026.0
+249.0,No,Travel_Rarely,Research & Development,1-3 yrs,Laboratory Technician,High,3690,Medium,2.0,Good,3.0,2.0,2023.0
+250.0,No,Travel_Rarely,Research & Development,0-1 yrs,Manufacturing Director,Low,4450,High,3.0,Better,4.0,3.0,2010.0
+252.0,No,Travel_Rarely,Research & Development,0-1 yrs,Research Scientist,Medium,2756,High,5.0,Better,8.0,3.0,2018.0
+253.0,No,Travel_Rarely,Research & Development,1-3 yrs,Manager,High,19033,Medium,2.0,Better,20.0,10.0,2010.0
+254.0,No,Travel_Rarely,Research & Development,1-3 yrs,Research Director,Medium,18722,Medium,3.0,Better,24.0,7.0,2014.0
+256.0,No,Travel_Frequently,Research & Development,1-3 yrs,Manufacturing Director,High,9547,Low,2.0,Good,10.0,8.0,2006.0
+258.0,No,Travel_Rarely,Research & Development,5+ yrs,Healthcare Representative,Medium,13734,Low,6.0,Better,7.0,9.0,2006.0
+259.0,No,Travel_Rarely,Research & Development,0-1 yrs,Manager,High,19999,High,5.0,Better,33.0,8.0,2025.0
+260.0,No,Travel_Rarely,Research & Development,1-3 yrs,Research Scientist,Medium,2279,Medium,2.0,Good,7.0,7.0,2008.0
+261.0,Yes,Travel_Rarely,Research & Development,5+ yrs,Manufacturing Director,High,5916,High,1.0,Better,1.0,8.0,2021.0
+262.0,No,Non-Travel,Research & Development,0-1 yrs,Research Scientist,Very High,2089,Low,3.0,Best,5.0,10.0,2015.0
+264.0,No,Non-Travel,Research & Development,1-3 yrs,Manager,Very High,16792,High,1.0,Better,20.0,8.0,2012.0
+267.0,No,Travel_Rarely,Research & Development,1-3 yrs,Research Scientist,Low,3564,Low,3.0,Good,8.0,3.0,2007.0
+269.0,No,Travel_Frequently,Research & Development,5+ yrs,Laboratory Technician,Medium,4425,Low,5.0,Better,6.0,9.0,2024.0
+270.0,No,Non-Travel,Research & Development,1-3 yrs,Manufacturing Director,High,5265,Medium,5.0,Better,5.0,9.0,2017.0
+271.0,No,Travel_Rarely,Research & Development,1-3 yrs,Manufacturing Director,High,6553,High,3.0,Better,1.0,2.0,2009.0
+273.0,No,Travel_Rarely,Research & Development,1-3 yrs,Manufacturing Director,Very High,6261,High,3.0,Bad,7.0,5.0,2015.0
+274.0,No,Travel_Frequently,Research & Development,5+ yrs,Manufacturing Director,Low,4298,High,1.0,Better,2.0,6.0,2024.0
+275.0,No,Non-Travel,Research & Development,0-1 yrs,Manufacturing Director,Very High,6804,Medium,0.0,Better,7.0,10.0,2023.0
+277.0,No,Travel_Frequently,Research & Development,1-3 yrs,Research Scientist,High,3815,Medium,4.0,Best,5.0,3.0,2023.0
+281.0,No,Travel_Rarely,Research & Development,5+ yrs,Laboratory Technician,Very High,2741,High,2.0,Best,7.0,1.0,2026.0
+282.0,Yes,Travel_Rarely,Research & Development,5+ yrs,Healthcare Representative,Low,6673,Medium,2.0,Better,1.0,2.0,2007.0
+283.0,Yes,Travel_Rarely,Sales,1-3 yrs,Sales Executive,Very High,7639,High,3.0,Good,10.0,1.0,2005.0
+284.0,No,Travel_Rarely,Research & Development,0-1 yrs,Research Scientist,Medium,2328,Low,2.0,Good,4.0,7.0,2016.0
+286.0,No,Travel_Frequently,Research & Development,5+ yrs,Laboratory Technician,Very High,2153,Medium,2.0,Better,8.0,3.0,2014.0
+287.0,No,Non-Travel,Research & Development,1-3 yrs,Healthcare Representative,Very High,4876,Low,5.0,Bad,3.0,4.0,2025.0
+288.0,No,Travel_Rarely,Research & Development,5+ yrs,Healthcare Representative,Low,9396,High,3.0,Better,4.0,3.0,2024.0
+291.0,Yes,Travel_Rarely,Sales,0-1 yrs,Sales Executive,Very High,10400,Low,2.0,Good,14.0,5.0,2014.0
+292.0,No,Non-Travel,Research & Development,1-3 yrs,Manufacturing Director,High,8474,Low,2.0,Better,11.0,2.0,2021.0
+293.0,No,Travel_Frequently,Sales,5+ yrs,Sales Executive,High,9981,Medium,2.0,Better,7.0,9.0,2018.0
+296.0,No,Travel_Rarely,Research & Development,1-3 yrs,Research Director,Medium,12490,Medium,5.0,Bad,10.0,1.0,2013.0
+297.0,Yes,Travel_Rarely,Research & Development,1-3 yrs,Research Scientist,Low,2657,Medium,5.0,Better,5.0,2.0,2013.0
+298.0,No,Travel_Rarely,Sales,1-3 yrs,Manager,Very High,13591,High,3.0,Better,1.0,4.0,2015.0
+299.0,Yes,Travel_Frequently,Sales,5+ yrs,Sales Executive,Low,6696,High,5.0,Good,6.0,4.0,2025.0
+300.0,Yes,Travel_Rarely,Research & Development,0-1 yrs,Research Scientist,High,2058,High,1.0,Good,6.0,8.0,2014.0
+302.0,No,Non-Travel,Sales,1-3 yrs,Sales Executive,Very High,8865,Low,2.0,Better,19.0,7.0,2025.0
+303.0,No,Travel_Rarely,Sales,1-3 yrs,Sales Executive,Low,5940,Low,4.0,Better,6.0,5.0,2012.0
+304.0,No,Travel_Rarely,Research & Development,0-1 yrs,Laboratory Technician,Medium,5914,Low,3.0,Best,13.0,1.0,2022.0
+305.0,No,Travel_Rarely,Research & Development,5+ yrs,Research Scientist,Medium,2622,Medium,3.0,Better,3.0,9.0,2022.0
+306.0,No,Travel_Frequently,Research & Development,0-1 yrs,Research Director,Very High,12185,Low,1.0,Better,10.0,2.0,2022.0
+307.0,No,Travel_Rarely,Sales,5+ yrs,Sales Executive,High,10609,Low,6.0,Good,16.0,3.0,2008.0
+308.0,No,Non-Travel,Research & Development,5+ yrs,Manufacturing Director,High,4345,Medium,2.0,Better,5.0,1.0,2015.0
+309.0,No,Travel_Rarely,Research & Development,0-1 yrs,Research Scientist,Very High,2177,Medium,6.0,Better,1.0,4.0,2012.0
+311.0,No,Travel_Frequently,Sales,0-1 yrs,Sales Representative,Very High,2793,Low,2.0,Better,9.0,5.0,2008.0
+312.0,No,Travel_Frequently,Sales,1-3 yrs,Sales Executive,Very High,7918,Low,5.0,Better,11.0,6.0,2016.0
+314.0,No,Travel_Frequently,Sales,1-3 yrs,Sales Executive,High,8789,Low,3.0,Best,10.0,3.0,2021.0
+315.0,Yes,Travel_Rarely,Research & Development,5+ yrs,Research Scientist,Very High,2389,Medium,3.0,Good,4.0,2.0,2008.0
+316.0,No,Travel_Rarely,Research & Development,1-3 yrs,Laboratory Technician,Very High,3212,Medium,3.0,Good,2.0,5.0,2017.0
+319.0,No,Travel_Rarely,Research & Development,5+ yrs,Manager,Very High,19232,Low,3.0,Better,22.0,8.0,2015.0
+321.0,No,Travel_Rarely,Human Resources,5+ yrs,Human Resources,High,2267,Low,2.0,Good,2.0,2.0,2006.0
+323.0,No,Travel_Rarely,Sales,1-3 yrs,Manager,Very High,19517,Medium,3.0,Good,7.0,4.0,2017.0
+325.0,Yes,Travel_Rarely,Research & Development,1-3 yrs,Laboratory Technician,Very High,2436,High,2.0,Bad,5.0,4.0,2024.0
+327.0,No,Travel_Rarely,Sales,5+ yrs,Manager,Very High,16064,High,3.0,Better,17.0,4.0,2007.0
+328.0,Yes,Travel_Rarely,Research & Development,0-1 yrs,Laboratory Technician,Low,2707,High,3.0,Best,9.0,6.0,2006.0
+329.0,No,Non-Travel,Sales,1-3 yrs,Manager,High,19068,Low,2.0,Best,33.0,5.0,2008.0
+330.0,No,Travel_Rarely,Sales,0-1 yrs,Sales Representative,Medium,3931,High,5.0,Better,4.0,5.0,2023.0
+331.0,Yes,Travel_Rarely,Research & Development,0-1 yrs,Laboratory Technician,High,3730,Low,2.0,Bad,3.0,2.0,2023.0
+332.0,No,Travel_Rarely,Research & Development,5+ yrs,Laboratory Technician,High,2232,High,1.0,Better,3.0,10.0,2006.0
+333.0,No,Non-Travel,Sales,5+ yrs,Sales Executive,Very High,4465,Medium,2.0,Better,3.0,10.0,2018.0
+334.0,No,Travel_Rarely,Research & Development,1-3 yrs,Research Scientist,Low,3072,Low,2.0,Good,1.0,1.0,2009.0
+335.0,No,Travel_Rarely,Research & Development,5+ yrs,Research Scientist,Very High,3319,High,3.0,Better,9.0,5.0,2016.0
+336.0,No,Travel_Rarely,Research & Development,5+ yrs,Manager,Very High,19202,Medium,2.0,Better,24.0,3.0,2026.0
+337.0,No,Travel_Frequently,Research & Development,1-3 yrs,Research Director,High,13675,Low,3.0,Better,2.0,2.0,2006.0
+338.0,No,Travel_Rarely,Research & Development,0-1 yrs,Research Scientist,Very High,2911,Low,2.0,Good,2.0,7.0,2015.0
+339.0,No,Travel_Rarely,Research & Development,1-3 yrs,Manufacturing Director,Low,5957,Medium,3.0,Better,11.0,9.0,2006.0
+340.0,No,Travel_Rarely,Research & Development,5+ yrs,Research Scientist,Low,3920,Low,2.0,Good,3.0,5.0,2024.0
+341.0,No,Travel_Frequently,Research & Development,0-1 yrs,Manufacturing Director,High,6434,Medium,1.0,Better,3.0,7.0,2016.0
+342.0,Yes,Travel_Frequently,Research & Development,5+ yrs,Manufacturing Director,High,10048,High,5.0,Better,1.0,8.0,2022.0
+343.0,No,Travel_Frequently,Research & Development,0-1 yrs,Healthcare Representative,High,10938,High,1.0,Better,19.0,10.0,2018.0
+346.0,No,Travel_Rarely,Research & Development,1-3 yrs,Research Scientist,Very High,2340,Low,1.0,Better,6.0,1.0,2006.0
+347.0,No,Travel_Rarely,Research & Development,1-3 yrs,Research Scientist,Low,6545,Medium,1.0,Better,3.0,7.0,2017.0
+349.0,No,Travel_Rarely,Sales,0-1 yrs,Sales Executive,Very High,6931,Medium,2.0,Better,3.0,7.0,2026.0
+350.0,No,Travel_Rarely,Research & Development,1-3 yrs,Manufacturing Director,High,4898,Medium,3.0,Better,4.0,5.0,2019.0
+351.0,No,Travel_Rarely,Research & Development,5+ yrs,Laboratory Technician,Low,2593,Medium,4.0,Better,9.0,5.0,2019.0
+352.0,No,Travel_Rarely,Research & Development,0-1 yrs,Research Director,High,19436,High,5.0,Better,21.0,7.0,2007.0
+353.0,No,Travel_Rarely,Research & Development,1-3 yrs,Research Scientist,Very High,2723,Medium,0.0,Good,1.0,2.0,2022.0
+355.0,Yes,Travel_Frequently,Research & Development,5+ yrs,Laboratory Technician,Medium,3479,Low,2.0,Best,5.0,7.0,2020.0
+359.0,No,Travel_Frequently,Research & Development,1-3 yrs,Laboratory Technician,Medium,2794,High,3.0,Bad,5.0,3.0,2024.0
+361.0,No,Non-Travel,Sales,5+ yrs,Sales Executive,Very High,5249,Medium,0.0,Better,8.0,3.0,2009.0
+362.0,No,Travel_Rarely,Research & Development,0-1 yrs,Laboratory Technician,Low,2176,Low,5.0,Better,6.0,5.0,2018.0
+363.0,No,Travel_Rarely,Sales,1-3 yrs,Manager,Medium,16872,Medium,2.0,Good,7.0,10.0,2017.0
+364.0,Yes,Travel_Rarely,Research & Development,5+ yrs,Laboratory Technician,High,3485,Low,5.0,Bad,0.0,4.0,2014.0
+366.0,No,Travel_Rarely,Sales,5+ yrs,Sales Executive,Medium,6644,Low,2.0,Better,0.0,8.0,2020.0
+367.0,No,Travel_Rarely,Research & Development,5+ yrs,Healthcare Representative,Very High,5582,High,2.0,Better,9.0,1.0,2007.0
+369.0,No,Non-Travel,Research & Development,0-1 yrs,Healthcare Representative,Low,4000,Medium,2.0,Better,6.0,9.0,2017.0
+372.0,No,Travel_Rarely,Research & Development,1-3 yrs,Healthcare Representative,Very High,13496,Low,2.0,Better,20.0,3.0,2020.0
+373.0,No,Travel_Rarely,Research & Development,5+ yrs,Laboratory Technician,Very High,3210,Low,4.0,Better,15.0,9.0,2014.0
+374.0,No,Travel_Rarely,Research & Development,1-3 yrs,Manager,Low,19045,Low,2.0,Better,36.0,1.0,2010.0
+376.0,Yes,Non-Travel,Research & Development,1-3 yrs,Manager,Medium,11849,Low,2.0,Good,10.0,8.0,2018.0
+377.0,No,Travel_Rarely,Research & Development,1-3 yrs,Research Scientist,Very High,2070,Medium,3.0,Good,5.0,8.0,2019.0
+378.0,No,Travel_Rarely,Sales,0-1 yrs,Sales Executive,Very High,6502,High,5.0,Best,5.0,6.0,2016.0
+379.0,No,Travel_Rarely,Research & Development,0-1 yrs,Research Scientist,High,3230,High,4.0,Best,3.0,8.0,2014.0
+380.0,No,Non-Travel,Research & Development,1-3 yrs,Research Director,Very High,13603,High,2.0,Better,5.0,3.0,2012.0
+381.0,No,Travel_Rarely,Research & Development,1-3 yrs,Manager,Medium,11996,Medium,6.0,Good,7.0,2.0,2026.0
+382.0,No,Travel_Rarely,Sales,0-1 yrs,Sales Executive,Low,5605,High,3.0,Better,8.0,10.0,2021.0
+384.0,No,Travel_Frequently,Research & Development,0-1 yrs,Manufacturing Director,Medium,6397,High,6.0,Bad,6.0,4.0,2024.0
+385.0,No,Travel_Rarely,Research & Development,5+ yrs,Research Director,Medium,19144,Medium,4.0,Good,10.0,7.0,2023.0
+386.0,No,Travel_Rarely,Research & Development,0-1 yrs,Research Director,High,17584,Low,5.0,Good,5.0,9.0,2009.0
+387.0,No,Travel_Rarely,Sales,1-3 yrs,Sales Executive,High,4907,Low,3.0,Better,20.0,1.0,2023.0
+388.0,No,Travel_Frequently,Sales,1-3 yrs,Sales Executive,Very High,4554,Medium,3.0,Good,10.0,3.0,2005.0
+389.0,No,Travel_Rarely,Research & Development,5+ yrs,Laboratory Technician,Very High,5415,Low,4.0,Better,10.0,1.0,2024.0
+390.0,No,Travel_Frequently,Research & Development,0-1 yrs,Healthcare Representative,Low,4741,Low,3.0,Better,5.0,4.0,2005.0
+391.0,No,Travel_Rarely,Research & Development,5+ yrs,Research Scientist,Very High,2115,Low,3.0,Better,17.0,6.0,2014.0
+392.0,Yes,Travel_Frequently,Research & Development,1-3 yrs,Laboratory Technician,High,3161,High,0.0,Bad,1.0,8.0,2012.0
+393.0,No,Travel_Rarely,Research & Development,1-3 yrs,Healthcare Representative,Very High,5745,Low,2.0,Better,2.0,8.0,2018.0
+394.0,Yes,Travel_Rarely,Research & Development,1-3 yrs,Laboratory Technician,Medium,2373,Low,2.0,Better,3.0,7.0,2008.0
+395.0,No,Travel_Rarely,Research & Development,0-1 yrs,Research Scientist,Very High,3310,Low,3.0,Better,5.0,10.0,2007.0
+396.0,No,Travel_Frequently,Research & Development,5+ yrs,Research Director,Low,18665,Medium,4.0,Better,3.0,10.0,2009.0
+397.0,No,Travel_Rarely,Research & Development,5+ yrs,Research Scientist,Medium,4485,Medium,2.0,Better,8.0,9.0,2018.0
+399.0,No,Travel_Frequently,Sales,0-1 yrs,Sales Representative,Medium,2789,Medium,5.0,Good,2.0,5.0,2025.0
+401.0,Yes,Travel_Rarely,Sales,0-1 yrs,Sales Executive,Very High,5828,Low,0.0,Better,8.0,5.0,2005.0
+403.0,No,Travel_Frequently,Research & Development,1-3 yrs,Research Scientist,Very High,2326,Low,3.0,Good,4.0,1.0,2011.0
+404.0,No,Travel_Frequently,Sales,5+ yrs,Sales Executive,Medium,13525,High,2.0,Best,20.0,7.0,2014.0
+405.0,Yes,Travel_Rarely,Research & Development,0-1 yrs,Laboratory Technician,High,1420,High,2.0,Better,0.0,1.0,2006.0
+406.0,No,Travel_Rarely,Sales,0-1 yrs,Sales Executive,Medium,8020,High,3.0,Good,11.0,5.0,2020.0
+407.0,No,Travel_Frequently,Research & Development,1-3 yrs,Laboratory Technician,Very High,3688,High,2.0,Better,1.0,7.0,2023.0
+408.0,No,Travel_Rarely,Research & Development,1-3 yrs,Manufacturing Director,Medium,5482,Low,3.0,Better,4.0,6.0,2007.0
+410.0,No,Travel_Rarely,Sales,1-3 yrs,Manager,Medium,16015,High,2.0,Better,22.0,6.0,2022.0
+411.0,No,Travel_Rarely,Sales,0-1 yrs,Sales Representative,High,1200,High,2.0,Better,0.0,3.0,2010.0
+412.0,No,Travel_Rarely,Research & Development,5+ yrs,Healthcare Representative,Low,5661,High,2.0,Better,8.0,2.0,2011.0
+416.0,No,Travel_Rarely,Sales,5+ yrs,Sales Executive,Very High,6929,High,3.0,Good,8.0,4.0,2023.0
+417.0,No,Travel_Rarely,Research & Development,1-3 yrs,Healthcare Representative,Very High,9613,Low,5.0,Good,18.0,4.0,2023.0
+419.0,No,Non-Travel,Research & Development,0-1 yrs,Laboratory Technician,Medium,5674,Medium,3.0,Better,9.0,10.0,2017.0
+420.0,No,Travel_Rarely,Sales,0-1 yrs,Sales Executive,High,5484,High,3.0,Good,13.0,9.0,2010.0
+421.0,No,Travel_Rarely,Research & Development,1-3 yrs,Research Director,Medium,12061,Low,2.0,Better,10.0,1.0,2011.0
+422.0,No,Non-Travel,Research & Development,5+ yrs,Healthcare Representative,High,5660,Low,2.0,Better,5.0,5.0,2011.0
+423.0,No,Travel_Rarely,Research & Development,1-3 yrs,Research Scientist,Very High,4821,Medium,4.0,Better,5.0,1.0,2011.0
+424.0,No,Travel_Rarely,Human Resources,0-1 yrs,Human Resources,Low,6410,High,1.0,Better,2.0,7.0,2006.0
+425.0,No,Travel_Frequently,Research & Development,0-1 yrs,Laboratory Technician,Low,5210,Low,2.0,Better,24.0,9.0,2018.0
+426.0,No,Travel_Rarely,Research & Development,0-1 yrs,Research Scientist,Very High,2695,Medium,2.0,Bad,2.0,4.0,2023.0
+428.0,No,Travel_Frequently,Research & Development,0-1 yrs,Manager,Medium,11878,Medium,2.0,Better,10.0,10.0,2022.0
+429.0,No,Travel_Rarely,Research & Development,5+ yrs,Manager,Low,17068,Medium,3.0,Better,21.0,9.0,2024.0
+430.0,No,Travel_Frequently,Research & Development,5+ yrs,Laboratory Technician,Very High,2455,Low,5.0,Better,8.0,4.0,2013.0
+431.0,No,Travel_Rarely,Research & Development,1-3 yrs,Healthcare Representative,High,13964,Low,2.0,Better,7.0,9.0,2018.0
+433.0,Yes,Travel_Rarely,Research & Development,0-1 yrs,Research Scientist,Medium,4941,Low,3.0,Good,8.0,7.0,2006.0
+434.0,No,Travel_Rarely,Research & Development,0-1 yrs,Research Scientist,Medium,2478,High,2.0,Good,4.0,9.0,2008.0
+436.0,No,Travel_Rarely,Sales,5+ yrs,Sales Executive,Medium,5228,Low,2.0,Better,13.0,4.0,2020.0
+437.0,No,Travel_Rarely,Sales,5+ yrs,Sales Executive,High,4478,Low,3.0,Better,5.0,6.0,2008.0
+438.0,No,Travel_Rarely,Sales,0-1 yrs,Sales Executive,Very High,7547,Medium,3.0,Better,7.0,6.0,2019.0
+439.0,No,Travel_Rarely,Research & Development,5+ yrs,Research Scientist,Very High,5055,High,0.0,Good,7.0,9.0,2024.0
+440.0,Yes,Travel_Rarely,Research & Development,0-1 yrs,Research Scientist,Very High,3464,Medium,4.0,Good,3.0,9.0,2015.0
+441.0,No,Travel_Rarely,Research & Development,5+ yrs,Research Scientist,Very High,5775,High,2.0,Better,10.0,8.0,2015.0
+442.0,No,Travel_Frequently,Research & Development,0-1 yrs,Manufacturing Director,High,8943,Low,2.0,Better,10.0,6.0,2008.0
+444.0,No,Travel_Frequently,Research & Development,5+ yrs,Manager,Very High,19272,High,2.0,Better,21.0,2.0,2014.0
+445.0,Yes,Travel_Rarely,Sales,5+ yrs,Sales Executive,High,5238,High,3.0,Good,1.0,7.0,2014.0
+446.0,No,Travel_Frequently,Sales,5+ yrs,Sales Executive,Very High,4682,Medium,6.0,Good,7.0,1.0,2020.0
+447.0,No,Travel_Rarely,Research & Development,5+ yrs,Research Director,High,18300,High,2.0,Better,3.0,10.0,2022.0
+448.0,No,Travel_Frequently,Research & Development,1-3 yrs,Laboratory Technician,High,5257,Low,3.0,Best,9.0,4.0,2018.0
+449.0,No,Non-Travel,Sales,0-1 yrs,Sales Executive,Medium,6349,Medium,0.0,Better,5.0,8.0,2016.0
+450.0,No,Travel_Frequently,Research & Development,0-1 yrs,Research Scientist,High,4869,Medium,4.0,Good,4.0,8.0,2016.0
+451.0,No,Travel_Rarely,Research & Development,0-1 yrs,Healthcare Representative,Low,9985,Low,1.0,Good,1.0,9.0,2009.0
+452.0,No,Travel_Rarely,Research & Development,0-1 yrs,Research Scientist,Very High,3697,High,3.0,Better,10.0,5.0,2012.0
+453.0,No,Travel_Rarely,Sales,0-1 yrs,Sales Executive,Very High,7457,Low,2.0,Good,4.0,5.0,2007.0
+454.0,Yes,Travel_Rarely,Research & Development,1-3 yrs,Laboratory Technician,Low,2119,Low,4.0,Good,7.0,8.0,2021.0
+455.0,No,Travel_Rarely,Research & Development,1-3 yrs,Laboratory Technician,Very High,3983,Medium,2.0,Better,3.0,6.0,2026.0
+456.0,No,Travel_Rarely,Sales,5+ yrs,Sales Executive,High,6118,Medium,2.0,Better,10.0,1.0,2008.0
+458.0,No,Travel_Rarely,Sales,0-1 yrs,Sales Executive,Medium,6214,High,3.0,Better,8.0,7.0,2009.0
+460.0,No,Travel_Rarely,Research & Development,0-1 yrs,Manufacturing Director,Very High,6347,Low,2.0,Good,6.0,4.0,2023.0
+461.0,No,Travel_Rarely,Research & Development,0-1 yrs,Research Director,Very High,11510,Medium,3.0,Better,11.0,8.0,2019.0
+462.0,No,Travel_Rarely,Research & Development,0-1 yrs,Manufacturing Director,Very High,7143,Low,2.0,Good,11.0,4.0,2024.0
+463.0,No,Travel_Rarely,Sales,1-3 yrs,Sales Executive,Medium,8268,High,2.0,Better,7.0,5.0,2007.0
+464.0,No,Travel_Rarely,Research & Development,5+ yrs,Manufacturing Director,Medium,8095,Medium,5.0,Better,16.0,5.0,2020.0
+465.0,No,Travel_Rarely,Research & Development,5+ yrs,Research Scientist,Very High,2904,Low,2.0,Good,4.0,3.0,2011.0
+466.0,No,Travel_Rarely,Research & Development,1-3 yrs,Manufacturing Director,Medium,6032,High,3.0,Better,5.0,7.0,2023.0
+467.0,No,Travel_Frequently,Sales,5+ yrs,Sales Representative,High,2976,High,3.0,Better,0.0,8.0,2017.0
+468.0,No,Travel_Rarely,Research & Development,0-1 yrs,Research Director,Very High,15992,Medium,2.0,Better,1.0,2.0,2007.0
+469.0,No,Non-Travel,Sales,1-3 yrs,Sales Executive,High,4649,Medium,3.0,Good,4.0,9.0,2016.0
+470.0,No,Travel_Rarely,Human Resources,5+ yrs,Human Resources,High,2696,Low,5.0,Better,3.0,1.0,2021.0
+471.0,No,Travel_Rarely,Research & Development,5+ yrs,Laboratory Technician,Medium,2370,High,4.0,Better,8.0,9.0,2005.0
+473.0,No,Travel_Rarely,Sales,1-3 yrs,Manager,High,12504,Medium,3.0,Bad,0.0,9.0,2022.0
+474.0,No,Travel_Rarely,Research & Development,1-3 yrs,Research Scientist,Low,5974,High,2.0,Better,7.0,2.0,2021.0
+475.0,No,Non-Travel,Sales,5+ yrs,Sales Executive,High,4736,Medium,2.0,Best,2.0,2.0,2021.0
+476.0,No,Travel_Rarely,Sales,0-1 yrs,Sales Executive,High,5296,High,3.0,Better,8.0,9.0,2015.0
+477.0,No,Travel_Rarely,Research & Development,0-1 yrs,Healthcare Representative,Very High,6781,High,6.0,Better,1.0,8.0,2008.0
+478.0,Yes,Travel_Frequently,Sales,0-1 yrs,Sales Representative,Medium,2174,High,3.0,Better,3.0,5.0,2021.0
+479.0,No,Non-Travel,Sales,5+ yrs,Sales Executive,Very High,6653,Low,6.0,Better,1.0,7.0,2022.0
+481.0,No,Travel_Frequently,Sales,0-1 yrs,Sales Executive,Very High,9699,Medium,2.0,Better,13.0,4.0,2012.0
+482.0,No,Travel_Rarely,Research & Development,0-1 yrs,Healthcare Representative,High,6755,Low,2.0,Better,3.0,7.0,2018.0
+483.0,No,Travel_Rarely,Research & Development,5+ yrs,Laboratory Technician,High,2213,High,3.0,Better,7.0,6.0,2025.0
+484.0,No,Non-Travel,Sales,1-3 yrs,Sales Representative,Very High,2610,High,3.0,Good,3.0,10.0,2015.0
+485.0,Yes,Travel_Rarely,Sales,5+ yrs,Sales Representative,High,2851,Medium,2.0,Better,1.0,1.0,2020.0
+486.0,No,Travel_Rarely,Research & Development,0-1 yrs,Laboratory Technician,Low,3452,High,3.0,Better,5.0,2.0,2022.0
+487.0,No,Non-Travel,Research & Development,0-1 yrs,Manufacturing Director,High,5258,High,2.0,Best,1.0,8.0,2023.0
+488.0,Yes,Travel_Frequently,Sales,0-1 yrs,Sales Executive,Medium,9355,Low,5.0,Better,8.0,10.0,2013.0
+491.0,No,Travel_Rarely,Research & Development,0-1 yrs,Healthcare Representative,Very High,10496,High,2.0,Better,4.0,7.0,2013.0
+492.0,Yes,Travel_Rarely,Sales,1-3 yrs,Sales Executive,High,6380,High,6.0,Better,6.0,1.0,2024.0
+493.0,No,Travel_Rarely,Research & Development,0-1 yrs,Research Scientist,Medium,2657,Medium,5.0,Better,2.0,1.0,2018.0
+494.0,Yes,Travel_Rarely,Sales,1-3 yrs,Sales Representative,Medium,2716,High,0.0,Better,1.0,10.0,2015.0
+495.0,No,Travel_Rarely,Research & Development,5+ yrs,Research Scientist,Very High,2201,High,4.0,Better,3.0,6.0,2015.0
+496.0,No,Travel_Rarely,Research & Development,1-3 yrs,Healthcare Representative,Medium,6540,Low,5.0,Better,1.0,7.0,2008.0
+497.0,No,Travel_Rarely,Research & Development,0-1 yrs,Laboratory Technician,Medium,3816,Medium,2.0,Better,5.0,2.0,2005.0
+498.0,No,Travel_Rarely,Sales,0-1 yrs,Sales Executive,Very High,5253,Low,1.0,Better,7.0,3.0,2024.0
+499.0,No,Travel_Rarely,Research & Development,5+ yrs,Healthcare Representative,High,10965,Low,2.0,Better,5.0,7.0,2008.0
+500.0,No,Travel_Rarely,Sales,1-3 yrs,Sales Executive,Very High,4936,High,2.0,Good,7.0,8.0,2005.0
+501.0,No,Travel_Rarely,Research & Development,0-1 yrs,Research Scientist,High,2543,Low,3.0,Better,2.0,7.0,2007.0
+502.0,Yes,Non-Travel,Sales,5+ yrs,Sales Executive,Very High,5304,High,3.0,Good,5.0,2.0,2010.0
+505.0,No,Travel_Rarely,Research & Development,5+ yrs,Manager,Very High,16659,Low,2.0,Better,5.0,4.0,2010.0
+507.0,No,Travel_Rarely,Sales,5+ yrs,Sales Executive,High,4260,Low,2.0,Best,5.0,9.0,2024.0
+508.0,No,Travel_Rarely,Sales,0-1 yrs,Sales Representative,Medium,2476,Medium,3.0,Better,1.0,3.0,2011.0
+510.0,Yes,Travel_Frequently,Research & Development,5+ yrs,Research Scientist,Low,3102,Low,2.0,Better,6.0,3.0,2014.0
+511.0,No,Travel_Rarely,Research & Development,5+ yrs,Research Scientist,Medium,2244,High,1.0,Better,2.0,1.0,2021.0
+513.0,No,Travel_Rarely,Sales,5+ yrs,Sales Executive,High,7596,High,2.0,Better,10.0,2.0,2012.0
+514.0,Yes,Travel_Frequently,Research & Development,1-3 yrs,Research Scientist,Very High,2285,Medium,4.0,Better,1.0,4.0,2024.0
+515.0,No,Travel_Rarely,Research & Development,0-1 yrs,Laboratory Technician,Low,3034,Medium,2.0,Good,18.0,8.0,2005.0
+516.0,No,Travel_Rarely,Sales,0-1 yrs,Sales Executive,Medium,5715,High,5.0,Better,5.0,6.0,2018.0
+517.0,No,Travel_Rarely,Research & Development,1-3 yrs,Laboratory Technician,Low,2576,High,5.0,Better,5.0,5.0,2009.0
+518.0,No,Travel_Rarely,Research & Development,0-1 yrs,Manufacturing Director,Medium,4197,Medium,2.0,Good,1.0,2.0,2018.0
+520.0,No,Travel_Rarely,Research & Development,5+ yrs,Research Director,Medium,14336,Medium,3.0,Better,25.0,4.0,2014.0
+521.0,No,Travel_Rarely,Research & Development,5+ yrs,Laboratory Technician,High,3448,Low,3.0,Better,1.0,8.0,2026.0
+522.0,No,Travel_Rarely,Research & Development,0-1 yrs,Research Director,Low,19406,High,4.0,Good,4.0,7.0,2007.0
+523.0,No,Non-Travel,Sales,5+ yrs,Sales Executive,High,6538,High,3.0,Better,3.0,8.0,2015.0
+524.0,No,Travel_Rarely,Research & Development,0-1 yrs,Manufacturing Director,Low,4306,Low,5.0,Bad,13.0,2.0,2009.0
+525.0,No,Travel_Frequently,Research & Development,1-3 yrs,Laboratory Technician,Very High,2258,High,1.0,Better,3.0,8.0,2025.0
+526.0,No,Travel_Rarely,Research & Development,1-3 yrs,Healthcare Representative,High,4522,Medium,3.0,Better,5.0,9.0,2024.0
+527.0,No,Travel_Rarely,Sales,0-1 yrs,Sales Executive,Very High,4487,Medium,3.0,Better,5.0,5.0,2007.0
+529.0,No,Non-Travel,Research & Development,5+ yrs,Research Scientist,High,4449,Medium,2.0,Better,13.0,9.0,2024.0
+530.0,No,Travel_Rarely,Research & Development,1-3 yrs,Laboratory Technician,Low,2218,Low,3.0,Better,4.0,6.0,2015.0
+531.0,No,Travel_Frequently,Research & Development,1-3 yrs,Manager,High,19197,High,3.0,Better,21.0,3.0,2010.0
+532.0,No,Travel_Frequently,Sales,0-1 yrs,Sales Executive,Low,13212,Low,0.0,Good,7.0,8.0,2012.0
+533.0,No,Travel_Rarely,Sales,0-1 yrs,Sales Executive,High,6577,High,6.0,Better,5.0,2.0,2016.0
+534.0,No,Travel_Rarely,Sales,0-1 yrs,Sales Executive,Low,8392,Low,2.0,Better,10.0,5.0,2012.0
+536.0,No,Travel_Rarely,Research & Development,1-3 yrs,Laboratory Technician,Low,4558,High,2.0,Better,10.0,8.0,2015.0
+538.0,Yes,Travel_Rarely,Research & Development,5+ yrs,Laboratory Technician,Low,4031,Low,5.0,Better,2.0,4.0,2006.0
+543.0,No,Travel_Rarely,Research & Development,5+ yrs,Manufacturing Director,High,7969,High,4.0,Better,5.0,5.0,2010.0
+544.0,No,Travel_Rarely,Research & Development,0-1 yrs,Research Scientist,Very High,2654,High,3.0,Good,2.0,2.0,2008.0
+546.0,No,Travel_Rarely,Research & Development,0-1 yrs,Manager,Very High,16555,Medium,2.0,Bad,5.0,9.0,2026.0
+547.0,No,Travel_Frequently,Research & Development,0-1 yrs,Research Scientist,High,4556,Medium,3.0,Better,5.0,6.0,2023.0
+548.0,No,Travel_Rarely,Research & Development,1-3 yrs,Manufacturing Director,Very High,6091,Medium,2.0,Better,5.0,2.0,2023.0
+549.0,No,Travel_Rarely,Research & Development,5+ yrs,Manager,Low,19566,High,5.0,Bad,29.0,6.0,2012.0
+550.0,No,Travel_Rarely,Research & Development,1-3 yrs,Manufacturing Director,High,4810,Medium,5.0,Good,10.0,4.0,2020.0
+551.0,No,Travel_Frequently,Research & Development,5+ yrs,Healthcare Representative,Very High,4523,Low,4.0,Best,6.0,5.0,2020.0
+554.0,Yes,Travel_Rarely,Sales,0-1 yrs,Sales Representative,Medium,3202,Low,4.0,Better,5.0,8.0,2020.0
+555.0,Yes,Travel_Frequently,Sales,0-1 yrs,Sales Representative,High,2351,Medium,3.0,Good,2.0,6.0,2019.0
+556.0,No,Travel_Frequently,Research & Development,0-1 yrs,Laboratory Technician,Very High,1702,Medium,3.0,Better,1.0,6.0,2024.0
+558.0,No,Travel_Rarely,Sales,0-1 yrs,Manager,High,18041,High,2.0,Better,20.0,4.0,2006.0
+560.0,No,Travel_Rarely,Research & Development,5+ yrs,Research Scientist,Very High,2886,Medium,3.0,Bad,3.0,2.0,2012.0
+562.0,No,Non-Travel,Research & Development,5+ yrs,Laboratory Technician,Very High,2097,Low,3.0,Bad,5.0,10.0,2013.0
+564.0,No,Travel_Rarely,Research & Development,0-1 yrs,Research Director,High,11935,Low,2.0,Better,10.0,8.0,2018.0
+565.0,Yes,Travel_Rarely,Research & Development,5+ yrs,Research Scientist,Medium,2546,Medium,2.0,Best,2.0,8.0,2007.0
+566.0,Yes,Travel_Rarely,Human Resources,0-1 yrs,Human Resources,Very High,2564,High,3.0,Best,1.0,8.0,2014.0
+567.0,No,Non-Travel,Sales,1-3 yrs,Sales Executive,Low,8412,Medium,3.0,Better,9.0,8.0,2024.0
+568.0,No,Travel_Rarely,Sales,5+ yrs,Manager,Very High,14118,High,3.0,Good,1.0,8.0,2025.0
+569.0,No,Travel_Rarely,Research & Development,0-1 yrs,Manager,High,17046,Low,2.0,Better,27.0,7.0,2012.0
+571.0,No,Non-Travel,Research & Development,0-1 yrs,Laboratory Technician,Very High,2564,High,2.0,Good,11.0,9.0,2009.0
+573.0,No,Travel_Frequently,Sales,5+ yrs,Sales Executive,Low,10266,Low,5.0,Best,18.0,4.0,2007.0
+574.0,No,Travel_Rarely,Research & Development,1-3 yrs,Manufacturing Director,Very High,5070,Medium,2.0,Better,5.0,6.0,2010.0
+575.0,No,Travel_Rarely,Research & Development,5+ yrs,Research Director,High,17861,High,2.0,Bad,3.0,7.0,2016.0
+577.0,No,Travel_Rarely,Research & Development,0-1 yrs,Laboratory Technician,High,4230,High,2.0,Better,5.0,4.0,2014.0
+578.0,No,Travel_Rarely,Research & Development,1-3 yrs,Laboratory Technician,High,3780,Low,3.0,Better,1.0,3.0,2006.0
+579.0,No,Travel_Rarely,Research & Development,5+ yrs,Research Scientist,High,2768,Low,3.0,Better,7.0,9.0,2012.0
+580.0,No,Travel_Rarely,Sales,1-3 yrs,Sales Executive,Very High,9071,Low,3.0,Better,3.0,10.0,2012.0
+581.0,No,Travel_Rarely,Research & Development,1-3 yrs,Manufacturing Director,Medium,10648,Low,6.0,Best,13.0,2.0,2018.0
+582.0,Yes,Travel_Rarely,Research & Development,0-1 yrs,Manager,High,13610,High,2.0,Best,7.0,3.0,2014.0
+584.0,Yes,Travel_Rarely,Research & Development,5+ yrs,Laboratory Technician,Very High,3408,Medium,2.0,Better,4.0,2.0,2020.0
+585.0,No,Travel_Rarely,Sales,0-1 yrs,Sales Representative,Medium,2983,Medium,3.0,Better,3.0,9.0,2026.0
+586.0,No,Travel_Rarely,Research & Development,5+ yrs,Healthcare Representative,High,7632,High,2.0,Better,8.0,3.0,2013.0
+587.0,Yes,Travel_Frequently,Research & Development,1-3 yrs,Healthcare Representative,High,9824,Medium,2.0,Better,1.0,4.0,2020.0
+590.0,Yes,Travel_Frequently,Human Resources,5+ yrs,Human Resources,Low,9950,High,2.0,Better,3.0,5.0,2020.0
+591.0,No,Travel_Frequently,Research & Development,5+ yrs,Laboratory Technician,High,2093,Low,4.0,Better,2.0,10.0,2022.0
+592.0,No,Non-Travel,Sales,0-1 yrs,Sales Executive,Very High,9980,Medium,3.0,Good,10.0,2.0,2010.0
+593.0,Yes,Travel_Frequently,Research & Development,1-3 yrs,Laboratory Technician,High,3894,Low,3.0,Better,2.0,5.0,2018.0
+595.0,No,Travel_Rarely,Sales,1-3 yrs,Sales Executive,Very High,4051,Low,2.0,Better,9.0,6.0,2011.0
+597.0,No,Travel_Rarely,Sales,5+ yrs,Manager,Medium,16835,Low,2.0,Better,10.0,4.0,2018.0
+599.0,No,Non-Travel,Sales,1-3 yrs,Sales Executive,Very High,6230,High,3.0,Better,14.0,4.0,2007.0
+600.0,No,Travel_Rarely,Sales,0-1 yrs,Sales Executive,High,4717,Medium,2.0,Better,11.0,6.0,2005.0
+601.0,No,Travel_Rarely,Research & Development,0-1 yrs,Manufacturing Director,High,13237,Low,3.0,Better,20.0,2.0,2014.0
+602.0,No,Travel_Frequently,Research & Development,1-3 yrs,Laboratory Technician,High,3755,Low,3.0,Better,8.0,1.0,2007.0
+604.0,No,Travel_Rarely,Sales,1-3 yrs,Sales Executive,Very High,6582,Medium,2.0,Best,6.0,5.0,2016.0
+605.0,No,Travel_Rarely,Research & Development,0-1 yrs,Manufacturing Director,Low,7406,Low,5.0,Good,10.0,6.0,2023.0
+606.0,No,Travel_Rarely,Sales,5+ yrs,Sales Executive,Medium,4805,High,3.0,Best,8.0,6.0,2025.0
+608.0,Yes,Travel_Frequently,Human Resources,0-1 yrs,Human Resources,High,2741,Low,2.0,Good,7.0,7.0,2007.0
+611.0,No,Travel_Rarely,Research & Development,0-1 yrs,Manufacturing Director,Very High,4262,Low,2.0,Best,3.0,4.0,2013.0
+612.0,No,Travel_Rarely,Research & Development,0-1 yrs,Research Director,High,16184,Medium,2.0,Better,6.0,2.0,2024.0
+613.0,No,Travel_Rarely,Sales,1-3 yrs,Manager,Very High,11557,Low,3.0,Good,5.0,1.0,2025.0
+614.0,Yes,Travel_Frequently,Sales,1-3 yrs,Sales Representative,Medium,1878,Low,3.0,Better,0.0,4.0,2021.0
+615.0,No,Non-Travel,Sales,5+ yrs,Sales Executive,Low,10932,Low,2.0,Better,1.0,9.0,2006.0
+616.0,No,Non-Travel,Research & Development,1-3 yrs,Healthcare Representative,High,6811,Medium,3.0,Better,8.0,10.0,2013.0
+618.0,No,Travel_Rarely,Sales,5+ yrs,Sales Executive,High,4306,High,5.0,Better,0.0,1.0,2017.0
+620.0,No,Travel_Rarely,Sales,1-3 yrs,Sales Executive,High,4859,High,3.0,Better,5.0,1.0,2013.0
+621.0,No,Travel_Rarely,Sales,0-1 yrs,Sales Executive,Very High,5337,Low,3.0,Better,10.0,1.0,2005.0
+622.0,Yes,Travel_Rarely,Research & Development,5+ yrs,Laboratory Technician,Very High,2340,Medium,3.0,Bad,1.0,10.0,2013.0
+623.0,No,Travel_Rarely,Research & Development,0-1 yrs,Manufacturing Director,Very High,7491,Medium,3.0,Best,6.0,3.0,2025.0
+624.0,No,Travel_Frequently,Research & Development,1-3 yrs,Healthcare Representative,High,10527,High,3.0,Good,2.0,10.0,2020.0
+625.0,No,Travel_Rarely,Sales,0-1 yrs,Manager,Low,16595,Medium,2.0,Better,18.0,9.0,2023.0
+626.0,No,Non-Travel,Sales,5+ yrs,Sales Executive,Medium,8834,High,6.0,Better,9.0,5.0,2018.0
+630.0,No,Travel_Rarely,Research & Development,1-3 yrs,Research Scientist,Low,5577,Low,3.0,Better,10.0,10.0,2005.0
+631.0,Yes,Non-Travel,Sales,0-1 yrs,Sales Executive,High,4707,High,2.0,Better,4.0,5.0,2013.0
+632.0,No,Travel_Frequently,Sales,5+ yrs,Sales Representative,Very High,2400,Low,3.0,Better,2.0,6.0,2005.0
+634.0,No,Travel_Rarely,Research & Development,5+ yrs,Healthcare Representative,High,9824,Medium,4.0,Better,1.0,10.0,2006.0
+635.0,No,Travel_Rarely,Research & Development,1-3 yrs,Manufacturing Director,Medium,6447,Low,2.0,Good,6.0,10.0,2010.0
+638.0,No,Travel_Rarely,Research & Development,0-1 yrs,Research Director,High,19502,Low,5.0,Better,31.0,7.0,2005.0
+639.0,No,Travel_Rarely,Research & Development,1-3 yrs,Research Scientist,Very High,2725,Medium,3.0,Better,6.0,1.0,2020.0
+641.0,No,Travel_Rarely,Sales,0-1 yrs,Sales Executive,Medium,6272,Medium,5.0,Best,5.0,1.0,2026.0
+643.0,No,Travel_Rarely,Research & Development,0-1 yrs,Laboratory Technician,Medium,2127,Low,2.0,Better,1.0,2.0,2023.0
+644.0,No,Travel_Frequently,Human Resources,0-1 yrs,Manager,Medium,18200,High,2.0,Better,32.0,6.0,2016.0
+645.0,No,Travel_Rarely,Sales,0-1 yrs,Sales Representative,High,2096,Low,1.0,Better,7.0,4.0,2022.0
+647.0,Yes,Travel_Frequently,Research & Development,0-1 yrs,Laboratory Technician,High,2886,High,4.0,Better,6.0,1.0,2016.0
+648.0,Yes,Travel_Frequently,Sales,1-3 yrs,Sales Representative,Low,2033,Low,2.0,Best,1.0,2.0,2025.0
+649.0,No,Travel_Rarely,Research & Development,1-3 yrs,Research Scientist,Very High,3622,High,3.0,Better,6.0,10.0,2009.0
+650.0,Yes,Travel_Rarely,Sales,5+ yrs,Sales Executive,Low,4233,Medium,2.0,Bad,3.0,3.0,2012.0
+652.0,No,Travel_Rarely,Research & Development,1-3 yrs,Laboratory Technician,Very High,3681,Medium,3.0,Better,3.0,4.0,2020.0
+653.0,No,Travel_Rarely,Sales,5+ yrs,Sales Executive,Very High,5460,Medium,4.0,Best,7.0,8.0,2022.0
+655.0,No,Travel_Rarely,Research & Development,1-3 yrs,Research Scientist,High,2187,High,5.0,Good,5.0,2.0,2015.0
+656.0,No,Travel_Rarely,Sales,1-3 yrs,Sales Executive,High,9602,Medium,3.0,Good,3.0,5.0,2006.0
+657.0,No,Travel_Rarely,Research & Development,0-1 yrs,Research Scientist,Medium,2836,High,0.0,Best,1.0,10.0,2013.0
+659.0,No,Travel_Rarely,Research & Development,5+ yrs,Healthcare Representative,Very High,4089,Low,4.0,Better,10.0,9.0,2014.0
+661.0,No,Travel_Rarely,Research & Development,0-1 yrs,Research Director,Very High,16627,Low,3.0,Good,1.0,9.0,2023.0
+662.0,No,Travel_Rarely,Research & Development,5+ yrs,Research Scientist,Low,2619,Low,3.0,Good,0.0,2.0,2016.0
+663.0,No,Travel_Frequently,Research & Development,0-1 yrs,Laboratory Technician,High,5679,Low,3.0,Better,8.0,7.0,2006.0
+664.0,No,Travel_Rarely,Research & Development,5+ yrs,Manager,Low,15402,Low,3.0,Bad,3.0,10.0,2025.0
+665.0,No,Travel_Rarely,Human Resources,0-1 yrs,Human Resources,High,5985,Low,1.0,Best,2.0,5.0,2026.0
+666.0,No,Travel_Rarely,Sales,1-3 yrs,Sales Representative,High,2579,High,3.0,Better,8.0,8.0,2021.0
+667.0,Yes,Travel_Rarely,Sales,0-1 yrs,Sales Representative,Low,3041,Low,3.0,Better,4.0,8.0,2019.0
+669.0,No,Travel_Rarely,Sales,1-3 yrs,Sales Representative,High,3447,Low,2.0,Better,3.0,10.0,2015.0
+671.0,No,Travel_Rarely,Research & Development,1-3 yrs,Manager,Very High,19513,Low,2.0,Best,2.0,1.0,2011.0
+675.0,No,Travel_Rarely,Research & Development,1-3 yrs,Research Scientist,High,2773,Low,3.0,Better,2.0,3.0,2021.0
+677.0,No,Travel_Rarely,Sales,1-3 yrs,Sales Executive,High,7104,Low,3.0,Better,5.0,10.0,2011.0
+679.0,No,Travel_Rarely,Research & Development,0-1 yrs,Research Scientist,Very High,6322,Medium,2.0,Good,6.0,9.0,2021.0
+680.0,No,Travel_Frequently,Research & Development,5+ yrs,Research Scientist,High,2083,Low,2.0,Better,1.0,7.0,2009.0
+682.0,No,Travel_Rarely,Sales,1-3 yrs,Sales Executive,Low,8381,Medium,2.0,Best,14.0,10.0,2017.0
+683.0,No,Travel_Rarely,Research & Development,0-1 yrs,Research Scientist,Very High,2691,Low,4.0,Good,10.0,9.0,2024.0
+684.0,Yes,Travel_Frequently,Sales,5+ yrs,Sales Executive,Low,4286,Medium,4.0,Better,1.0,5.0,2014.0
+686.0,No,Travel_Rarely,Research & Development,1-3 yrs,Laboratory Technician,Very High,2659,High,2.0,Better,3.0,3.0,2020.0
+689.0,No,Travel_Rarely,Research & Development,1-3 yrs,Manufacturing Director,High,9434,Low,2.0,Better,10.0,5.0,2019.0
+690.0,No,Travel_Rarely,Sales,0-1 yrs,Sales Executive,High,5561,Medium,5.0,Good,6.0,4.0,2008.0
+691.0,No,Travel_Rarely,Research & Development,5+ yrs,Research Scientist,Very High,6646,Medium,3.0,Better,17.0,6.0,2006.0
+692.0,No,Travel_Frequently,Research & Development,0-1 yrs,Healthcare Representative,Very High,7725,Medium,2.0,Bad,13.0,9.0,2011.0
+698.0,No,Travel_Rarely,Human Resources,1-3 yrs,Human Resources,Medium,10725,Medium,1.0,Best,9.0,5.0,2009.0
+699.0,No,Travel_Rarely,Research & Development,0-1 yrs,Manufacturing Director,Medium,8847,Low,2.0,Better,3.0,8.0,2009.0
+700.0,No,Travel_Rarely,Research & Development,0-1 yrs,Research Scientist,Very High,2045,Low,0.0,Better,4.0,5.0,2005.0
+701.0,Yes,Travel_Rarely,Research & Development,5+ yrs,Research Scientist,High,1009,Low,5.0,Better,1.0,8.0,2018.0
+702.0,Yes,Travel_Frequently,Research & Development,5+ yrs,Research Scientist,Low,3348,High,3.0,Better,10.0,10.0,2015.0
+704.0,No,Non-Travel,Research & Development,5+ yrs,Laboratory Technician,High,1281,Medium,3.0,Better,1.0,8.0,2017.0
+705.0,No,Travel_Rarely,Research & Development,5+ yrs,Research Scientist,Low,2819,Medium,3.0,Best,3.0,8.0,2019.0
+707.0,No,Travel_Rarely,Sales,0-1 yrs,Sales Executive,Medium,4851,Medium,4.0,Better,3.0,9.0,2022.0
+709.0,No,Travel_Rarely,Sales,1-3 yrs,Sales Executive,Very High,4028,High,2.0,Better,7.0,1.0,2017.0
+710.0,No,Travel_Frequently,Research & Development,1-3 yrs,Research Scientist,Very High,2720,Low,5.0,Better,10.0,8.0,2005.0
+712.0,No,Travel_Rarely,Sales,5+ yrs,Sales Executive,Medium,8120,Low,3.0,Better,2.0,7.0,2011.0
+714.0,No,Travel_Frequently,Sales,5+ yrs,Sales Executive,Very High,4647,Medium,3.0,Better,6.0,2.0,2012.0
+715.0,No,Travel_Rarely,Research & Development,1-3 yrs,Research Scientist,Very High,4680,Low,2.0,Better,1.0,2.0,2011.0
+716.0,No,Travel_Rarely,Research & Development,5+ yrs,Laboratory Technician,High,3221,Medium,3.0,Better,20.0,2.0,2024.0
+717.0,No,Travel_Rarely,Research & Development,5+ yrs,Healthcare Representative,Medium,8621,Medium,3.0,Best,8.0,7.0,2022.0
+720.0,Yes,Travel_Rarely,Sales,0-1 yrs,Sales Executive,High,4577,Medium,3.0,Better,2.0,4.0,2012.0
+721.0,No,Travel_Rarely,Research & Development,0-1 yrs,Healthcare Representative,High,4553,Medium,4.0,Better,20.0,7.0,2014.0
+722.0,No,Travel_Rarely,Sales,0-1 yrs,Sales Executive,Very High,5396,Medium,2.0,Good,10.0,6.0,2023.0
+723.0,Yes,Travel_Frequently,Sales,0-1 yrs,Sales Executive,High,6796,Low,4.0,Better,4.0,7.0,2026.0
+724.0,No,Travel_Rarely,Research & Development,0-1 yrs,Healthcare Representative,Very High,7625,Low,4.0,Good,9.0,6.0,2017.0
+725.0,No,Travel_Rarely,Research & Development,1-3 yrs,Manufacturing Director,Low,7412,High,3.0,Better,9.0,3.0,2006.0
+727.0,No,Travel_Rarely,Research & Development,5+ yrs,Research Director,Very High,11159,Low,6.0,Better,7.0,1.0,2012.0
+728.0,No,Travel_Rarely,Sales,5+ yrs,Sales Executive,Low,4960,High,2.0,Better,7.0,7.0,2023.0
+729.0,No,Travel_Frequently,Sales,5+ yrs,Sales Executive,Low,10475,High,2.0,Better,18.0,7.0,2011.0
+730.0,No,Travel_Rarely,Research & Development,1-3 yrs,Research Director,High,14814,Low,3.0,Better,5.0,3.0,2013.0
+731.0,No,Travel_Rarely,Human Resources,5+ yrs,Manager,Very High,19141,Medium,2.0,Good,21.0,5.0,2010.0
+732.0,No,Travel_Rarely,Sales,0-1 yrs,Sales Executive,Low,5405,High,1.0,Better,2.0,9.0,2026.0
+733.0,No,Travel_Frequently,Research & Development,1-3 yrs,Manufacturing Director,Low,8793,Low,4.0,Good,9.0,7.0,2013.0
+734.0,No,Travel_Rarely,Human Resources,5+ yrs,Manager,High,19189,High,3.0,Better,22.0,10.0,2006.0
+738.0,No,Travel_Rarely,Sales,1-3 yrs,Sales Representative,Medium,3875,High,2.0,Better,2.0,10.0,2005.0
+741.0,Yes,Travel_Rarely,Research & Development,1-3 yrs,Research Scientist,Medium,2216,Medium,4.0,Better,7.0,2.0,2024.0
+742.0,No,Non-Travel,Research & Development,5+ yrs,Research Director,Low,11713,Medium,2.0,Better,8.0,8.0,2015.0
+743.0,No,Travel_Rarely,Research & Development,0-1 yrs,Manufacturing Director,High,7861,High,4.0,Best,1.0,7.0,2006.0
+744.0,No,Non-Travel,Research & Development,5+ yrs,Laboratory Technician,High,3708,Low,5.0,Better,5.0,4.0,2007.0
+746.0,No,Travel_Frequently,Sales,1-3 yrs,Sales Executive,High,13770,High,2.0,Good,22.0,1.0,2007.0
+747.0,No,Travel_Rarely,Sales,0-1 yrs,Sales Executive,Very High,5304,Medium,2.0,Good,8.0,10.0,2016.0
+749.0,No,Travel_Rarely,Sales,1-3 yrs,Sales Representative,High,2642,Medium,6.0,Better,1.0,9.0,2014.0
+752.0,Yes,Travel_Frequently,Research & Development,0-1 yrs,Research Scientist,High,2759,High,2.0,Better,2.0,2.0,2020.0
+754.0,No,Travel_Frequently,Sales,0-1 yrs,Sales Executive,Very High,6804,Low,5.0,Better,2.0,3.0,2013.0
+757.0,No,Travel_Rarely,Research & Development,5+ yrs,Healthcare Representative,High,6142,Medium,2.0,Better,5.0,5.0,2024.0
+758.0,No,Travel_Rarely,Research & Development,0-1 yrs,Laboratory Technician,Low,2500,Medium,2.0,Best,4.0,1.0,2018.0
+760.0,No,Travel_Rarely,Human Resources,0-1 yrs,Human Resources,Medium,6389,Low,3.0,Bad,8.0,2.0,2017.0
+762.0,No,Travel_Rarely,Research & Development,5+ yrs,Healthcare Representative,Very High,11103,Low,1.0,Good,10.0,3.0,2013.0
+763.0,No,Travel_Rarely,Research & Development,0-1 yrs,Research Scientist,Very High,2342,High,2.0,Good,4.0,6.0,2025.0
+764.0,No,Travel_Rarely,Research & Development,1-3 yrs,Healthcare Representative,Low,6811,Low,2.0,Bad,7.0,5.0,2016.0
+766.0,No,Travel_Rarely,Sales,5+ yrs,Sales Representative,Medium,2297,Low,2.0,Better,2.0,7.0,2018.0
+769.0,No,Travel_Rarely,Research & Development,0-1 yrs,Laboratory Technician,Very High,2450,Low,4.0,Better,2.0,10.0,2015.0
+771.0,No,Non-Travel,Research & Development,1-3 yrs,Healthcare Representative,Low,5093,High,2.0,Best,1.0,8.0,2006.0
+772.0,No,Travel_Frequently,Research & Development,5+ yrs,Laboratory Technician,Very High,5309,Medium,2.0,Better,10.0,10.0,2014.0
+773.0,No,Travel_Rarely,Research & Development,0-1 yrs,Research Scientist,High,3057,Medium,0.0,Bad,1.0,1.0,2022.0
+775.0,No,Travel_Rarely,Research & Development,1-3 yrs,Manufacturing Director,Low,5121,Low,3.0,Better,0.0,3.0,2007.0
+776.0,No,Travel_Rarely,Sales,0-1 yrs,Manager,Low,16856,High,3.0,Best,34.0,9.0,2005.0
+780.0,Yes,Travel_Rarely,Research & Development,0-1 yrs,Research Scientist,Very High,2686,Low,2.0,Good,10.0,8.0,2008.0
+781.0,No,Travel_Rarely,Sales,0-1 yrs,Sales Executive,Very High,6180,Low,5.0,Good,6.0,7.0,2024.0
+783.0,No,Travel_Rarely,Sales,0-1 yrs,Sales Representative,High,6632,High,3.0,Better,8.0,2.0,2012.0
+784.0,No,Travel_Rarely,Research & Development,1-3 yrs,Research Scientist,High,3505,High,3.0,Better,2.0,6.0,2017.0
+785.0,Yes,Travel_Frequently,Sales,0-1 yrs,Sales Executive,High,6397,Medium,2.0,Better,5.0,5.0,2024.0
+786.0,No,Travel_Rarely,Sales,5+ yrs,Sales Executive,Very High,6274,Medium,5.0,Better,6.0,5.0,2025.0
+787.0,Yes,Travel_Rarely,Research & Development,0-1 yrs,Manager,Low,19859,High,2.0,Better,5.0,10.0,2022.0
+789.0,No,Non-Travel,Sales,5+ yrs,Sales Executive,Low,7587,Low,1.0,Better,10.0,5.0,2012.0
+791.0,No,Non-Travel,Research & Development,1-3 yrs,Research Scientist,Very High,4258,Medium,3.0,Better,4.0,8.0,2023.0
+792.0,No,Travel_Frequently,Research & Development,1-3 yrs,Laboratory Technician,Very High,4364,High,2.0,Better,2.0,10.0,2012.0
+793.0,No,Travel_Rarely,Research & Development,1-3 yrs,Healthcare Representative,High,4335,High,3.0,Good,8.0,9.0,2006.0
+796.0,Yes,Travel_Rarely,Sales,0-1 yrs,Sales Executive,Low,5326,Medium,2.0,Good,4.0,6.0,2010.0
+797.0,No,Travel_Rarely,Research & Development,1-3 yrs,Research Scientist,Very High,3280,High,2.0,Better,4.0,7.0,2024.0
+799.0,No,Travel_Rarely,Research & Development,0-1 yrs,Manufacturing Director,Low,5485,Low,4.0,Better,5.0,7.0,2024.0
+800.0,No,Travel_Frequently,Sales,5+ yrs,Sales Executive,Very High,4342,Medium,3.0,Better,4.0,6.0,2008.0
+802.0,No,Travel_Rarely,Research & Development,0-1 yrs,Research Scientist,Low,2782,High,3.0,Good,5.0,3.0,2019.0
+803.0,No,Travel_Frequently,Research & Development,5+ yrs,Manufacturing Director,Low,5980,Medium,2.0,Better,15.0,9.0,2023.0
+804.0,No,Travel_Rarely,Research & Development,5+ yrs,Research Scientist,Low,4381,High,3.0,Better,6.0,5.0,2026.0
+805.0,No,Travel_Rarely,Sales,5+ yrs,Sales Representative,Very High,2572,Medium,1.0,Good,3.0,9.0,2023.0
+806.0,No,Travel_Rarely,Research & Development,0-1 yrs,Laboratory Technician,High,3833,Medium,2.0,Better,2.0,7.0,2019.0
+807.0,No,Travel_Frequently,Research & Development,5+ yrs,Healthcare Representative,Medium,4244,Medium,2.0,Better,8.0,4.0,2008.0
+808.0,No,Travel_Rarely,Sales,1-3 yrs,Sales Executive,Low,6500,High,1.0,Better,3.0,8.0,2015.0
+809.0,No,Travel_Frequently,Research & Development,5+ yrs,Manager,Very High,18430,High,4.0,Good,24.0,3.0,2009.0
+811.0,Yes,Travel_Rarely,Research & Development,5+ yrs,Laboratory Technician,Low,1601,High,2.0,Better,0.0,9.0,2026.0
+812.0,No,Non-Travel,Research & Development,1-3 yrs,Laboratory Technician,Medium,2694,High,4.0,Better,1.0,3.0,2013.0
+813.0,No,Travel_Rarely,Research & Development,1-3 yrs,Laboratory Technician,High,3149,High,3.0,Better,5.0,10.0,2025.0
+815.0,No,Travel_Rarely,Research & Development,1-3 yrs,Research Director,High,17639,Medium,3.0,Better,4.0,1.0,2007.0
+816.0,Yes,Travel_Rarely,Research & Development,1-3 yrs,Laboratory Technician,Low,2319,Medium,1.0,Better,1.0,8.0,2018.0
+817.0,No,Travel_Rarely,Research & Development,1-3 yrs,Research Director,High,11691,High,3.0,Best,13.0,2.0,2013.0
+819.0,Yes,Travel_Rarely,Sales,5+ yrs,Sales Executive,Low,5324,Medium,3.0,Better,3.0,6.0,2026.0
+820.0,No,Travel_Rarely,Research & Development,5+ yrs,Manager,Very High,16752,High,3.0,Good,26.0,3.0,2020.0
+823.0,No,Travel_Rarely,Research & Development,1-3 yrs,Manufacturing Director,Medium,5228,High,2.0,Better,9.0,10.0,2023.0
+824.0,No,Travel_Rarely,Research & Development,5+ yrs,Research Scientist,High,2700,Medium,3.0,Better,10.0,6.0,2013.0
+825.0,Yes,Travel_Rarely,Research & Development,5+ yrs,Research Director,Medium,19246,High,2.0,Better,31.0,8.0,2014.0
+826.0,No,Travel_Rarely,Research & Development,1-3 yrs,Research Scientist,High,2506,Medium,0.0,Better,2.0,4.0,2018.0
+827.0,No,Travel_Rarely,Research & Development,1-3 yrs,Manufacturing Director,Very High,6062,Low,4.0,Better,4.0,1.0,2017.0
+828.0,Yes,Travel_Rarely,Research & Development,0-1 yrs,Research Scientist,High,4382,Low,3.0,Good,2.0,10.0,2008.0
+829.0,No,Travel_Rarely,Human Resources,0-1 yrs,Human Resources,Medium,2143,Low,2.0,Better,5.0,2.0,2011.0
+830.0,No,Travel_Rarely,Research & Development,5+ yrs,Manufacturing Director,High,6162,Medium,3.0,Better,14.0,4.0,2026.0
+832.0,No,Travel_Frequently,Research & Development,0-1 yrs,Laboratory Technician,High,5094,Medium,6.0,Better,1.0,8.0,2006.0
+833.0,No,Travel_Rarely,Research & Development,0-1 yrs,Manufacturing Director,Very High,6877,Medium,4.0,Good,0.0,2.0,2012.0
+834.0,No,Travel_Rarely,Research & Development,0-1 yrs,Research Scientist,High,2274,High,3.0,Better,1.0,9.0,2015.0
+836.0,No,Travel_Rarely,Research & Development,0-1 yrs,Manufacturing Director,Medium,4434,Low,3.0,Good,9.0,4.0,2019.0
+837.0,No,Travel_Frequently,Research & Development,0-1 yrs,Healthcare Representative,Low,6288,High,3.0,Good,4.0,5.0,2011.0
+838.0,No,Travel_Frequently,Research & Development,0-1 yrs,Research Scientist,Very High,2553,Medium,3.0,Better,5.0,7.0,2026.0
+840.0,Yes,Travel_Rarely,Sales,5+ yrs,Sales Executive,Very High,7654,Low,3.0,Best,9.0,6.0,2023.0
+842.0,Yes,Travel_Rarely,Sales,0-1 yrs,Sales Executive,Very High,5160,Low,3.0,Good,9.0,1.0,2021.0
+843.0,No,Travel_Rarely,Research & Development,5+ yrs,Research Director,Low,17159,Low,3.0,Better,4.0,1.0,2022.0
+844.0,No,Travel_Rarely,Research & Development,0-1 yrs,Research Director,Very High,12808,High,3.0,Better,9.0,1.0,2008.0
+845.0,No,Travel_Rarely,Research & Development,5+ yrs,Manufacturing Director,High,10221,High,3.0,Best,8.0,9.0,2010.0
+846.0,No,Travel_Rarely,Sales,0-1 yrs,Sales Executive,Medium,4779,Low,2.0,Better,8.0,4.0,2017.0
+847.0,No,Travel_Rarely,Human Resources,1-3 yrs,Human Resources,Very High,3737,Low,1.0,Bad,3.0,9.0,2013.0
+848.0,Yes,Travel_Frequently,Research & Development,5+ yrs,Research Scientist,High,2366,High,2.0,Better,8.0,5.0,2025.0
+850.0,No,Non-Travel,Research & Development,0-1 yrs,Research Scientist,Very High,1706,Low,6.0,Good,0.0,4.0,2018.0
+851.0,No,Travel_Rarely,Sales,1-3 yrs,Manager,High,16307,Medium,2.0,Good,20.0,7.0,2009.0
+852.0,No,Travel_Rarely,Research & Development,1-3 yrs,Healthcare Representative,Medium,5933,Medium,2.0,Good,5.0,8.0,2022.0
+854.0,No,Travel_Rarely,Research & Development,0-1 yrs,Research Scientist,Low,3424,High,3.0,Good,4.0,6.0,2012.0
+855.0,No,Travel_Rarely,Sales,0-1 yrs,Sales Executive,Low,4037,High,5.0,Better,9.0,2.0,2014.0
+856.0,No,Travel_Rarely,Research & Development,1-3 yrs,Research Scientist,Low,2559,Medium,3.0,Good,6.0,8.0,2019.0
+857.0,No,Travel_Rarely,Sales,5+ yrs,Sales Executive,Very High,6201,Low,1.0,Good,18.0,9.0,2020.0
+859.0,No,Travel_Rarely,Sales,5+ yrs,Sales Executive,Very High,4403,Medium,3.0,Good,5.0,3.0,2015.0
+861.0,No,Travel_Frequently,Research & Development,0-1 yrs,Research Scientist,Very High,3761,High,3.0,Good,5.0,3.0,2008.0
+862.0,No,Travel_Rarely,Sales,0-1 yrs,Sales Executive,Very High,10934,Medium,3.0,Better,5.0,9.0,2014.0
+864.0,No,Travel_Rarely,Sales,0-1 yrs,Sales Executive,Low,10761,High,2.0,Better,5.0,3.0,2009.0
+865.0,No,Travel_Rarely,Research & Development,1-3 yrs,Research Scientist,High,5175,High,3.0,Good,5.0,4.0,2005.0
+867.0,No,Travel_Frequently,Research & Development,1-3 yrs,Manufacturing Director,Very High,13826,Low,3.0,Better,9.0,1.0,2009.0
+868.0,No,Travel_Rarely,Sales,0-1 yrs,Sales Executive,High,6334,Medium,2.0,Better,1.0,10.0,2024.0
+869.0,No,Travel_Rarely,Human Resources,0-1 yrs,Human Resources,Very High,4936,Low,6.0,Better,5.0,6.0,2020.0
+872.0,No,Travel_Rarely,Research & Development,1-3 yrs,Manufacturing Director,Very High,4775,High,2.0,Bad,2.0,5.0,2023.0
+874.0,No,Travel_Rarely,Research & Development,0-1 yrs,Laboratory Technician,Very High,2818,Medium,2.0,Good,3.0,10.0,2022.0
+875.0,No,Travel_Frequently,Research & Development,0-1 yrs,Research Scientist,Very High,2515,Low,2.0,Better,2.0,4.0,2026.0
+878.0,No,Travel_Rarely,Human Resources,0-1 yrs,Human Resources,Low,2342,High,3.0,Better,5.0,7.0,2026.0
+879.0,No,Travel_Rarely,Sales,5+ yrs,Sales Executive,Low,4194,Low,3.0,Better,5.0,6.0,2008.0
+880.0,No,Travel_Rarely,Research & Development,5+ yrs,Manufacturing Director,High,10685,High,2.0,Better,17.0,3.0,2005.0
+881.0,Yes,Travel_Frequently,Research & Development,0-1 yrs,Research Scientist,Medium,2022,Medium,3.0,Good,10.0,1.0,2007.0
+882.0,No,Non-Travel,Research & Development,5+ yrs,Laboratory Technician,Very High,2314,Low,2.0,Better,3.0,2.0,2018.0
+885.0,No,Travel_Rarely,Sales,5+ yrs,Sales Executive,Low,4256,Medium,1.0,Best,5.0,3.0,2014.0
+887.0,No,Travel_Rarely,Research & Development,0-1 yrs,Research Scientist,Low,3580,Medium,2.0,Better,4.0,10.0,2012.0
+888.0,No,Non-Travel,Research & Development,0-1 yrs,Laboratory Technician,Very High,3162,Medium,2.0,Good,5.0,8.0,2005.0
+889.0,No,Travel_Frequently,Sales,1-3 yrs,Sales Executive,Medium,6524,Low,3.0,Better,10.0,6.0,2021.0
+893.0,No,Travel_Rarely,Sales,5+ yrs,Sales Representative,Medium,2899,Low,3.0,Better,2.0,10.0,2025.0
+894.0,No,Travel_Rarely,Research & Development,5+ yrs,Laboratory Technician,Very High,5231,Medium,1.0,Good,5.0,10.0,2026.0
+895.0,No,Travel_Rarely,Research & Development,0-1 yrs,Research Scientist,Very High,2356,High,2.0,Better,6.0,9.0,2015.0
+896.0,Yes,Travel_Rarely,Sales,5+ yrs,Sales Representative,High,2800,High,3.0,Better,3.0,6.0,2013.0
+897.0,No,Travel_Rarely,Sales,5+ yrs,Sales Executive,Very High,11836,Low,3.0,Better,2.0,5.0,2012.0
+899.0,No,Travel_Rarely,Research & Development,1-3 yrs,Manufacturing Director,Medium,10903,Medium,2.0,Better,13.0,1.0,2024.0
+900.0,No,Travel_Frequently,Sales,5+ yrs,Sales Representative,Very High,2973,High,3.0,Better,5.0,7.0,2021.0
+901.0,No,Travel_Rarely,Research & Development,0-1 yrs,Research Director,Very High,14275,High,0.0,Better,12.0,1.0,2008.0
+902.0,No,Travel_Frequently,Research & Development,0-1 yrs,Healthcare Representative,Very High,5562,Medium,2.0,Good,5.0,1.0,2016.0
+903.0,No,Travel_Rarely,Sales,1-3 yrs,Sales Executive,Very High,4537,High,2.0,Better,7.0,5.0,2013.0
+904.0,No,Non-Travel,Sales,0-1 yrs,Sales Executive,Medium,7642,Medium,2.0,Better,10.0,3.0,2019.0
+905.0,No,Non-Travel,Research & Development,1-3 yrs,Manager,Low,17924,Low,3.0,Better,31.0,8.0,2006.0
+909.0,No,Travel_Rarely,Human Resources,5+ yrs,Human Resources,Very High,5204,Low,2.0,Better,5.0,10.0,2020.0
+910.0,No,Travel_Rarely,Human Resources,1-3 yrs,Human Resources,Medium,2277,High,4.0,Best,4.0,8.0,2024.0
+911.0,Yes,Travel_Rarely,Research & Development,0-1 yrs,Laboratory Technician,Very High,2795,Low,2.0,Bad,1.0,2.0,2020.0
+912.0,No,Travel_Rarely,Research & Development,1-3 yrs,Laboratory Technician,Very High,2532,Medium,5.0,Better,4.0,9.0,2024.0
+913.0,No,Travel_Rarely,Research & Development,0-1 yrs,Research Scientist,Low,2559,Low,0.0,Better,8.0,8.0,2016.0
+916.0,No,Travel_Rarely,Sales,1-3 yrs,Sales Executive,Very High,4908,Medium,3.0,Better,4.0,1.0,2026.0
+918.0,Yes,Travel_Frequently,Research & Development,5+ yrs,Laboratory Technician,Very High,2380,Medium,3.0,Good,1.0,6.0,2009.0
+920.0,No,Travel_Rarely,Research & Development,0-1 yrs,Manufacturing Director,Medium,4765,High,2.0,Best,1.0,5.0,2019.0
+922.0,Yes,Travel_Rarely,Sales,0-1 yrs,Sales Representative,High,2044,Low,3.0,Good,2.0,6.0,2024.0
+923.0,Yes,Travel_Rarely,Research & Development,5+ yrs,Research Scientist,Very High,2693,High,3.0,Good,1.0,1.0,2015.0
+924.0,No,Travel_Rarely,Research & Development,1-3 yrs,Healthcare Representative,Very High,6586,Low,2.0,Good,16.0,8.0,2019.0
+925.0,No,Travel_Rarely,Sales,0-1 yrs,Sales Representative,Very High,3294,High,3.0,Good,3.0,9.0,2015.0
+926.0,Yes,Travel_Rarely,Research & Development,5+ yrs,Manufacturing Director,High,4171,Medium,3.0,Best,3.0,2.0,2022.0
+927.0,Yes,Travel_Rarely,Research & Development,5+ yrs,Laboratory Technician,Very High,2778,Medium,1.0,Good,7.0,9.0,2019.0
+930.0,No,Travel_Rarely,Research & Development,1-3 yrs,Research Scientist,High,2377,High,2.0,Better,2.0,8.0,2006.0
+932.0,Yes,Travel_Rarely,Research & Development,5+ yrs,Laboratory Technician,Low,2404,Low,2.0,Bad,2.0,6.0,2025.0
+933.0,No,Travel_Rarely,Research & Development,1-3 yrs,Research Scientist,High,2318,High,2.0,Better,1.0,7.0,2011.0
+934.0,No,Travel_Rarely,Research & Development,5+ yrs,Laboratory Technician,Medium,2008,Medium,3.0,Better,1.0,9.0,2009.0
+936.0,No,Travel_Rarely,Sales,5+ yrs,Sales Executive,High,6244,Low,6.0,Better,5.0,1.0,2006.0
+939.0,No,Travel_Rarely,Research & Development,5+ yrs,Research Scientist,Low,2799,Low,1.0,Better,3.0,8.0,2011.0
+940.0,No,Travel_Rarely,Research & Development,0-1 yrs,Healthcare Representative,Medium,10552,Medium,3.0,Better,6.0,3.0,2016.0
+941.0,No,Travel_Rarely,Sales,5+ yrs,Sales Representative,High,2329,Low,2.0,Best,7.0,7.0,2006.0
+942.0,No,Travel_Rarely,Research & Development,0-1 yrs,Healthcare Representative,Very High,4014,Low,2.0,Bad,10.0,9.0,2017.0
+944.0,No,Travel_Rarely,Research & Development,0-1 yrs,Laboratory Technician,Medium,7403,High,3.0,Good,26.0,7.0,2007.0
+945.0,No,Travel_Rarely,Research & Development,0-1 yrs,Research Scientist,High,2259,Low,2.0,Good,0.0,6.0,2019.0
+947.0,No,Non-Travel,Sales,1-3 yrs,Sales Executive,High,6932,Low,2.0,Good,9.0,5.0,2007.0
+949.0,No,Travel_Rarely,Research & Development,1-3 yrs,Research Scientist,Very High,4678,Low,6.0,Better,6.0,4.0,2016.0
+950.0,No,Travel_Rarely,Research & Development,5+ yrs,Research Director,Low,13582,Low,3.0,Better,15.0,3.0,2011.0
+951.0,No,Non-Travel,Research & Development,5+ yrs,Laboratory Technician,Medium,2332,Low,3.0,Better,3.0,5.0,2006.0
+952.0,Yes,Travel_Rarely,Sales,5+ yrs,Sales Representative,Medium,2413,High,2.0,Better,1.0,3.0,2021.0
+954.0,No,Travel_Rarely,Sales,1-3 yrs,Sales Executive,Medium,9705,Medium,2.0,Good,1.0,7.0,2013.0
+956.0,No,Travel_Frequently,Sales,5+ yrs,Sales Executive,Low,4294,High,2.0,Better,7.0,7.0,2006.0
+957.0,No,Travel_Rarely,Research & Development,5+ yrs,Laboratory Technician,Low,4721,Low,3.0,Better,18.0,7.0,2009.0
+958.0,No,Travel_Rarely,Research & Development,1-3 yrs,Laboratory Technician,High,2519,High,6.0,Better,11.0,3.0,2021.0
+959.0,Yes,Travel_Rarely,Sales,0-1 yrs,Sales Representative,Medium,2121,Medium,3.0,Best,1.0,6.0,2009.0
+960.0,Yes,Travel_Rarely,Research & Development,0-1 yrs,Laboratory Technician,Low,2973,Medium,2.0,Better,1.0,2.0,2017.0
+961.0,No,Travel_Rarely,Research & Development,0-1 yrs,Healthcare Representative,Very High,5855,Low,2.0,Bad,9.0,4.0,2021.0
+964.0,No,Travel_Frequently,Research & Development,0-1 yrs,Research Scientist,Medium,3617,Low,2.0,Better,1.0,8.0,2018.0
+966.0,No,Travel_Rarely,Research & Development,0-1 yrs,Manufacturing Director,Low,6725,Low,2.0,Best,8.0,1.0,2019.0
+967.0,Yes,Travel_Rarely,Sales,0-1 yrs,Sales Executive,Very High,10325,Medium,6.0,Better,16.0,1.0,2020.0
+969.0,No,Travel_Rarely,Research & Development,5+ yrs,Healthcare Representative,Very High,6949,Low,3.0,Better,5.0,1.0,2019.0
+970.0,Yes,Travel_Rarely,Sales,0-1 yrs,Sales Executive,High,10609,High,2.0,Bad,14.0,8.0,2006.0
+972.0,No,Non-Travel,Research & Development,5+ yrs,Laboratory Technician,Medium,4447,Low,5.0,Good,9.0,8.0,2021.0
+974.0,No,Travel_Frequently,Sales,1-3 yrs,Sales Representative,Very High,2157,Low,5.0,Better,3.0,10.0,2011.0
+975.0,No,Travel_Rarely,Sales,5+ yrs,Sales Executive,High,4601,High,3.0,Better,5.0,4.0,2008.0
+976.0,No,Travel_Rarely,Research & Development,1-3 yrs,Manager,Very High,17099,Medium,2.0,Good,9.0,5.0,2019.0
+977.0,Yes,Travel_Rarely,Research & Development,0-1 yrs,Research Scientist,High,2479,High,4.0,Better,1.0,2.0,2010.0
+981.0,No,Travel_Rarely,Sales,1-3 yrs,Manager,High,14852,Low,3.0,Best,17.0,1.0,2007.0
+982.0,No,Travel_Rarely,Sales,0-1 yrs,Sales Executive,High,7264,Medium,2.0,Best,8.0,7.0,2015.0
+983.0,No,Non-Travel,Sales,5+ yrs,Sales Executive,Very High,5666,Medium,1.0,Better,5.0,6.0,2007.0
+984.0,No,Travel_Rarely,Sales,0-1 yrs,Sales Executive,Very High,7823,Medium,2.0,Better,10.0,1.0,2007.0
+985.0,No,Travel_Rarely,Sales,1-3 yrs,Sales Executive,High,7880,Medium,3.0,Better,8.0,7.0,2015.0
+986.0,Yes,Non-Travel,Sales,1-3 yrs,Sales Executive,Medium,13194,Low,2.0,Good,1.0,9.0,2019.0
+987.0,No,Travel_Frequently,Research & Development,5+ yrs,Manufacturing Director,High,5067,High,3.0,Best,19.0,4.0,2024.0
+990.0,No,Non-Travel,Sales,5+ yrs,Sales Executive,Very High,5079,High,3.0,Better,7.0,8.0,2015.0
+991.0,Yes,Non-Travel,Research & Development,0-1 yrs,Research Scientist,Low,2321,High,0.0,Better,3.0,6.0,2012.0
+992.0,No,Non-Travel,Sales,5+ yrs,Manager,High,17444,High,2.0,Better,10.0,3.0,2017.0
+994.0,Yes,Travel_Rarely,Research & Development,1-3 yrs,Research Scientist,Low,2404,Medium,5.0,Better,0.0,4.0,2026.0
+995.0,No,Travel_Rarely,Research & Development,1-3 yrs,Research Scientist,Very High,3452,Medium,4.0,Better,3.0,7.0,2006.0
+996.0,No,Travel_Rarely,Research & Development,0-1 yrs,Laboratory Technician,Very High,2270,High,2.0,Better,5.0,4.0,2025.0
+997.0,No,Travel_Rarely,Research & Development,5+ yrs,Research Director,Very High,17399,Low,1.0,Good,5.0,8.0,2012.0
+998.0,No,Travel_Frequently,Research & Development,1-3 yrs,Healthcare Representative,Medium,5488,High,2.0,Better,6.0,6.0,2017.0
+999.0,No,Travel_Frequently,Research & Development,1-3 yrs,Research Director,High,19419,Medium,2.0,Best,18.0,6.0,2015.0
+1001.0,No,Travel_Rarely,Research & Development,0-1 yrs,Laboratory Technician,Medium,2811,Medium,2.0,Better,2.0,5.0,2011.0
+1002.0,No,Non-Travel,Research & Development,5+ yrs,Laboratory Technician,Low,3633,High,2.0,Better,9.0,10.0,2017.0
+1003.0,No,Travel_Rarely,Sales,0-1 yrs,Sales Executive,Very High,4163,Low,0.0,Better,9.0,8.0,2011.0
+1004.0,Yes,Travel_Rarely,Research & Development,5+ yrs,Research Scientist,High,2132,Medium,2.0,Better,5.0,10.0,2015.0
+1005.0,No,Travel_Rarely,Research & Development,1-3 yrs,Manufacturing Director,High,13973,Medium,2.0,Better,12.0,2.0,2011.0
+1006.0,No,Travel_Frequently,Research & Development,5+ yrs,Research Scientist,High,2684,High,0.0,Good,2.0,10.0,2013.0
+1007.0,No,Travel_Rarely,Research & Development,1-3 yrs,Manufacturing Director,High,10845,Medium,3.0,Better,8.0,7.0,2026.0
+1009.0,No,Travel_Rarely,Research & Development,0-1 yrs,Manufacturing Director,High,4377,Low,6.0,Better,4.0,5.0,2018.0
+1010.0,Yes,Travel_Rarely,Research & Development,1-3 yrs,Laboratory Technician,Medium,3743,Medium,2.0,Bad,4.0,9.0,2024.0
+1011.0,No,Travel_Frequently,Research & Development,1-3 yrs,Manufacturing Director,Low,4148,Medium,1.0,Better,4.0,8.0,2014.0
+1012.0,No,Non-Travel,Research & Development,0-1 yrs,Research Scientist,Very High,1051,High,2.0,Better,0.0,8.0,2023.0
+1013.0,No,Travel_Rarely,Research & Development,5+ yrs,Manufacturing Director,High,10739,High,2.0,Better,10.0,6.0,2023.0
+1014.0,No,Travel_Rarely,Research & Development,5+ yrs,Healthcare Representative,High,10388,Low,3.0,Good,16.0,1.0,2005.0
+1015.0,No,Travel_Rarely,Research & Development,1-3 yrs,Research Director,Low,11416,Low,4.0,Good,8.0,7.0,2025.0
+1016.0,Yes,Travel_Rarely,Research & Development,5+ yrs,Research Scientist,Low,2600,High,2.0,Better,1.0,2.0,2006.0
+1017.0,Yes,Travel_Frequently,Research & Development,0-1 yrs,Laboratory Technician,Medium,2422,High,3.0,Better,3.0,5.0,2008.0
+1018.0,No,Travel_Rarely,Research & Development,0-1 yrs,Manufacturing Director,Very High,5472,High,2.0,Better,8.0,3.0,2009.0
+1019.0,No,Travel_Rarely,Research & Development,1-3 yrs,Laboratory Technician,Low,2451,High,3.0,Good,4.0,10.0,2017.0
+1022.0,No,Travel_Rarely,Research & Development,0-1 yrs,Healthcare Representative,High,4240,High,0.0,Better,2.0,6.0,2010.0
+1024.0,No,Travel_Rarely,Research & Development,0-1 yrs,Healthcare Representative,High,10999,High,3.0,Better,15.0,8.0,2014.0
+1025.0,No,Travel_Rarely,Research & Development,1-3 yrs,Manufacturing Director,High,5003,Medium,6.0,Better,2.0,4.0,2022.0
+1026.0,No,Travel_Rarely,Research & Development,0-1 yrs,Manufacturing Director,Very High,12742,High,3.0,Better,21.0,6.0,2014.0
+1027.0,No,Travel_Rarely,Research & Development,1-3 yrs,Manufacturing Director,Very High,4227,High,2.0,Better,3.0,2.0,2015.0
+1028.0,No,Travel_Rarely,Research & Development,1-3 yrs,Laboratory Technician,Very High,3917,High,4.0,Good,3.0,2.0,2014.0
+1029.0,No,Travel_Rarely,Sales,5+ yrs,Manager,High,18303,Low,3.0,Best,1.0,10.0,2012.0
+1030.0,No,Travel_Rarely,Research & Development,5+ yrs,Laboratory Technician,Very High,2380,Low,5.0,Better,1.0,3.0,2016.0
+1032.0,No,Travel_Rarely,Research & Development,5+ yrs,Manufacturing Director,Very High,13726,High,4.0,Better,5.0,7.0,2006.0
+1033.0,Yes,Travel_Rarely,Research & Development,5+ yrs,Healthcare Representative,Medium,4777,High,2.0,Bad,1.0,2.0,2020.0
+1034.0,No,Travel_Frequently,Research & Development,5+ yrs,Healthcare Representative,Medium,6385,High,3.0,Better,8.0,4.0,2008.0
+1035.0,No,Non-Travel,Research & Development,0-1 yrs,Research Director,High,19973,Medium,3.0,Better,21.0,4.0,2022.0
+1036.0,No,Travel_Rarely,Sales,0-1 yrs,Sales Executive,Very High,6861,High,1.0,Better,1.0,4.0,2015.0
+1037.0,Yes,Non-Travel,Sales,5+ yrs,Sales Executive,Low,4969,High,6.0,Better,2.0,7.0,2014.0
+1038.0,Yes,Travel_Rarely,Sales,0-1 yrs,Manager,Very High,19845,Medium,3.0,Better,32.0,3.0,2009.0
+1039.0,No,Travel_Rarely,Sales,1-3 yrs,Sales Executive,Very High,13320,Medium,2.0,Better,12.0,8.0,2008.0
+1040.0,No,Non-Travel,Sales,5+ yrs,Sales Executive,High,6347,High,3.0,Better,18.0,10.0,2009.0
+1042.0,Yes,Travel_Rarely,Research & Development,1-3 yrs,Laboratory Technician,Low,2743,High,1.0,Better,17.0,4.0,2012.0
+1043.0,No,Travel_Frequently,Research & Development,1-3 yrs,Manufacturing Director,Low,10880,Low,2.0,Better,21.0,3.0,2013.0
+1044.0,No,Non-Travel,Sales,0-1 yrs,Sales Representative,Very High,2342,Medium,2.0,Good,2.0,8.0,2006.0
+1045.0,No,Travel_Rarely,Sales,1-3 yrs,Manager,Very High,17650,High,4.0,Best,9.0,2.0,2021.0
+1046.0,No,Non-Travel,Research & Development,1-3 yrs,Laboratory Technician,High,4025,Low,2.0,Better,8.0,6.0,2018.0
+1047.0,No,Travel_Rarely,Sales,1-3 yrs,Sales Executive,Very High,9725,Medium,2.0,Good,15.0,10.0,2013.0
+1048.0,No,Travel_Rarely,Sales,1-3 yrs,Manager,Very High,11904,Medium,1.0,Bad,6.0,10.0,2005.0
+1049.0,No,Travel_Rarely,Human Resources,1-3 yrs,Human Resources,Medium,2177,High,3.0,Better,6.0,3.0,2020.0
+1050.0,No,Travel_Frequently,Sales,1-3 yrs,Sales Executive,Medium,7525,Medium,2.0,Better,15.0,2.0,2011.0
+1052.0,Yes,Travel_Rarely,Research & Development,0-1 yrs,Laboratory Technician,High,4834,Low,3.0,Good,1.0,3.0,2017.0
+1053.0,Yes,Travel_Frequently,Research & Development,1-3 yrs,Research Scientist,Low,2042,Medium,2.0,Better,3.0,2.0,2020.0
+1055.0,No,Travel_Rarely,Sales,1-3 yrs,Sales Representative,High,2220,Low,2.0,Better,1.0,5.0,2013.0
+1056.0,No,Travel_Rarely,Sales,5+ yrs,Sales Representative,Medium,1052,Low,5.0,Better,1.0,10.0,2021.0
+1060.0,No,Travel_Frequently,Research & Development,5+ yrs,Research Scientist,High,2821,Medium,2.0,Better,2.0,4.0,2008.0
+1061.0,No,Travel_Rarely,Research & Development,0-1 yrs,Research Director,High,19237,High,2.0,Good,8.0,5.0,2017.0
+1062.0,No,Travel_Rarely,Research & Development,1-3 yrs,Healthcare Representative,Medium,4107,High,3.0,Good,4.0,3.0,2019.0
+1066.0,No,Travel_Rarely,Sales,1-3 yrs,Sales Executive,Low,8396,Low,3.0,Good,7.0,6.0,2010.0
+1068.0,No,Travel_Frequently,Research & Development,1-3 yrs,Research Scientist,High,2007,Low,5.0,Better,5.0,8.0,2012.0
+1069.0,No,Travel_Rarely,Research & Development,5+ yrs,Research Director,Very High,19627,High,0.0,Better,2.0,3.0,2023.0
+1070.0,No,Travel_Rarely,Sales,5+ yrs,Sales Executive,High,10686,Low,4.0,Better,9.0,5.0,2024.0
+1071.0,No,Travel_Frequently,Research & Development,0-1 yrs,Research Scientist,High,2942,High,4.0,Better,5.0,3.0,2026.0
+1073.0,No,Travel_Rarely,Research & Development,1-3 yrs,Manufacturing Director,Very High,8858,High,2.0,Good,14.0,4.0,2021.0
+1074.0,No,Non-Travel,Research & Development,0-1 yrs,Manager,Low,16756,High,3.0,Best,9.0,2.0,2012.0
+1076.0,No,Travel_Rarely,Sales,5+ yrs,Sales Executive,Very High,10798,Low,5.0,Better,1.0,10.0,2012.0
+1077.0,Yes,Travel_Frequently,Sales,0-1 yrs,Sales Representative,Very High,2323,Low,3.0,Better,2.0,5.0,2006.0
+1079.0,Yes,Travel_Rarely,Research & Development,0-1 yrs,Laboratory Technician,Low,1416,Low,6.0,Good,1.0,5.0,2019.0
+1080.0,No,Travel_Rarely,Research & Development,5+ yrs,Research Scientist,Low,4615,Medium,2.0,Better,16.0,3.0,2021.0
+1081.0,Yes,Travel_Rarely,Research & Development,1-3 yrs,Research Scientist,High,2461,High,2.0,Best,10.0,9.0,2014.0
+1082.0,Yes,Non-Travel,Research & Development,0-1 yrs,Healthcare Representative,Low,8722,Low,2.0,Good,10.0,8.0,2020.0
+1083.0,No,Travel_Rarely,Research & Development,0-1 yrs,Laboratory Technician,Low,3955,Low,2.0,Better,5.0,2.0,2011.0
+1084.0,No,Travel_Rarely,Research & Development,1-3 yrs,Manufacturing Director,Low,9957,Medium,1.0,Good,6.0,10.0,2011.0
+1085.0,No,Travel_Rarely,Research & Development,0-1 yrs,Research Scientist,High,3376,High,3.0,Better,10.0,9.0,2025.0
+1088.0,No,Travel_Rarely,Research & Development,5+ yrs,Healthcare Representative,High,8823,High,4.0,Good,19.0,4.0,2008.0
+1092.0,No,Travel_Rarely,Research & Development,5+ yrs,Healthcare Representative,Very High,10322,Medium,6.0,Better,11.0,3.0,2006.0
+1094.0,No,Non-Travel,Research & Development,5+ yrs,Laboratory Technician,High,4621,Low,4.0,Better,3.0,7.0,2025.0
+1096.0,No,Travel_Frequently,Research & Development,1-3 yrs,Manufacturing Director,Medium,10976,High,4.0,Better,3.0,6.0,2025.0
+1097.0,No,Travel_Rarely,Research & Development,5+ yrs,Research Scientist,High,3660,Low,4.0,Best,8.0,1.0,2026.0
+1098.0,Yes,Travel_Rarely,Human Resources,1-3 yrs,Human Resources,Low,10482,Medium,1.0,Better,20.0,3.0,2009.0
+1099.0,No,Travel_Rarely,Research & Development,0-1 yrs,Healthcare Representative,Very High,7119,Medium,2.0,Better,3.0,4.0,2026.0
+1100.0,Yes,Travel_Rarely,Sales,0-1 yrs,Sales Executive,Low,9582,Low,2.0,Better,8.0,2.0,2010.0
+1101.0,Yes,Travel_Frequently,Research & Development,1-3 yrs,Research Scientist,High,4508,Low,4.0,Better,13.0,4.0,2012.0
+1102.0,No,Travel_Rarely,Research & Development,0-1 yrs,Laboratory Technician,High,2207,High,5.0,Good,4.0,1.0,2021.0
+1103.0,No,Travel_Frequently,Research & Development,5+ yrs,Healthcare Representative,Very High,7756,Low,1.0,Good,6.0,10.0,2005.0
+1105.0,No,Travel_Rarely,Sales,0-1 yrs,Sales Executive,Very High,6694,Medium,5.0,Better,1.0,10.0,2024.0
+1106.0,Yes,Travel_Rarely,Research & Development,1-3 yrs,Laboratory Technician,Very High,3691,Low,3.0,Best,7.0,10.0,2015.0
+1107.0,Yes,Travel_Rarely,Research & Development,1-3 yrs,Laboratory Technician,High,2377,Low,0.0,Good,1.0,6.0,2024.0
+1108.0,Yes,Travel_Rarely,Research & Development,5+ yrs,Research Scientist,Medium,2313,High,0.0,Better,2.0,8.0,2026.0
+1109.0,No,Travel_Rarely,Research & Development,0-1 yrs,Manager,Low,17665,Medium,3.0,Better,22.0,7.0,2025.0
+1111.0,Yes,Travel_Frequently,Research & Development,0-1 yrs,Laboratory Technician,Medium,2596,Low,2.0,Better,1.0,3.0,2007.0
+1113.0,Yes,Travel_Frequently,Sales,0-1 yrs,Sales Executive,High,4728,Medium,4.0,Better,0.0,2.0,2025.0
+1114.0,No,Travel_Frequently,Sales,0-1 yrs,Sales Executive,Medium,4302,Low,3.0,Better,3.0,9.0,2015.0
+1115.0,No,Non-Travel,Research & Development,5+ yrs,Research Scientist,Very High,2979,Low,2.0,Better,0.0,9.0,2016.0
+1116.0,No,Non-Travel,Research & Development,5+ yrs,Manager,Very High,16885,Medium,3.0,Good,5.0,2.0,2025.0
+1117.0,No,Non-Travel,Sales,5+ yrs,Sales Executive,High,5593,Medium,2.0,Better,15.0,1.0,2014.0
+1118.0,No,Travel_Rarely,Research & Development,0-1 yrs,Healthcare Representative,Medium,10445,Low,4.0,Better,8.0,7.0,2018.0
+1119.0,No,Travel_Rarely,Sales,5+ yrs,Sales Executive,High,8740,Medium,2.0,Better,8.0,7.0,2006.0
+1120.0,No,Travel_Rarely,Research & Development,5+ yrs,Research Scientist,Very High,2514,High,1.0,Better,7.0,5.0,2023.0
+1121.0,No,Travel_Rarely,Research & Development,1-3 yrs,Manufacturing Director,Medium,7655,High,3.0,Good,9.0,9.0,2011.0
+1124.0,No,Travel_Rarely,Sales,1-3 yrs,Manager,High,17465,High,3.0,Better,12.0,3.0,2010.0
+1125.0,No,Travel_Rarely,Sales,1-3 yrs,Sales Executive,Medium,7351,Medium,2.0,Better,1.0,5.0,2008.0
+1126.0,No,Travel_Frequently,Research & Development,0-1 yrs,Manufacturing Director,Low,10820,Low,1.0,Better,8.0,8.0,2016.0
+1127.0,Yes,Travel_Frequently,Research & Development,0-1 yrs,Healthcare Representative,Very High,12169,High,4.0,Better,18.0,1.0,2012.0
+1128.0,No,Travel_Rarely,Research & Development,0-1 yrs,Research Director,High,19626,High,2.0,Best,20.0,7.0,2015.0
+1131.0,No,Travel_Rarely,Research & Development,1-3 yrs,Research Scientist,Medium,2070,High,6.0,Best,2.0,8.0,2021.0
+1132.0,No,Non-Travel,Research & Development,0-1 yrs,Laboratory Technician,Medium,6782,High,2.0,Good,5.0,3.0,2014.0
+1133.0,No,Non-Travel,Research & Development,1-3 yrs,Manufacturing Director,Very High,7779,High,0.0,Better,11.0,2.0,2005.0
+1135.0,No,Travel_Frequently,Sales,0-1 yrs,Sales Representative,Very High,2791,Low,4.0,Better,2.0,7.0,2021.0
+1136.0,No,Travel_Rarely,Research & Development,5+ yrs,Research Scientist,Medium,3201,High,2.0,Bad,5.0,7.0,2024.0
+1137.0,No,Travel_Frequently,Sales,1-3 yrs,Sales Executive,Very High,4968,Medium,3.0,Better,5.0,6.0,2022.0
+1138.0,No,Travel_Rarely,Sales,5+ yrs,Sales Executive,Medium,13120,Low,3.0,Better,9.0,8.0,2022.0
+1140.0,No,Travel_Frequently,Research & Development,5+ yrs,Manufacturing Director,High,4033,Low,3.0,Good,3.0,5.0,2008.0
+1143.0,No,Travel_Frequently,Research & Development,1-3 yrs,Research Scientist,Medium,3291,Low,2.0,Good,7.0,1.0,2005.0
+1148.0,No,Travel_Rarely,Research & Development,0-1 yrs,Laboratory Technician,Very High,4272,High,3.0,Better,1.0,2.0,2017.0
+1150.0,No,Travel_Rarely,Research & Development,1-3 yrs,Manufacturing Director,Very High,5056,Medium,2.0,Good,10.0,7.0,2010.0
+1152.0,No,Travel_Rarely,Human Resources,1-3 yrs,Human Resources,High,2844,Medium,2.0,Best,7.0,5.0,2014.0
+1154.0,No,Travel_Frequently,Research & Development,1-3 yrs,Research Scientist,High,2703,Low,2.0,Better,3.0,9.0,2025.0
+1156.0,Yes,Non-Travel,Research & Development,5+ yrs,Laboratory Technician,High,1904,Medium,0.0,Better,0.0,8.0,2015.0
+1157.0,Yes,Travel_Rarely,Sales,5+ yrs,Sales Executive,Low,8224,Medium,3.0,Better,5.0,1.0,2021.0
+1158.0,No,Travel_Rarely,Research & Development,1-3 yrs,Laboratory Technician,Very High,4766,Medium,4.0,Better,1.0,4.0,2008.0
+1160.0,Yes,Travel_Frequently,Research & Development,1-3 yrs,Laboratory Technician,High,2610,High,5.0,Good,2.0,2.0,2019.0
+1161.0,No,Travel_Rarely,Research & Development,1-3 yrs,Healthcare Representative,Very High,5731,Medium,2.0,Better,6.0,8.0,2016.0
+1162.0,No,Travel_Rarely,Research & Development,5+ yrs,Research Scientist,High,2539,Medium,0.0,Better,4.0,9.0,2010.0
+1163.0,No,Travel_Rarely,Sales,1-3 yrs,Sales Executive,High,5714,Low,3.0,Good,6.0,8.0,2007.0
+1164.0,No,Travel_Rarely,Human Resources,0-1 yrs,Human Resources,High,4323,Medium,2.0,Bad,5.0,7.0,2009.0
+1165.0,Yes,Travel_Rarely,Sales,5+ yrs,Sales Executive,Low,7336,Low,3.0,Bad,11.0,5.0,2010.0
+1166.0,No,Travel_Frequently,Research & Development,5+ yrs,Research Director,High,13499,Medium,3.0,Good,18.0,6.0,2021.0
+1167.0,Yes,Travel_Frequently,Sales,1-3 yrs,Sales Executive,Low,13758,Medium,2.0,Good,21.0,4.0,2017.0
+1171.0,No,Travel_Rarely,Sales,5+ yrs,Sales Executive,Low,5155,High,3.0,Best,6.0,6.0,2012.0
+1172.0,No,Travel_Rarely,Research & Development,5+ yrs,Laboratory Technician,High,2258,Medium,2.0,Better,8.0,7.0,2012.0
+1173.0,No,Travel_Rarely,Research & Development,0-1 yrs,Laboratory Technician,Medium,3597,Low,2.0,Better,4.0,8.0,2017.0
+1175.0,Yes,Travel_Rarely,Research & Development,1-3 yrs,Laboratory Technician,Very High,2515,High,4.0,Good,1.0,9.0,2024.0
+1177.0,No,Travel_Rarely,Research & Development,0-1 yrs,Laboratory Technician,Very High,4420,Medium,2.0,Better,8.0,3.0,2011.0
+1179.0,No,Travel_Rarely,Sales,1-3 yrs,Sales Executive,High,6578,High,3.0,Better,10.0,3.0,2021.0
+1180.0,No,Travel_Frequently,Research & Development,0-1 yrs,Research Scientist,Very High,4422,Medium,3.0,Bad,1.0,9.0,2022.0
+1182.0,No,Travel_Rarely,Research & Development,0-1 yrs,Manufacturing Director,Medium,10274,Medium,2.0,Best,7.0,8.0,2017.0
+1184.0,No,Travel_Frequently,Research & Development,1-3 yrs,Healthcare Representative,Low,5343,Medium,3.0,Better,13.0,10.0,2019.0
+1185.0,No,Travel_Frequently,Research & Development,5+ yrs,Laboratory Technician,Very High,2376,Low,2.0,Best,2.0,10.0,2024.0
+1188.0,Yes,Travel_Rarely,Sales,0-1 yrs,Sales Executive,High,5346,High,2.0,Good,4.0,4.0,2014.0
+1190.0,No,Non-Travel,Sales,0-1 yrs,Sales Representative,Low,2827,Low,3.0,Better,1.0,1.0,2020.0
+1191.0,No,Travel_Rarely,Research & Development,0-1 yrs,Manager,Low,19943,Medium,2.0,Better,5.0,1.0,2007.0
+1192.0,No,Travel_Rarely,Research & Development,5+ yrs,Laboratory Technician,Very High,3131,Low,5.0,Better,10.0,4.0,2009.0
+1193.0,No,Travel_Rarely,Research & Development,0-1 yrs,Research Scientist,Low,2552,Low,4.0,Better,1.0,4.0,2021.0
+1195.0,No,Travel_Rarely,Research & Development,5+ yrs,Research Scientist,High,4477,Medium,2.0,Good,3.0,2.0,2020.0
+1196.0,No,Travel_Rarely,Research & Development,5+ yrs,Manufacturing Director,Very High,6474,Low,2.0,Good,14.0,4.0,2014.0
+1198.0,No,Travel_Rarely,Research & Development,5+ yrs,Laboratory Technician,High,3033,High,2.0,Good,2.0,5.0,2018.0
+1200.0,Yes,Travel_Rarely,Research & Development,1-3 yrs,Research Scientist,High,2936,Low,4.0,Better,6.0,2.0,2011.0
+1201.0,No,Travel_Rarely,Research & Development,0-1 yrs,Manager,High,18606,Medium,6.0,Better,7.0,4.0,2021.0
+1202.0,No,Travel_Rarely,Research & Development,1-3 yrs,Research Scientist,Very High,2168,Medium,2.0,Good,5.0,8.0,2020.0
+1203.0,Yes,Travel_Frequently,Research & Development,5+ yrs,Research Scientist,Very High,2853,High,5.0,Better,0.0,3.0,2018.0
+1204.0,No,Travel_Rarely,Sales,1-3 yrs,Manager,Low,17048,High,2.0,Better,26.0,8.0,2008.0
+1206.0,No,Non-Travel,Research & Development,1-3 yrs,Research Scientist,High,2290,High,3.0,Better,0.0,7.0,2013.0
+1207.0,No,Travel_Rarely,Human Resources,0-1 yrs,Human Resources,High,3600,Low,2.0,Better,5.0,5.0,2008.0
+1210.0,Yes,Non-Travel,Research & Development,1-3 yrs,Research Scientist,Low,2107,Medium,2.0,Bad,1.0,8.0,2023.0
+1211.0,No,Travel_Rarely,Sales,1-3 yrs,Sales Executive,Low,4115,Medium,3.0,Better,4.0,1.0,2026.0
+1212.0,No,Travel_Frequently,Sales,1-3 yrs,Sales Executive,Medium,4327,Medium,2.0,Better,0.0,8.0,2024.0
+1215.0,No,Travel_Frequently,Research & Development,1-3 yrs,Manager,Low,17856,High,3.0,Better,2.0,5.0,2021.0
+1216.0,No,Travel_Rarely,Research & Development,1-3 yrs,Laboratory Technician,Low,3196,Low,2.0,Better,6.0,7.0,2016.0
+1217.0,No,Travel_Rarely,Research & Development,1-3 yrs,Research Director,Medium,19081,Low,2.0,Better,4.0,1.0,2020.0
+1218.0,No,Travel_Rarely,Sales,1-3 yrs,Sales Executive,Low,8966,High,2.0,Better,7.0,5.0,2018.0
+1219.0,Yes,Travel_Rarely,Research & Development,1-3 yrs,Laboratory Technician,Medium,2210,Low,3.0,Bad,1.0,6.0,2020.0
+1220.0,No,Travel_Frequently,Sales,5+ yrs,Sales Executive,High,4539,High,3.0,Good,10.0,10.0,2010.0
+1221.0,No,Travel_Rarely,Research & Development,0-1 yrs,Laboratory Technician,High,2741,Medium,4.0,Better,7.0,10.0,2019.0
+1224.0,No,Travel_Rarely,Research & Development,0-1 yrs,Laboratory Technician,High,3491,High,4.0,Good,10.0,1.0,2006.0
+1225.0,No,Travel_Rarely,Research & Development,5+ yrs,Research Scientist,Very High,4541,High,3.0,Better,20.0,8.0,2012.0
+1226.0,No,Travel_Rarely,Sales,5+ yrs,Sales Representative,Very High,2678,Low,2.0,Better,2.0,3.0,2012.0
+1228.0,No,Travel_Rarely,Research & Development,1-3 yrs,Manufacturing Director,Very High,7379,High,3.0,Good,6.0,8.0,2024.0
+1231.0,No,Non-Travel,Human Resources,0-1 yrs,Human Resources,Low,6272,Medium,3.0,Best,4.0,7.0,2020.0
+1233.0,No,Travel_Rarely,Sales,5+ yrs,Sales Executive,Very High,5220,Low,3.0,Better,11.0,2.0,2025.0
+1234.0,No,Travel_Frequently,Research & Development,0-1 yrs,Laboratory Technician,Medium,2743,Medium,2.0,Better,2.0,4.0,2012.0
+1235.0,No,Travel_Frequently,Research & Development,1-3 yrs,Research Scientist,High,4998,High,2.0,Better,8.0,4.0,2023.0
+1237.0,No,Travel_Rarely,Research & Development,5+ yrs,Manufacturing Director,Low,10252,Medium,2.0,Better,7.0,8.0,2017.0
+1238.0,No,Travel_Rarely,Research & Development,0-1 yrs,Research Scientist,Very High,2781,High,5.0,Better,14.0,5.0,2025.0
+1239.0,No,Travel_Rarely,Sales,5+ yrs,Sales Executive,Medium,6852,Medium,2.0,Best,5.0,3.0,2016.0
+1240.0,No,Travel_Rarely,Sales,5+ yrs,Sales Executive,Very High,4950,Low,4.0,Better,4.0,4.0,2024.0
+1241.0,No,Travel_Rarely,Research & Development,5+ yrs,Research Scientist,Medium,3579,Medium,2.0,Better,11.0,1.0,2014.0
+1242.0,No,Travel_Frequently,Research & Development,5+ yrs,Research Director,Low,13191,High,6.0,Better,1.0,10.0,2025.0
+1243.0,No,Non-Travel,Sales,0-1 yrs,Sales Executive,Very High,10377,High,6.0,Good,13.0,4.0,2019.0
+1244.0,No,Travel_Rarely,Research & Development,5+ yrs,Research Scientist,Low,2235,Medium,3.0,Good,9.0,1.0,2014.0
+1245.0,No,Travel_Frequently,Research & Development,1-3 yrs,Manufacturing Director,High,10502,Low,2.0,Bad,5.0,5.0,2010.0
+1246.0,No,Travel_Rarely,Research & Development,5+ yrs,Research Scientist,Very High,2011,Medium,5.0,Better,10.0,9.0,2006.0
+1248.0,Yes,Non-Travel,Research & Development,5+ yrs,Research Scientist,Medium,1859,Medium,2.0,Best,1.0,2.0,2013.0
+1249.0,No,Travel_Rarely,Research & Development,1-3 yrs,Research Scientist,Very High,3760,Low,5.0,Better,3.0,6.0,2006.0
+1250.0,No,Travel_Rarely,Research & Development,5+ yrs,Research Director,Very High,17779,High,2.0,Better,10.0,6.0,2023.0
+1251.0,No,Travel_Rarely,Research & Development,5+ yrs,Healthcare Representative,Low,6833,Medium,2.0,Good,6.0,6.0,2008.0
+1252.0,No,Travel_Rarely,Research & Development,5+ yrs,Healthcare Representative,Low,6812,Low,2.0,Better,10.0,10.0,2023.0
+1254.0,No,Travel_Rarely,Sales,0-1 yrs,Sales Executive,Very High,5171,High,2.0,Better,6.0,9.0,2016.0
+1255.0,No,Travel_Rarely,Research & Development,1-3 yrs,Research Director,Very High,19740,High,2.0,Better,8.0,5.0,2007.0
+1256.0,No,Travel_Rarely,Research & Development,5+ yrs,Manager,High,18711,High,2.0,Best,1.0,7.0,2009.0
+1257.0,No,Travel_Frequently,Research & Development,1-3 yrs,Research Scientist,Medium,3692,High,2.0,Good,11.0,8.0,2012.0
+1258.0,No,Travel_Rarely,Research & Development,0-1 yrs,Laboratory Technician,Medium,2559,High,4.0,Good,1.0,1.0,2016.0
+1259.0,No,Travel_Rarely,Research & Development,1-3 yrs,Research Scientist,High,2517,Medium,2.0,Better,5.0,4.0,2021.0
+1260.0,No,Travel_Rarely,Research & Development,0-1 yrs,Healthcare Representative,Very High,6623,Medium,2.0,Better,6.0,2.0,2014.0
+1263.0,No,Travel_Rarely,Research & Development,5+ yrs,Research Director,Very High,18265,High,3.0,Best,1.0,8.0,2016.0
+1264.0,No,Travel_Rarely,Research & Development,0-1 yrs,Research Director,Very High,16124,Low,2.0,Good,7.0,9.0,2022.0
+1265.0,No,Travel_Rarely,Research & Development,0-1 yrs,Research Scientist,High,2585,Low,5.0,Good,1.0,6.0,2022.0
+1267.0,No,Travel_Rarely,Sales,0-1 yrs,Manager,Medium,18213,Medium,5.0,Better,22.0,7.0,2006.0
+1268.0,No,Travel_Rarely,Sales,1-3 yrs,Sales Executive,High,8380,Medium,3.0,Better,9.0,6.0,2018.0
+1269.0,No,Travel_Rarely,Research & Development,0-1 yrs,Research Scientist,Very High,2994,High,2.0,Better,1.0,10.0,2006.0
+1270.0,No,Travel_Rarely,Research & Development,0-1 yrs,Research Scientist,High,1223,Medium,2.0,Better,1.0,7.0,2011.0
+1273.0,Yes,Travel_Frequently,Sales,5+ yrs,Sales Representative,Very High,1118,Medium,4.0,Better,1.0,1.0,2023.0
+1275.0,No,Travel_Rarely,Research & Development,0-1 yrs,Research Scientist,Very High,2875,High,2.0,Good,8.0,8.0,2024.0
+1277.0,Yes,Travel_Rarely,Sales,1-3 yrs,Manager,Medium,18824,Medium,2.0,Better,24.0,2.0,2022.0
+1278.0,No,Non-Travel,Research & Development,5+ yrs,Healthcare Representative,Medium,13577,Medium,3.0,Better,33.0,5.0,2016.0
+1279.0,Yes,Travel_Frequently,Research & Development,5+ yrs,Laboratory Technician,High,2625,Medium,2.0,Bad,2.0,6.0,2026.0
+1280.0,No,Travel_Rarely,Sales,1-3 yrs,Manager,Medium,18789,High,2.0,Better,11.0,4.0,2016.0
+1281.0,No,Travel_Rarely,Sales,1-3 yrs,Sales Executive,Low,4538,High,3.0,Better,3.0,4.0,2024.0
+1282.0,No,Travel_Frequently,Sales,5+ yrs,Manager,Medium,19847,Medium,5.0,Good,29.0,7.0,2014.0
+1283.0,No,Travel_Rarely,Research & Development,0-1 yrs,Manufacturing Director,Very High,10512,Medium,6.0,Good,9.0,2.0,2023.0
+1285.0,No,Travel_Frequently,Research & Development,5+ yrs,Laboratory Technician,Medium,4444,High,2.0,Best,11.0,7.0,2022.0
+1286.0,No,Travel_Frequently,Research & Development,0-1 yrs,Laboratory Technician,High,2154,Medium,2.0,Good,4.0,10.0,2012.0
+1288.0,No,Travel_Rarely,Research & Development,0-1 yrs,Manager,Low,19190,Medium,4.0,Good,25.0,8.0,2007.0
+1289.0,No,Travel_Frequently,Human Resources,1-3 yrs,Human Resources,Medium,4490,Low,5.0,Best,10.0,9.0,2026.0
+1291.0,No,Travel_Rarely,Research & Development,5+ yrs,Research Scientist,High,3506,Low,3.0,Better,3.0,6.0,2015.0
+1292.0,No,Travel_Rarely,Research & Development,1-3 yrs,Research Scientist,Medium,2372,High,2.0,Better,1.0,2.0,2015.0
+1293.0,No,Travel_Rarely,Sales,1-3 yrs,Sales Executive,Very High,10231,High,3.0,Best,21.0,7.0,2008.0
+1294.0,No,Travel_Rarely,Research & Development,5+ yrs,Manufacturing Director,Medium,5410,Medium,2.0,Better,16.0,6.0,2026.0
+1295.0,Yes,Travel_Rarely,Research & Development,5+ yrs,Healthcare Representative,Very High,7978,Low,2.0,Better,10.0,8.0,2006.0
+1296.0,No,Travel_Frequently,Research & Development,1-3 yrs,Laboratory Technician,Very High,3867,High,2.0,Better,2.0,3.0,2023.0
+1297.0,No,Travel_Frequently,Research & Development,0-1 yrs,Laboratory Technician,High,2838,Medium,6.0,Good,7.0,5.0,2023.0
+1298.0,No,Non-Travel,Research & Development,5+ yrs,Manufacturing Director,High,4695,Low,3.0,Better,8.0,5.0,2011.0
+1299.0,Yes,Travel_Rarely,Research & Development,1-3 yrs,Laboratory Technician,High,3339,Medium,2.0,Better,7.0,10.0,2019.0
+1301.0,No,Travel_Rarely,Research & Development,1-3 yrs,Research Scientist,Low,2080,High,2.0,Good,3.0,7.0,2017.0
+1303.0,No,Travel_Rarely,Research & Development,5+ yrs,Research Scientist,Medium,2096,Low,3.0,Good,2.0,6.0,2009.0
+1304.0,No,Travel_Rarely,Sales,0-1 yrs,Sales Executive,Very High,6209,Medium,4.0,Best,10.0,1.0,2021.0
+1306.0,No,Travel_Frequently,Research & Development,0-1 yrs,Manager,Medium,18061,Low,4.0,Better,0.0,2.0,2007.0
+1307.0,No,Travel_Rarely,Research & Development,1-3 yrs,Manager,Medium,17123,High,4.0,Better,19.0,9.0,2015.0
+1308.0,No,Travel_Rarely,Research & Development,1-3 yrs,Research Scientist,High,2372,Medium,3.0,Better,2.0,3.0,2007.0
+1309.0,Yes,Travel_Rarely,Research & Development,0-1 yrs,Laboratory Technician,High,4883,High,3.0,Better,10.0,2.0,2019.0
+1310.0,Yes,Travel_Rarely,Research & Development,0-1 yrs,Research Scientist,Low,3904,Low,2.0,Better,5.0,10.0,2015.0
+1311.0,No,Travel_Rarely,Research & Development,0-1 yrs,Laboratory Technician,Very High,4627,Low,6.0,Better,9.0,7.0,2020.0
+1312.0,No,Travel_Rarely,Research & Development,1-3 yrs,Healthcare Representative,High,7094,Low,0.0,Better,7.0,6.0,2005.0
+1314.0,No,Travel_Rarely,Human Resources,1-3 yrs,Human Resources,Low,3423,High,3.0,Best,7.0,10.0,2008.0
+1315.0,No,Non-Travel,Research & Development,5+ yrs,Laboratory Technician,Very High,6674,Medium,6.0,Better,9.0,2.0,2020.0
+1317.0,No,Travel_Rarely,Research & Development,1-3 yrs,Research Director,Low,16880,Low,2.0,Better,3.0,9.0,2011.0
+1318.0,Yes,Travel_Rarely,Sales,1-3 yrs,Sales Executive,Medium,9094,High,2.0,Better,5.0,10.0,2014.0
+1319.0,Yes,Travel_Rarely,Sales,0-1 yrs,Sales Executive,Medium,8446,Medium,2.0,Good,8.0,2.0,2024.0
+1321.0,No,Travel_Rarely,Research & Development,5+ yrs,Manager,Low,11916,Low,2.0,Better,9.0,9.0,2026.0
+1322.0,No,Travel_Rarely,Research & Development,1-3 yrs,Manufacturing Director,High,4534,Medium,6.0,Better,8.0,6.0,2016.0
+1324.0,No,Non-Travel,Sales,1-3 yrs,Sales Executive,High,9852,High,5.0,Good,10.0,3.0,2026.0
+1329.0,No,Non-Travel,Sales,1-3 yrs,Sales Executive,Medium,6151,Low,4.0,Better,19.0,7.0,2026.0
+1331.0,Yes,Travel_Frequently,Sales,5+ yrs,Sales Representative,Medium,2302,Medium,2.0,Best,3.0,7.0,2024.0
+1333.0,Yes,Travel_Rarely,Research & Development,1-3 yrs,Laboratory Technician,Low,2362,Low,4.0,Best,3.0,3.0,2012.0
+1334.0,No,Non-Travel,Research & Development,0-1 yrs,Manager,High,17861,High,3.0,Good,20.0,9.0,2011.0
+1336.0,No,Travel_Rarely,Research & Development,1-3 yrs,Manager,High,19187,Low,5.0,Better,19.0,2.0,2013.0
+1338.0,No,Travel_Rarely,Human Resources,1-3 yrs,Manager,Medium,19717,Low,4.0,Better,7.0,7.0,2024.0
+1340.0,No,Non-Travel,Research & Development,1-3 yrs,Research Scientist,High,3544,High,0.0,Better,4.0,5.0,2014.0
+1344.0,No,Travel_Rarely,Research & Development,0-1 yrs,Healthcare Representative,Very High,8500,High,0.0,Good,9.0,4.0,2017.0
+1346.0,No,Travel_Rarely,Research & Development,1-3 yrs,Research Scientist,Very High,4661,High,4.0,Better,9.0,4.0,2015.0
+1349.0,No,Travel_Frequently,Sales,5+ yrs,Sales Executive,Low,4103,High,2.0,Better,9.0,6.0,2011.0
+1350.0,No,Travel_Frequently,Research & Development,5+ yrs,Research Scientist,High,4249,High,3.0,Better,9.0,3.0,2022.0
+1352.0,No,Travel_Rarely,Human Resources,5+ yrs,Manager,Medium,14026,Low,2.0,Better,33.0,8.0,2020.0
+1355.0,No,Travel_Rarely,Sales,1-3 yrs,Sales Executive,Low,6893,Low,3.0,Better,7.0,6.0,2005.0
+1356.0,No,Travel_Rarely,Sales,1-3 yrs,Sales Executive,Low,6125,Low,6.0,Best,10.0,1.0,2022.0
+1358.0,No,Travel_Rarely,Research & Development,5+ yrs,Laboratory Technician,Very High,3669,High,6.0,Good,3.0,5.0,2007.0
+1360.0,Yes,Travel_Rarely,Research & Development,0-1 yrs,Manufacturing Director,Low,10008,High,0.0,Good,10.0,9.0,2006.0
+1361.0,No,Travel_Rarely,Research & Development,5+ yrs,Laboratory Technician,Medium,2387,High,3.0,Better,4.0,10.0,2024.0
+1362.0,No,Travel_Frequently,Sales,0-1 yrs,Sales Executive,Low,4639,Low,2.0,Good,15.0,6.0,2012.0
+1363.0,No,Travel_Rarely,Research & Development,5+ yrs,Manufacturing Director,Very High,7898,Low,2.0,Better,10.0,10.0,2026.0
+1364.0,No,Travel_Rarely,Sales,5+ yrs,Sales Representative,Very High,2534,Medium,4.0,Better,1.0,6.0,2020.0
+1367.0,No,Travel_Rarely,Research & Development,5+ yrs,Manufacturing Director,Medium,13142,Medium,1.0,Good,5.0,6.0,2013.0
+1368.0,No,Non-Travel,Research & Development,5+ yrs,Laboratory Technician,Very High,1611,Low,5.0,Best,0.0,7.0,2017.0
+1369.0,No,Travel_Rarely,Research & Development,0-1 yrs,Laboratory Technician,Very High,5363,Medium,0.0,Better,9.0,5.0,2007.0
+1371.0,No,Travel_Frequently,Sales,1-3 yrs,Sales Executive,Very High,5071,Low,3.0,Better,6.0,10.0,2009.0
+1372.0,Yes,Travel_Rarely,Sales,5+ yrs,Sales Executive,High,13695,Low,2.0,Good,19.0,1.0,2012.0
+1373.0,No,Travel_Rarely,Research & Development,0-1 yrs,Manufacturing Director,Medium,13402,Medium,0.0,Better,19.0,2.0,2024.0
+1374.0,No,Non-Travel,Research & Development,0-1 yrs,Research Scientist,High,2029,High,2.0,Better,5.0,8.0,2024.0
+1375.0,No,Travel_Rarely,Research & Development,1-3 yrs,Healthcare Representative,High,6377,Medium,0.0,Better,12.0,9.0,2014.0
+1377.0,No,Travel_Rarely,Research & Development,5+ yrs,Laboratory Technician,High,5429,Low,1.0,Better,8.0,7.0,2010.0
+1379.0,Yes,Travel_Frequently,Sales,0-1 yrs,Sales Representative,Very High,2785,Low,3.0,Best,1.0,4.0,2016.0
+1380.0,Yes,Travel_Frequently,Sales,0-1 yrs,Sales Executive,High,4614,Low,0.0,Good,4.0,6.0,2011.0
+1382.0,No,Travel_Frequently,Research & Development,1-3 yrs,Research Scientist,High,2610,High,2.0,Better,4.0,5.0,2021.0
+1383.0,No,Travel_Rarely,Research & Development,1-3 yrs,Healthcare Representative,Very High,6687,Medium,2.0,Best,14.0,9.0,2012.0
+1387.0,No,Travel_Rarely,Sales,1-3 yrs,Sales Executive,Low,4724,Low,0.0,Better,5.0,9.0,2006.0
+1389.0,Yes,Travel_Rarely,Research & Development,0-1 yrs,Manufacturing Director,High,6179,High,3.0,Good,10.0,4.0,2024.0
+1390.0,No,Travel_Rarely,Sales,0-1 yrs,Sales Executive,Very High,6120,High,2.0,Best,5.0,3.0,2010.0
+1391.0,No,Travel_Frequently,Sales,0-1 yrs,Sales Executive,Medium,10596,Medium,5.0,Better,4.0,5.0,2012.0
+1392.0,No,Travel_Frequently,Research & Development,5+ yrs,Research Scientist,Very High,5467,Medium,4.0,Good,6.0,5.0,2016.0
+1394.0,No,Travel_Rarely,Research & Development,0-1 yrs,Research Scientist,High,2996,Medium,2.0,Better,6.0,5.0,2011.0
+1395.0,No,Travel_Frequently,Sales,0-1 yrs,Sales Executive,Very High,9998,Low,2.0,Best,5.0,7.0,2014.0
+1396.0,No,Travel_Rarely,Sales,1-3 yrs,Sales Executive,Medium,4078,Low,3.0,Good,3.0,2.0,2021.0
+1397.0,No,Non-Travel,Research & Development,5+ yrs,Healthcare Representative,High,10920,High,2.0,Better,6.0,4.0,2013.0
+1399.0,No,Travel_Rarely,Sales,1-3 yrs,Sales Executive,High,6232,Medium,3.0,Good,3.0,3.0,2016.0
+1401.0,No,Travel_Frequently,Research & Development,5+ yrs,Manufacturing Director,High,13247,High,3.0,Good,5.0,6.0,2017.0
+1402.0,No,Travel_Rarely,Research & Development,5+ yrs,Research Scientist,High,4081,High,3.0,Bad,20.0,7.0,2024.0
+1403.0,No,Travel_Rarely,Sales,1-3 yrs,Sales Executive,Very High,5769,Low,3.0,Better,6.0,3.0,2005.0
+1405.0,Yes,Travel_Rarely,Research & Development,1-3 yrs,Research Scientist,High,2394,Low,2.0,Better,8.0,7.0,2005.0
+1407.0,No,Travel_Rarely,Research & Development,1-3 yrs,Research Scientist,Very High,3904,Low,2.0,Better,4.0,10.0,2022.0
+1408.0,No,Travel_Rarely,Human Resources,5+ yrs,Manager,Low,16799,High,5.0,Better,20.0,4.0,2021.0
+1409.0,No,Travel_Rarely,Research & Development,1-3 yrs,Laboratory Technician,Low,2950,Low,2.0,Bad,5.0,3.0,2021.0
+1411.0,No,Travel_Rarely,Research & Development,1-3 yrs,Laboratory Technician,High,3629,Medium,6.0,Better,3.0,1.0,2024.0
+1412.0,No,Travel_Frequently,Research & Development,5+ yrs,Manufacturing Director,Very High,9362,Low,2.0,Better,2.0,6.0,2005.0
+1415.0,No,Travel_Rarely,Research & Development,5+ yrs,Laboratory Technician,Very High,3229,High,2.0,Good,3.0,1.0,2006.0
+1417.0,No,Travel_Rarely,Research & Development,0-1 yrs,Laboratory Technician,Low,3578,Medium,2.0,Better,7.0,2.0,2012.0
+1419.0,No,Travel_Rarely,Human Resources,1-3 yrs,Human Resources,Low,7988,High,3.0,Good,10.0,2.0,2005.0
+1420.0,Yes,Travel_Frequently,Research & Development,1-3 yrs,Laboratory Technician,Low,4284,Medium,2.0,Better,4.0,7.0,2013.0
+1421.0,Yes,Travel_Frequently,Research & Development,5+ yrs,Healthcare Representative,Very High,7553,Medium,1.0,Better,8.0,9.0,2006.0
+1422.0,No,Travel_Rarely,Research & Development,5+ yrs,Research Director,Very High,17328,Low,3.0,Good,20.0,10.0,2014.0
+1423.0,No,Travel_Rarely,Research & Development,0-1 yrs,Research Director,Low,19701,Medium,3.0,Better,9.0,2.0,2016.0
+1424.0,No,Travel_Rarely,Research & Development,5+ yrs,Research Director,Very High,14732,Low,4.0,Best,7.0,6.0,2010.0
+1425.0,No,Travel_Rarely,Sales,0-1 yrs,Sales Executive,Medium,9278,Medium,3.0,Better,5.0,2.0,2020.0
+1427.0,Yes,Travel_Frequently,Sales,1-3 yrs,Sales Representative,High,1359,Low,3.0,Better,1.0,3.0,2006.0
+1428.0,No,Travel_Rarely,Sales,0-1 yrs,Sales Executive,Low,4779,Medium,3.0,Better,3.0,3.0,2022.0
+1430.0,No,Travel_Rarely,Research & Development,5+ yrs,Research Director,Medium,16422,High,3.0,Best,3.0,6.0,2012.0
+1431.0,No,Travel_Frequently,Research & Development,5+ yrs,Research Scientist,Low,2996,High,2.0,Better,4.0,7.0,2013.0
+1433.0,Yes,Travel_Rarely,Research & Development,0-1 yrs,Research Scientist,Medium,1261,Low,3.0,Best,1.0,2.0,2020.0
+1434.0,No,Travel_Rarely,Research & Development,5+ yrs,Laboratory Technician,Low,2099,Low,3.0,Best,5.0,10.0,2010.0
+1435.0,No,Travel_Rarely,Research & Development,0-1 yrs,Laboratory Technician,Very High,5810,High,2.0,Good,10.0,1.0,2011.0
+1436.0,No,Travel_Rarely,Sales,1-3 yrs,Sales Executive,Low,5647,Medium,3.0,Good,3.0,6.0,2016.0
+1438.0,No,Travel_Rarely,Research & Development,0-1 yrs,Research Scientist,Very High,3420,Low,2.0,Good,6.0,5.0,2024.0
+1439.0,Yes,Travel_Rarely,Sales,0-1 yrs,Sales Representative,Low,4400,Low,2.0,Better,3.0,6.0,2022.0
+1440.0,No,Non-Travel,Research & Development,1-3 yrs,Laboratory Technician,High,3500,Medium,2.0,Bad,6.0,2.0,2016.0
+1441.0,No,Travel_Rarely,Research & Development,0-1 yrs,Research Scientist,Low,2066,Medium,3.0,Best,3.0,3.0,2012.0
+1443.0,No,Travel_Rarely,Research & Development,5+ yrs,Research Director,High,17169,Medium,2.0,Best,20.0,2.0,2007.0
+1445.0,No,Travel_Rarely,Sales,1-3 yrs,Sales Executive,High,4162,Medium,3.0,Better,5.0,9.0,2011.0
+1446.0,No,Travel_Rarely,Sales,1-3 yrs,Sales Executive,Very High,9204,Medium,3.0,Good,4.0,7.0,2006.0
+1447.0,No,Travel_Rarely,Research & Development,5+ yrs,Laboratory Technician,Medium,3294,Low,2.0,Good,5.0,7.0,2010.0
+1448.0,No,Travel_Rarely,Research & Development,1-3 yrs,Research Scientist,High,2127,Medium,5.0,Good,4.0,2.0,2013.0
+1449.0,No,Non-Travel,Research & Development,1-3 yrs,Laboratory Technician,High,3975,Low,2.0,Best,8.0,1.0,2006.0
+1453.0,No,Travel_Rarely,Sales,5+ yrs,Sales Executive,Very High,10793,High,5.0,Better,13.0,7.0,2021.0
+1457.0,Yes,Travel_Rarely,Sales,5+ yrs,Sales Executive,Very High,10096,High,1.0,Best,7.0,8.0,2010.0
+1458.0,Yes,Non-Travel,Research & Development,1-3 yrs,Laboratory Technician,Low,3646,Medium,2.0,Best,1.0,9.0,2011.0
+1459.0,Yes,Travel_Frequently,Research & Development,0-1 yrs,Manufacturing Director,Medium,7446,High,2.0,Better,10.0,7.0,2017.0
+1460.0,No,Travel_Rarely,Research & Development,0-1 yrs,Healthcare Representative,Low,10851,Low,2.0,Better,7.0,7.0,2022.0
+1461.0,No,Travel_Rarely,Human Resources,0-1 yrs,Human Resources,Medium,2109,High,3.0,Better,3.0,3.0,2012.0
+1464.0,Yes,Travel_Frequently,Research & Development,0-1 yrs,Laboratory Technician,Very High,3722,Medium,2.0,Bad,2.0,7.0,2021.0
+1465.0,No,Travel_Rarely,Research & Development,1-3 yrs,Manufacturing Director,Very High,9380,Low,4.0,Best,3.0,4.0,2013.0
+1466.0,No,Travel_Rarely,Sales,1-3 yrs,Sales Executive,Low,5486,Low,3.0,Better,2.0,4.0,2014.0
+1467.0,Yes,Travel_Rarely,Human Resources,0-1 yrs,Human Resources,High,2742,Low,0.0,Better,2.0,10.0,2011.0
+1468.0,No,Non-Travel,Research & Development,0-1 yrs,Research Director,Medium,13757,Low,5.0,Better,9.0,5.0,2005.0
+1469.0,No,Travel_Rarely,Sales,1-3 yrs,Sales Executive,Low,8463,High,4.0,Better,5.0,9.0,2026.0
+1471.0,No,Non-Travel,Research & Development,0-1 yrs,Laboratory Technician,High,3162,High,5.0,Better,5.0,10.0,2017.0
+1472.0,No,Travel_Rarely,Research & Development,1-3 yrs,Research Director,Medium,16598,High,2.0,Good,9.0,9.0,2017.0
+1473.0,No,Travel_Rarely,Research & Development,5+ yrs,Healthcare Representative,High,6651,Medium,0.0,Good,3.0,8.0,2022.0
+1474.0,No,Travel_Rarely,Research & Development,0-1 yrs,Research Scientist,High,2345,Medium,3.0,Best,3.0,1.0,2026.0
+1475.0,No,Travel_Rarely,Research & Development,5+ yrs,Research Scientist,Medium,3420,High,3.0,Good,5.0,9.0,2014.0
+1477.0,No,Travel_Frequently,Sales,1-3 yrs,Sales Executive,Low,4373,Medium,2.0,Better,4.0,8.0,2017.0
+1478.0,No,Travel_Rarely,Sales,0-1 yrs,Sales Executive,Low,4759,Low,2.0,Better,13.0,9.0,2025.0
+1479.0,No,Travel_Rarely,Sales,5+ yrs,Sales Executive,High,5301,High,2.0,Good,2.0,6.0,2005.0
+1480.0,No,Travel_Frequently,Research & Development,5+ yrs,Laboratory Technician,Very High,3673,Low,3.0,Better,12.0,4.0,2017.0
+1481.0,No,Travel_Frequently,Sales,0-1 yrs,Sales Executive,High,4768,Low,4.0,Good,1.0,10.0,2012.0
+1482.0,No,Non-Travel,Research & Development,0-1 yrs,Research Scientist,High,1274,High,2.0,Good,1.0,3.0,2012.0
+1483.0,No,Travel_Rarely,Research & Development,5+ yrs,Research Scientist,High,4900,Medium,2.0,Good,12.0,5.0,2017.0
+1484.0,No,Travel_Rarely,Research & Development,1-3 yrs,Healthcare Representative,Medium,10466,High,3.0,Better,8.0,5.0,2022.0
+1485.0,No,Travel_Frequently,Research & Development,0-1 yrs,Research Director,Low,17007,Low,3.0,Good,14.0,2.0,2011.0
+1486.0,Yes,Travel_Frequently,Sales,5+ yrs,Sales Representative,High,2909,Low,3.0,Best,3.0,3.0,2018.0
+1487.0,Yes,Travel_Frequently,Sales,5+ yrs,Sales Executive,Medium,5765,High,4.0,Bad,5.0,4.0,2012.0
+1489.0,Yes,Travel_Rarely,Sales,1-3 yrs,Sales Executive,Medium,4599,Low,2.0,Best,15.0,8.0,2006.0
+1492.0,No,Travel_Rarely,Sales,0-1 yrs,Sales Representative,High,2404,High,3.0,Better,1.0,10.0,2008.0
+1494.0,Yes,Travel_Frequently,Research & Development,0-1 yrs,Laboratory Technician,Low,3172,High,2.0,Good,0.0,8.0,2007.0
+1495.0,No,Non-Travel,Sales,5+ yrs,Sales Representative,Medium,2033,Medium,2.0,Better,1.0,8.0,2022.0
+1496.0,No,Travel_Frequently,Research & Development,0-1 yrs,Manufacturing Director,High,10209,Low,2.0,Good,2.0,2.0,2009.0
+1497.0,No,Travel_Rarely,Sales,0-1 yrs,Sales Executive,High,8620,High,3.0,Better,10.0,7.0,2008.0
+1499.0,No,Travel_Rarely,Human Resources,1-3 yrs,Human Resources,High,2064,High,3.0,Best,5.0,1.0,2019.0
+1501.0,No,Travel_Rarely,Research & Development,5+ yrs,Healthcare Representative,High,4035,Low,2.0,Better,3.0,1.0,2019.0
+1502.0,No,Travel_Rarely,Research & Development,5+ yrs,Laboratory Technician,Medium,3838,High,5.0,Better,5.0,3.0,2015.0
+1503.0,No,Travel_Rarely,Sales,0-1 yrs,Sales Executive,High,4591,High,4.0,Good,5.0,4.0,2011.0
+1504.0,Yes,Travel_Frequently,Research & Development,0-1 yrs,Laboratory Technician,Low,2561,High,2.0,Good,0.0,10.0,2016.0
+1506.0,No,Travel_Rarely,Research & Development,5+ yrs,Research Scientist,High,1563,Medium,2.0,Bad,1.0,4.0,2017.0
+1507.0,No,Travel_Frequently,Sales,5+ yrs,Sales Executive,Low,4898,Low,5.0,Better,4.0,7.0,2021.0
+1509.0,No,Travel_Rarely,Research & Development,1-3 yrs,Laboratory Technician,Low,4789,Medium,3.0,Better,3.0,10.0,2026.0
+1513.0,No,Travel_Frequently,Research & Development,5+ yrs,Laboratory Technician,Medium,3180,Medium,3.0,Better,3.0,3.0,2015.0
+1514.0,No,Travel_Rarely,Research & Development,5+ yrs,Manufacturing Director,Medium,6549,Medium,2.0,Good,8.0,3.0,2020.0
+1515.0,No,Travel_Rarely,Research & Development,1-3 yrs,Healthcare Representative,High,6388,Low,6.0,Better,0.0,7.0,2011.0
+1516.0,No,Travel_Rarely,Research & Development,5+ yrs,Manager,Very High,11244,Low,5.0,Best,5.0,4.0,2013.0
+1520.0,No,Travel_Frequently,Research & Development,5+ yrs,Manager,Very High,16032,Low,2.0,Better,14.0,8.0,2021.0
+1522.0,Yes,Travel_Rarely,Research & Development,1-3 yrs,Research Scientist,Low,2362,High,2.0,Bad,9.0,5.0,2023.0
+1523.0,No,Travel_Rarely,Research & Development,5+ yrs,Research Director,Low,16328,High,1.0,Best,20.0,7.0,2019.0
+1525.0,No,Travel_Rarely,Research & Development,5+ yrs,Manufacturing Director,Medium,8376,High,3.0,Better,2.0,3.0,2024.0
+1527.0,No,Travel_Rarely,Sales,1-3 yrs,Manager,Medium,16606,High,2.0,Best,13.0,10.0,2007.0
+1529.0,No,Travel_Rarely,Research & Development,1-3 yrs,Healthcare Representative,Medium,8606,Medium,3.0,Bad,11.0,2.0,2008.0
+1533.0,No,Travel_Rarely,Research & Development,5+ yrs,Laboratory Technician,High,2272,Low,2.0,Better,4.0,2.0,2014.0
+1534.0,Yes,Travel_Rarely,Research & Development,0-1 yrs,Laboratory Technician,Low,2018,High,3.0,Bad,5.0,3.0,2026.0
+1535.0,No,Travel_Rarely,Sales,5+ yrs,Sales Executive,High,7083,Low,3.0,Better,10.0,5.0,2026.0
+1537.0,Yes,Travel_Frequently,Research & Development,1-3 yrs,Research Scientist,High,4084,Medium,2.0,Bad,7.0,8.0,2021.0
+1539.0,No,Travel_Frequently,Research & Development,0-1 yrs,Research Director,Very High,14411,Low,2.0,Better,32.0,9.0,2018.0
+1541.0,No,Travel_Rarely,Sales,5+ yrs,Sales Representative,High,2308,Medium,4.0,Better,11.0,9.0,2012.0
+1542.0,No,Travel_Rarely,Research & Development,1-3 yrs,Laboratory Technician,Medium,4841,High,3.0,Better,1.0,9.0,2009.0
+1543.0,No,Travel_Rarely,Research & Development,5+ yrs,Research Scientist,Very High,4285,High,2.0,Better,10.0,7.0,2009.0
+1544.0,No,Travel_Rarely,Research & Development,5+ yrs,Healthcare Representative,Low,9715,Medium,3.0,Better,7.0,4.0,2016.0
+1545.0,No,Travel_Rarely,Research & Development,5+ yrs,Manufacturing Director,Medium,4320,Low,2.0,Better,5.0,8.0,2008.0
+1546.0,No,Travel_Rarely,Research & Development,1-3 yrs,Research Scientist,Very High,2132,Medium,3.0,Better,5.0,10.0,2008.0
+1547.0,No,Travel_Frequently,Research & Development,5+ yrs,Healthcare Representative,Very High,10124,High,3.0,Bad,20.0,5.0,2019.0
+1548.0,No,Travel_Rarely,Sales,5+ yrs,Sales Executive,Low,5473,High,5.0,Best,8.0,9.0,2005.0
+1549.0,No,Travel_Rarely,Research & Development,5+ yrs,Laboratory Technician,High,5207,High,3.0,Better,15.0,4.0,2012.0
+1550.0,No,Travel_Rarely,Human Resources,1-3 yrs,Manager,Very High,16437,Low,2.0,Better,21.0,9.0,2010.0
+1551.0,No,Travel_Rarely,Research & Development,0-1 yrs,Laboratory Technician,Low,2296,High,3.0,Better,1.0,6.0,2018.0
+1552.0,No,Non-Travel,Research & Development,5+ yrs,Healthcare Representative,Very High,4069,Medium,2.0,Better,2.0,1.0,2021.0
+1553.0,No,Travel_Rarely,Research & Development,5+ yrs,Healthcare Representative,Medium,7441,Low,4.0,Better,10.0,1.0,2018.0
+1554.0,No,Travel_Rarely,Sales,5+ yrs,Sales Representative,High,2430,Low,5.0,Better,5.0,2.0,2018.0
+1555.0,No,Travel_Rarely,Research & Development,5+ yrs,Research Scientist,Medium,5878,Medium,2.0,Better,7.0,8.0,2006.0
+1556.0,No,Travel_Rarely,Sales,5+ yrs,Sales Representative,Very High,2644,Low,3.0,Good,3.0,9.0,2010.0
+1557.0,No,Travel_Rarely,Sales,0-1 yrs,Sales Executive,High,6439,Low,2.0,Better,8.0,2.0,2015.0
+1558.0,No,Travel_Rarely,Research & Development,0-1 yrs,Research Scientist,High,2451,Low,2.0,Good,1.0,2.0,2014.0
+1560.0,No,Travel_Rarely,Sales,5+ yrs,Sales Executive,Low,6392,Low,6.0,Bad,2.0,5.0,2008.0
+1562.0,Yes,Travel_Rarely,Sales,5+ yrs,Sales Executive,Low,9714,Low,4.0,Better,10.0,9.0,2011.0
+1563.0,No,Travel_Frequently,Human Resources,5+ yrs,Human Resources,High,6077,Low,2.0,Better,6.0,1.0,2009.0
+1564.0,No,Travel_Rarely,Research & Development,5+ yrs,Laboratory Technician,Low,2450,High,3.0,Better,3.0,10.0,2006.0
+1568.0,No,Travel_Rarely,Sales,1-3 yrs,Sales Executive,Medium,9250,Medium,3.0,Better,4.0,5.0,2010.0
+1569.0,Yes,Travel_Rarely,Research & Development,5+ yrs,Laboratory Technician,Low,2074,Medium,2.0,Better,1.0,5.0,2022.0
+1572.0,Yes,Travel_Rarely,Research & Development,0-1 yrs,Manufacturing Director,Very High,10169,Low,4.0,Better,33.0,3.0,2011.0
+1573.0,Yes,Travel_Rarely,Research & Development,1-3 yrs,Manufacturing Director,Medium,4855,Medium,2.0,Better,5.0,10.0,2019.0
+1574.0,No,Non-Travel,Research & Development,0-1 yrs,Research Scientist,Low,4087,Medium,3.0,Good,6.0,1.0,2024.0
+1576.0,No,Travel_Rarely,Research & Development,5+ yrs,Research Scientist,Low,2367,High,3.0,Good,8.0,2.0,2012.0
+1577.0,No,Travel_Rarely,Research & Development,0-1 yrs,Research Scientist,Very High,2972,High,4.0,Bad,1.0,6.0,2014.0
+1578.0,No,Travel_Rarely,Sales,0-1 yrs,Manager,Very High,19586,High,3.0,Better,36.0,1.0,2026.0
+1580.0,No,Travel_Rarely,Research & Development,1-3 yrs,Research Scientist,Very High,5484,Low,3.0,Good,2.0,2.0,2016.0
+1581.0,No,Travel_Rarely,Research & Development,5+ yrs,Research Scientist,Very High,2061,High,5.0,Better,1.0,10.0,2007.0
+1582.0,No,Travel_Rarely,Sales,5+ yrs,Sales Executive,Medium,9924,Medium,3.0,Better,9.0,10.0,2018.0
+1583.0,No,Travel_Rarely,Sales,5+ yrs,Sales Executive,Medium,4198,Low,5.0,Best,3.0,3.0,2006.0
+1585.0,No,Travel_Rarely,Sales,1-3 yrs,Sales Executive,High,6815,High,5.0,Better,1.0,4.0,2011.0
+1586.0,No,Travel_Rarely,Research & Development,5+ yrs,Laboratory Technician,Low,4723,Medium,3.0,Better,10.0,4.0,2010.0
+1587.0,No,Travel_Rarely,Research & Development,5+ yrs,Healthcare Representative,High,6142,High,4.0,Better,5.0,1.0,2024.0
+1588.0,No,Travel_Rarely,Sales,0-1 yrs,Sales Executive,High,8237,Medium,3.0,Better,7.0,3.0,2012.0
+1590.0,No,Travel_Frequently,Research & Development,0-1 yrs,Healthcare Representative,Very High,8853,Low,0.0,Best,6.0,1.0,2015.0
+1591.0,No,Travel_Rarely,Sales,0-1 yrs,Manager,High,19331,Low,2.0,Better,1.0,5.0,2022.0
+1592.0,No,Travel_Rarely,Research & Development,5+ yrs,Research Scientist,High,2073,Medium,2.0,Better,2.0,2.0,2009.0
+1594.0,No,Travel_Frequently,Research & Development,5+ yrs,Laboratory Technician,Low,5562,Medium,3.0,Better,3.0,9.0,2017.0
+1595.0,No,Travel_Rarely,Research & Development,1-3 yrs,Manager,Very High,19613,Low,2.0,Better,1.0,9.0,2020.0
+1596.0,No,Travel_Rarely,Research & Development,5+ yrs,Laboratory Technician,High,3407,Low,3.0,Good,10.0,1.0,2014.0
+1597.0,No,Travel_Frequently,Research & Development,1-3 yrs,Healthcare Representative,High,5063,Low,3.0,Good,8.0,2.0,2018.0
+1598.0,No,Travel_Rarely,Sales,1-3 yrs,Sales Executive,Low,4639,High,2.0,Better,5.0,5.0,2025.0
+1599.0,No,Travel_Rarely,Research & Development,0-1 yrs,Laboratory Technician,Medium,4876,High,0.0,Better,6.0,4.0,2010.0
+1601.0,No,Travel_Rarely,Research & Development,1-3 yrs,Laboratory Technician,Very High,2690,High,5.0,Good,1.0,9.0,2016.0
+1602.0,No,Travel_Rarely,Sales,0-1 yrs,Manager,Low,17567,Medium,5.0,Bad,26.0,10.0,2011.0
+1604.0,Yes,Travel_Rarely,Research & Development,5+ yrs,Laboratory Technician,Medium,2408,Medium,3.0,Better,1.0,2.0,2012.0
+1605.0,No,Non-Travel,Research & Development,0-1 yrs,Research Scientist,High,2814,Low,2.0,Good,4.0,5.0,2005.0
+1606.0,No,Travel_Frequently,Research & Development,5+ yrs,Healthcare Representative,High,11245,High,3.0,Better,30.0,2.0,2026.0
+1607.0,No,Travel_Rarely,Research & Development,5+ yrs,Research Scientist,Very High,3312,Low,3.0,Better,3.0,4.0,2024.0
+1608.0,No,Travel_Rarely,Research & Development,5+ yrs,Research Director,Very High,19049,Medium,4.0,Good,22.0,2.0,2010.0
+1609.0,No,Travel_Rarely,Research & Development,5+ yrs,Research Scientist,Medium,2141,Medium,3.0,Good,6.0,10.0,2014.0
+1611.0,No,Travel_Rarely,Research & Development,0-1 yrs,Laboratory Technician,Low,5769,Low,3.0,Better,10.0,7.0,2013.0
+1612.0,No,Non-Travel,Sales,0-1 yrs,Sales Executive,Low,4385,High,2.0,Better,10.0,8.0,2012.0
+1613.0,No,Travel_Frequently,Sales,0-1 yrs,Sales Executive,Low,5332,Low,3.0,Better,5.0,9.0,2015.0
+1614.0,No,Travel_Rarely,Research & Development,5+ yrs,Manufacturing Director,High,4663,Medium,2.0,Better,3.0,8.0,2024.0
+1615.0,No,Travel_Frequently,Research & Development,1-3 yrs,Manufacturing Director,Very High,4724,Medium,3.0,Better,9.0,4.0,2018.0
+1617.0,No,Travel_Rarely,Research & Development,1-3 yrs,Laboratory Technician,Low,3211,High,3.0,Good,9.0,7.0,2010.0
+1618.0,No,Travel_Rarely,Research & Development,5+ yrs,Manufacturing Director,Low,5377,Low,3.0,Better,7.0,1.0,2009.0
+1619.0,No,Travel_Rarely,Research & Development,0-1 yrs,Laboratory Technician,Low,4066,Low,3.0,Better,7.0,4.0,2007.0
+1621.0,No,Travel_Rarely,Research & Development,5+ yrs,Research Scientist,Low,5208,Low,2.0,Better,16.0,5.0,2021.0
+1622.0,No,Travel_Rarely,Research & Development,0-1 yrs,Manufacturing Director,Low,4877,Medium,5.0,Good,5.0,7.0,2015.0
+1623.0,No,Travel_Rarely,Research & Development,0-1 yrs,Research Scientist,Very High,3117,Low,2.0,Better,2.0,6.0,2005.0
+1624.0,Yes,Travel_Frequently,Sales,5+ yrs,Sales Representative,Very High,1569,Medium,2.0,Best,0.0,6.0,2024.0
+1625.0,No,Travel_Rarely,Human Resources,1-3 yrs,Manager,High,19658,High,2.0,Better,5.0,3.0,2007.0
+1627.0,No,Travel_Rarely,Research & Development,5+ yrs,Laboratory Technician,High,3069,High,3.0,Better,10.0,4.0,2024.0
+1628.0,No,Travel_Rarely,Research & Development,0-1 yrs,Manufacturing Director,High,10435,High,2.0,Better,18.0,3.0,2015.0
+1630.0,No,Non-Travel,Research & Development,1-3 yrs,Healthcare Representative,High,4148,Medium,5.0,Better,14.0,2.0,2021.0
+1631.0,No,Travel_Rarely,Research & Development,0-1 yrs,Manufacturing Director,High,5768,Medium,2.0,Good,4.0,4.0,2019.0
+1633.0,No,Travel_Frequently,Research & Development,5+ yrs,Manufacturing Director,High,5042,Medium,2.0,Bad,9.0,7.0,2026.0
+1635.0,No,Travel_Rarely,Research & Development,0-1 yrs,Manufacturing Director,Very High,5770,Medium,3.0,Better,10.0,3.0,2015.0
+1638.0,No,Travel_Rarely,Research & Development,1-3 yrs,Manufacturing Director,High,7756,High,6.0,Best,5.0,4.0,2017.0
+1639.0,Yes,Travel_Rarely,Sales,0-1 yrs,Sales Executive,Low,10306,Low,3.0,Better,13.0,3.0,2008.0
+1640.0,No,Travel_Rarely,Research & Development,5+ yrs,Research Scientist,Medium,3936,High,2.0,Bad,8.0,1.0,2017.0
+1641.0,No,Travel_Rarely,Research & Development,0-1 yrs,Manufacturing Director,Very High,7945,Medium,2.0,Good,4.0,10.0,2021.0
+1642.0,No,Travel_Frequently,Human Resources,1-3 yrs,Human Resources,Very High,5743,Medium,3.0,Better,10.0,5.0,2017.0
+1644.0,No,Travel_Frequently,Research & Development,0-1 yrs,Manager,Very High,15202,Low,3.0,Better,2.0,6.0,2021.0
+1645.0,Yes,Travel_Rarely,Sales,0-1 yrs,Sales Executive,Very High,5440,High,2.0,Good,2.0,1.0,2023.0
+1646.0,No,Travel_Frequently,Research & Development,1-3 yrs,Research Scientist,Very High,3760,Low,2.0,Better,6.0,9.0,2007.0
+1647.0,No,Travel_Rarely,Research & Development,5+ yrs,Research Scientist,High,3517,High,0.0,Better,3.0,8.0,2011.0
+1648.0,No,Travel_Frequently,Research & Development,0-1 yrs,Research Scientist,Very High,2580,Medium,0.0,Good,4.0,2.0,2022.0
+1649.0,Yes,Travel_Rarely,Research & Development,0-1 yrs,Laboratory Technician,Low,2166,Low,3.0,Bad,4.0,7.0,2020.0
+1650.0,No,Travel_Rarely,Sales,0-1 yrs,Sales Executive,High,5869,Low,2.0,Better,5.0,5.0,2022.0
+1651.0,No,Travel_Rarely,Research & Development,5+ yrs,Healthcare Representative,Low,8008,Low,6.0,Better,3.0,9.0,2014.0
+1653.0,No,Travel_Frequently,Research & Development,1-3 yrs,Manufacturing Director,High,5206,Low,6.0,Better,7.0,8.0,2024.0
+1654.0,No,Travel_Rarely,Research & Development,5+ yrs,Manufacturing Director,Medium,5295,Medium,3.0,Better,5.0,3.0,2012.0
+1655.0,No,Travel_Rarely,Research & Development,0-1 yrs,Research Director,Medium,16413,Low,2.0,Better,4.0,7.0,2017.0
+1656.0,No,Travel_Rarely,Research & Development,1-3 yrs,Research Director,Low,13269,Medium,3.0,Better,14.0,7.0,2013.0
+1657.0,No,Travel_Rarely,Sales,0-1 yrs,Sales Representative,High,2783,Medium,3.0,Better,2.0,10.0,2017.0
+1658.0,No,Travel_Rarely,Research & Development,0-1 yrs,Research Scientist,Medium,5433,Medium,2.0,Better,11.0,5.0,2007.0
+1659.0,No,Travel_Rarely,Research & Development,0-1 yrs,Laboratory Technician,Medium,2013,High,4.0,Better,4.0,3.0,2008.0
+1661.0,No,Travel_Rarely,Research & Development,5+ yrs,Healthcare Representative,High,13966,Medium,3.0,Better,15.0,4.0,2020.0
+1662.0,No,Non-Travel,Research & Development,1-3 yrs,Manufacturing Director,High,4374,High,6.0,Better,3.0,5.0,2012.0
+1664.0,No,Travel_Rarely,Research & Development,0-1 yrs,Healthcare Representative,Low,6842,Low,3.0,Better,5.0,7.0,2007.0
+1665.0,No,Travel_Rarely,Research & Development,0-1 yrs,Manager,High,17426,Medium,6.0,Better,10.0,4.0,2014.0
+1666.0,No,Travel_Rarely,Research & Development,5+ yrs,Research Director,High,17603,Low,3.0,Better,14.0,1.0,2011.0
+1667.0,Yes,Travel_Frequently,Sales,1-3 yrs,Sales Executive,Very High,4581,High,2.0,Best,11.0,5.0,2024.0
+1668.0,No,Travel_Frequently,Research & Development,5+ yrs,Research Scientist,Very High,4735,High,4.0,Best,13.0,2.0,2021.0
+1669.0,No,Travel_Rarely,Sales,0-1 yrs,Sales Executive,Medium,4187,Medium,3.0,Good,10.0,6.0,2012.0
+1670.0,No,Travel_Rarely,Sales,5+ yrs,Sales Executive,Very High,5505,High,5.0,Better,6.0,4.0,2010.0
+1671.0,No,Travel_Rarely,Research & Development,5+ yrs,Research Scientist,Medium,5470,Low,4.0,Good,9.0,7.0,2006.0
+1673.0,No,Travel_Rarely,Sales,5+ yrs,Sales Executive,Very High,5476,Low,2.0,Better,10.0,8.0,2014.0
+1674.0,No,Travel_Rarely,Research & Development,0-1 yrs,Laboratory Technician,Low,2587,High,2.0,Good,2.0,3.0,2016.0
+1675.0,No,Travel_Frequently,Research & Development,1-3 yrs,Laboratory Technician,Medium,2440,Low,3.0,Better,4.0,10.0,2021.0
+1676.0,No,Travel_Rarely,Sales,5+ yrs,Manager,Medium,15972,Low,2.0,Better,3.0,3.0,2014.0
+1677.0,No,Travel_Rarely,Research & Development,0-1 yrs,Manager,High,15379,Medium,2.0,Better,8.0,8.0,2017.0
+1678.0,No,Travel_Rarely,Sales,5+ yrs,Sales Executive,High,7082,High,2.0,Better,2.0,10.0,2020.0
+1680.0,No,Travel_Rarely,Sales,0-1 yrs,Sales Representative,Low,2728,Medium,3.0,Better,2.0,10.0,2010.0
+1681.0,No,Non-Travel,Sales,0-1 yrs,Sales Executive,Very High,5368,Low,2.0,Better,6.0,2.0,2006.0
+1682.0,No,Travel_Rarely,Research & Development,0-1 yrs,Healthcare Representative,High,5347,Low,2.0,Good,3.0,4.0,2025.0
+1683.0,No,Travel_Rarely,Human Resources,0-1 yrs,Human Resources,Very High,3195,Medium,2.0,Better,2.0,10.0,2012.0
+1684.0,Yes,Travel_Rarely,Research & Development,0-1 yrs,Laboratory Technician,High,3989,Medium,2.0,Better,5.0,4.0,2009.0
+1687.0,No,Travel_Rarely,Research & Development,1-3 yrs,Laboratory Technician,High,3306,Low,5.0,Good,0.0,1.0,2017.0
+1689.0,No,Travel_Rarely,Research & Development,1-3 yrs,Healthcare Representative,Very High,7005,Medium,2.0,Better,4.0,9.0,2022.0
+1691.0,Yes,Travel_Frequently,Sales,1-3 yrs,Sales Representative,High,2655,High,3.0,Better,9.0,4.0,2005.0
+1692.0,Yes,Travel_Rarely,Research & Development,5+ yrs,Laboratory Technician,Medium,1393,Medium,2.0,Better,1.0,6.0,2006.0
+1693.0,No,Non-Travel,Research & Development,0-1 yrs,Laboratory Technician,Very High,2570,Medium,5.0,Better,7.0,10.0,2013.0
+1694.0,No,Travel_Rarely,Research & Development,1-3 yrs,Research Scientist,Medium,3537,Medium,1.0,Better,4.0,3.0,2021.0
+1696.0,No,Travel_Rarely,Research & Development,1-3 yrs,Laboratory Technician,Very High,3986,Low,3.0,Best,15.0,1.0,2015.0
+1697.0,No,Travel_Rarely,Research & Development,5+ yrs,Healthcare Representative,Very High,10883,Low,2.0,Best,1.0,7.0,2019.0
+1698.0,No,Travel_Rarely,Research & Development,1-3 yrs,Laboratory Technician,Medium,2028,High,6.0,Better,14.0,5.0,2025.0
+1700.0,No,Travel_Frequently,Sales,1-3 yrs,Sales Executive,Very High,9525,Medium,2.0,Good,6.0,9.0,2024.0
+1701.0,No,Travel_Rarely,Research & Development,1-3 yrs,Research Scientist,Very High,2929,Low,3.0,Better,10.0,3.0,2021.0
+1702.0,Yes,Travel_Rarely,Sales,5+ yrs,Sales Representative,Very High,2275,High,2.0,Better,3.0,3.0,2018.0
+1703.0,No,Travel_Rarely,Research & Development,5+ yrs,Healthcare Representative,Very High,7879,Low,2.0,Better,8.0,10.0,2012.0
+1704.0,No,Travel_Frequently,Research & Development,0-1 yrs,Research Scientist,Very High,4930,Medium,2.0,Best,5.0,10.0,2018.0
+1706.0,No,Travel_Rarely,Sales,1-3 yrs,Sales Executive,Very High,7847,Low,3.0,Better,10.0,1.0,2018.0
+1707.0,No,Travel_Rarely,Research & Development,1-3 yrs,Research Scientist,High,4401,Medium,1.0,Better,5.0,8.0,2024.0
+1708.0,No,Travel_Rarely,Sales,0-1 yrs,Sales Executive,High,9241,Medium,3.0,Better,10.0,2.0,2024.0
+1709.0,No,Travel_Rarely,Research & Development,5+ yrs,Laboratory Technician,High,2974,High,2.0,Better,5.0,4.0,2013.0
+1710.0,No,Travel_Rarely,Sales,0-1 yrs,Sales Representative,Very High,4502,High,2.0,Good,13.0,3.0,2012.0
+1712.0,No,Non-Travel,Research & Development,5+ yrs,Healthcare Representative,High,10748,Low,3.0,Good,23.0,4.0,2010.0
+1714.0,Yes,Travel_Rarely,Human Resources,5+ yrs,Human Resources,High,1555,Low,2.0,Better,1.0,8.0,2023.0
+1716.0,Yes,Travel_Frequently,Sales,1-3 yrs,Sales Executive,High,12936,Low,3.0,Bad,23.0,1.0,2022.0
+1718.0,No,Travel_Rarely,Research & Development,5+ yrs,Laboratory Technician,High,2305,Medium,3.0,Best,3.0,4.0,2015.0
+1719.0,No,Travel_Rarely,Research & Development,1-3 yrs,Research Director,Medium,16704,Medium,2.0,Better,21.0,2.0,2014.0
+1720.0,No,Travel_Frequently,Research & Development,1-3 yrs,Research Scientist,High,3433,High,3.0,Good,5.0,10.0,2019.0
+1721.0,No,Travel_Rarely,Research & Development,0-1 yrs,Laboratory Technician,High,3477,Low,2.0,Best,5.0,2.0,2025.0
+1722.0,No,Non-Travel,Human Resources,1-3 yrs,Human Resources,Medium,6430,Medium,4.0,Better,3.0,2.0,2008.0
+1724.0,No,Travel_Rarely,Research & Development,0-1 yrs,Manufacturing Director,Low,6516,Medium,3.0,Better,1.0,5.0,2012.0
+1725.0,No,Travel_Rarely,Research & Development,0-1 yrs,Laboratory Technician,Low,3907,Low,2.0,Best,6.0,3.0,2008.0
+1727.0,No,Travel_Rarely,Research & Development,5+ yrs,Healthcare Representative,Medium,5562,Medium,3.0,Better,10.0,3.0,2008.0
+1728.0,No,Travel_Rarely,Research & Development,1-3 yrs,Manufacturing Director,High,6883,Low,3.0,Better,7.0,7.0,2026.0
+1729.0,No,Travel_Rarely,Research & Development,5+ yrs,Research Scientist,Very High,2862,Medium,2.0,Good,10.0,10.0,2019.0
+1731.0,No,Non-Travel,Sales,0-1 yrs,Sales Executive,Medium,4978,High,3.0,Bad,1.0,8.0,2021.0
+1732.0,No,Travel_Rarely,Sales,5+ yrs,Sales Executive,Very High,10368,High,5.0,Good,10.0,8.0,2025.0
+1733.0,Yes,Travel_Rarely,Sales,5+ yrs,Sales Executive,Low,6134,High,3.0,Better,2.0,7.0,2021.0
+1734.0,Yes,Travel_Rarely,Sales,0-1 yrs,Sales Executive,Medium,6735,Medium,2.0,Better,0.0,10.0,2018.0
+1735.0,No,Travel_Rarely,Research & Development,5+ yrs,Laboratory Technician,Medium,3295,Low,3.0,Bad,3.0,6.0,2009.0
+1736.0,No,Travel_Frequently,Research & Development,0-1 yrs,Manufacturing Director,Very High,5238,Low,3.0,Good,5.0,10.0,2025.0
+1737.0,No,Non-Travel,Research & Development,5+ yrs,Laboratory Technician,Very High,6472,Low,2.0,Better,9.0,6.0,2021.0
+1739.0,No,Travel_Rarely,Sales,0-1 yrs,Sales Executive,High,9610,Medium,2.0,Bad,4.0,3.0,2007.0
+1740.0,No,Travel_Rarely,Sales,5+ yrs,Manager,Medium,19833,Medium,3.0,Good,21.0,10.0,2008.0
+1744.0,No,Travel_Rarely,Human Resources,1-3 yrs,Human Resources,High,9756,Medium,2.0,Best,5.0,7.0,2010.0
+1745.0,No,Travel_Frequently,Research & Development,5+ yrs,Research Scientist,Low,4968,High,2.0,Better,9.0,8.0,2008.0
+1746.0,No,Travel_Frequently,Human Resources,1-3 yrs,Human Resources,Very High,2145,High,2.0,Better,2.0,2.0,2007.0
+1747.0,Yes,Travel_Frequently,Human Resources,1-3 yrs,Human Resources,Very High,2180,High,0.0,Good,4.0,10.0,2023.0
+1749.0,No,Travel_Rarely,Sales,5+ yrs,Sales Executive,High,8346,Medium,3.0,Better,5.0,1.0,2024.0
+1751.0,No,Travel_Rarely,Research & Development,0-1 yrs,Research Scientist,Very High,3445,Medium,5.0,Good,6.0,5.0,2016.0
+1752.0,Yes,Travel_Rarely,Sales,1-3 yrs,Sales Representative,Medium,2760,High,3.0,Better,2.0,5.0,2025.0
+1753.0,No,Travel_Frequently,Research & Development,5+ yrs,Healthcare Representative,High,6294,High,5.0,Best,3.0,6.0,2024.0
+1754.0,No,Travel_Rarely,Sales,0-1 yrs,Sales Executive,Low,7140,Medium,2.0,Better,7.0,3.0,2006.0
+1755.0,No,Travel_Rarely,Research & Development,1-3 yrs,Research Scientist,Very High,2932,High,3.0,Better,5.0,10.0,2010.0
+1756.0,No,Non-Travel,Sales,1-3 yrs,Sales Executive,Medium,5147,Medium,2.0,Good,11.0,9.0,2015.0
+1757.0,No,Travel_Rarely,Sales,1-3 yrs,Sales Executive,Very High,4507,Low,1.0,Best,5.0,6.0,2007.0
+1758.0,Yes,Travel_Rarely,Sales,0-1 yrs,Sales Executive,Low,8564,Medium,2.0,Good,0.0,3.0,2015.0
+1760.0,No,Travel_Frequently,Research & Development,5+ yrs,Laboratory Technician,Medium,2468,High,4.0,Good,6.0,9.0,2015.0
+1761.0,Yes,Travel_Rarely,Sales,5+ yrs,Sales Executive,High,8161,High,2.0,Better,1.0,2.0,2006.0
+1762.0,No,Travel_Rarely,Research & Development,1-3 yrs,Research Scientist,Low,2109,Medium,2.0,Better,1.0,4.0,2024.0
+1763.0,No,Travel_Rarely,Research & Development,5+ yrs,Healthcare Representative,High,5294,Medium,3.0,Better,7.0,3.0,2008.0
+1764.0,No,Non-Travel,Research & Development,0-1 yrs,Research Scientist,Medium,2718,Low,3.0,Better,7.0,7.0,2024.0
+1766.0,No,Travel_Rarely,Research & Development,5+ yrs,Healthcare Representative,Very High,5811,High,2.0,Better,1.0,6.0,2023.0
+1767.0,Yes,Travel_Frequently,Research & Development,1-3 yrs,Research Scientist,High,2437,Medium,4.0,Better,1.0,2.0,2023.0
+1768.0,No,Travel_Rarely,Research & Development,1-3 yrs,Laboratory Technician,Medium,2766,High,6.0,Good,5.0,1.0,2006.0
+1770.0,No,Travel_Rarely,Research & Development,1-3 yrs,Research Director,Low,19038,Low,2.0,Better,1.0,5.0,2020.0
+1771.0,No,Non-Travel,Research & Development,1-3 yrs,Research Scientist,Medium,3055,High,2.0,Good,9.0,7.0,2017.0
+1772.0,No,Travel_Rarely,Research & Development,0-1 yrs,Laboratory Technician,Low,2289,Low,2.0,Better,5.0,4.0,2010.0
+1774.0,No,Non-Travel,Sales,1-3 yrs,Sales Executive,High,4001,High,3.0,Better,15.0,7.0,2009.0
+1775.0,No,Non-Travel,Research & Development,0-1 yrs,Manufacturing Director,High,12965,Low,2.0,Good,3.0,2.0,2012.0
+1778.0,No,Travel_Rarely,Human Resources,5+ yrs,Human Resources,Very High,3539,High,5.0,Better,9.0,9.0,2024.0
+1779.0,No,Travel_Rarely,Sales,0-1 yrs,Sales Executive,Very High,6029,High,3.0,Better,2.0,6.0,2025.0
+1780.0,Yes,Travel_Rarely,Sales,5+ yrs,Sales Representative,Medium,2679,Medium,3.0,Better,1.0,5.0,2024.0
+1782.0,No,Travel_Rarely,Research & Development,0-1 yrs,Laboratory Technician,High,3702,Medium,3.0,Better,5.0,8.0,2019.0
+1783.0,Yes,Travel_Rarely,Research & Development,0-1 yrs,Laboratory Technician,Low,2398,Low,6.0,Better,1.0,7.0,2005.0
+1784.0,No,Travel_Rarely,Sales,5+ yrs,Sales Executive,Very High,5468,Medium,3.0,Better,12.0,8.0,2011.0
+1786.0,No,Travel_Rarely,Research & Development,0-1 yrs,Manager,High,13116,High,2.0,Better,2.0,7.0,2007.0
+1787.0,No,Travel_Rarely,Sales,5+ yrs,Sales Executive,Medium,4189,Low,2.0,Better,5.0,10.0,2025.0
+1789.0,No,Travel_Rarely,Research & Development,0-1 yrs,Research Director,Very High,19328,High,3.0,Better,2.0,4.0,2025.0
+1790.0,No,Travel_Rarely,Research & Development,1-3 yrs,Healthcare Representative,Low,8321,Medium,1.0,Better,12.0,7.0,2013.0
+1792.0,Yes,Travel_Frequently,Research & Development,0-1 yrs,Research Scientist,Medium,2342,Low,2.0,Good,5.0,6.0,2025.0
+1794.0,No,Travel_Rarely,Human Resources,1-3 yrs,Human Resources,Medium,4071,Medium,4.0,Good,10.0,2.0,2005.0
+1797.0,Yes,Travel_Rarely,Sales,5+ yrs,Sales Executive,Very High,5813,Low,2.0,Better,10.0,8.0,2026.0
+1798.0,No,Travel_Rarely,Research & Development,1-3 yrs,Research Scientist,Low,3143,High,1.0,Better,10.0,4.0,2006.0
+1799.0,No,Travel_Rarely,Research & Development,5+ yrs,Research Scientist,Very High,2044,High,6.0,Best,5.0,8.0,2025.0
+1800.0,No,Travel_Rarely,Research & Development,5+ yrs,Research Director,High,13464,High,3.0,Better,4.0,5.0,2009.0
+1801.0,No,Non-Travel,Sales,5+ yrs,Sales Executive,Medium,7991,High,3.0,Better,2.0,5.0,2006.0
+1802.0,No,Travel_Rarely,Research & Development,1-3 yrs,Laboratory Technician,Low,3377,Low,5.0,Good,4.0,2.0,2017.0
+1803.0,No,Travel_Rarely,Research & Development,0-1 yrs,Healthcare Representative,Low,5538,Low,2.0,Good,0.0,8.0,2011.0
+1804.0,No,Non-Travel,Research & Development,5+ yrs,Manufacturing Director,Very High,5762,Low,6.0,Better,7.0,6.0,2018.0
+1805.0,No,Non-Travel,Human Resources,0-1 yrs,Human Resources,Medium,2592,Medium,3.0,Better,11.0,4.0,2025.0
+1807.0,Yes,Travel_Frequently,Research & Development,1-3 yrs,Laboratory Technician,Low,5346,Low,3.0,Good,7.0,1.0,2006.0
+1809.0,Yes,Travel_Rarely,Research & Development,0-1 yrs,Manufacturing Director,Low,4213,High,4.0,Bad,10.0,8.0,2013.0
+1812.0,No,Travel_Frequently,Sales,0-1 yrs,Sales Executive,Very High,4127,Low,6.0,Better,2.0,9.0,2018.0
+1813.0,No,Non-Travel,Research & Development,0-1 yrs,Research Scientist,High,2438,Low,2.0,Good,3.0,5.0,2006.0
+1814.0,No,Travel_Rarely,Research & Development,1-3 yrs,Healthcare Representative,Medium,6870,Low,3.0,Bad,3.0,10.0,2016.0
+1815.0,No,Travel_Rarely,Sales,1-3 yrs,Sales Executive,High,10447,Medium,3.0,Best,22.0,3.0,2020.0
+1816.0,No,Travel_Rarely,Research & Development,0-1 yrs,Manufacturing Director,High,9667,High,3.0,Better,7.0,10.0,2017.0
+1818.0,Yes,Travel_Rarely,Human Resources,1-3 yrs,Human Resources,Medium,2148,High,3.0,Better,5.0,10.0,2018.0
+1821.0,Yes,Travel_Rarely,Research & Development,0-1 yrs,Healthcare Representative,Medium,8926,Medium,2.0,Best,9.0,5.0,2025.0
+1822.0,No,Travel_Rarely,Research & Development,5+ yrs,Healthcare Representative,Very High,6513,Low,3.0,Better,5.0,2.0,2013.0
+1823.0,No,Travel_Rarely,Sales,5+ yrs,Sales Executive,High,6799,High,5.0,Better,10.0,6.0,2019.0
+1824.0,No,Non-Travel,Sales,5+ yrs,Manager,Medium,16291,Low,0.0,Good,16.0,7.0,2009.0
+1826.0,No,Travel_Rarely,Research & Development,0-1 yrs,Laboratory Technician,High,2705,Low,2.0,Best,5.0,7.0,2017.0
+1827.0,No,Travel_Rarely,Research & Development,5+ yrs,Manufacturing Director,Medium,10333,Low,4.0,Better,22.0,5.0,2013.0
+1829.0,No,Travel_Rarely,Research & Development,0-1 yrs,Healthcare Representative,Low,4448,High,3.0,Better,7.0,5.0,2022.0
+1830.0,No,Travel_Rarely,Research & Development,1-3 yrs,Research Scientist,Very High,6854,Medium,2.0,Good,7.0,4.0,2013.0
+1833.0,No,Travel_Frequently,Sales,0-1 yrs,Sales Executive,Low,9637,Low,3.0,Better,3.0,9.0,2019.0
+1834.0,No,Travel_Rarely,Research & Development,1-3 yrs,Research Scientist,Low,3591,Medium,3.0,Better,3.0,10.0,2012.0
+1835.0,No,Travel_Rarely,Sales,1-3 yrs,Sales Representative,Very High,5405,Low,4.0,Good,4.0,9.0,2012.0
+1836.0,No,Travel_Rarely,Sales,0-1 yrs,Sales Executive,Very High,4684,Low,4.0,Better,5.0,1.0,2016.0
+1837.0,No,Travel_Frequently,Research & Development,1-3 yrs,Research Director,High,15787,Medium,3.0,Better,2.0,5.0,2015.0
+1839.0,No,Non-Travel,Research & Development,1-3 yrs,Research Scientist,High,1514,Low,4.0,Bad,0.0,7.0,2020.0
+1842.0,Yes,Travel_Rarely,Human Resources,0-1 yrs,Human Resources,Low,2956,Low,4.0,Better,1.0,7.0,2016.0
+1844.0,Yes,Travel_Rarely,Human Resources,5+ yrs,Human Resources,Low,2335,Low,3.0,Better,2.0,8.0,2016.0
+1845.0,No,Non-Travel,Sales,1-3 yrs,Sales Executive,High,5154,Medium,3.0,Best,8.0,8.0,2010.0
+1847.0,No,Travel_Rarely,Research & Development,5+ yrs,Research Scientist,Medium,6962,Low,2.0,Better,1.0,9.0,2008.0
+1849.0,No,Travel_Frequently,Sales,1-3 yrs,Sales Executive,Very High,5675,High,5.0,Better,7.0,8.0,2017.0
+1850.0,No,Travel_Frequently,Research & Development,1-3 yrs,Laboratory Technician,Very High,2379,Low,3.0,Good,5.0,7.0,2009.0
+1852.0,No,Travel_Frequently,Research & Development,5+ yrs,Laboratory Technician,Very High,3812,High,3.0,Best,11.0,2.0,2023.0
+1853.0,No,Travel_Frequently,Sales,5+ yrs,Sales Executive,Very High,4648,Low,2.0,Best,0.0,9.0,2016.0
+1854.0,No,Non-Travel,Research & Development,0-1 yrs,Research Scientist,High,2936,Medium,1.0,Good,6.0,8.0,2025.0
+1856.0,No,Travel_Rarely,Research & Development,0-1 yrs,Laboratory Technician,High,2105,High,2.0,Better,2.0,7.0,2012.0
+1857.0,No,Travel_Rarely,Research & Development,5+ yrs,Manufacturing Director,Very High,8578,High,4.0,Good,9.0,10.0,2006.0
+1858.0,No,Non-Travel,Human Resources,5+ yrs,Human Resources,Very High,2706,High,2.0,Better,3.0,1.0,2020.0
+1859.0,No,Travel_Rarely,Research & Development,1-3 yrs,Healthcare Representative,High,6384,Medium,3.0,Better,7.0,4.0,2012.0
+1860.0,No,Travel_Rarely,Research & Development,5+ yrs,Laboratory Technician,High,3968,Low,3.0,Better,0.0,3.0,2021.0
+1862.0,Yes,Travel_Rarely,Sales,5+ yrs,Sales Executive,Medium,9907,Low,3.0,Good,2.0,1.0,2024.0
+1863.0,No,Travel_Rarely,Sales,5+ yrs,Sales Executive,Low,13225,Medium,5.0,Better,19.0,6.0,2020.0
+1864.0,No,Travel_Rarely,Sales,0-1 yrs,Sales Representative,High,3540,High,5.0,Better,9.0,10.0,2013.0
+1865.0,No,Travel_Rarely,Human Resources,1-3 yrs,Human Resources,Medium,2804,Low,3.0,Better,1.0,2.0,2016.0
+1866.0,No,Travel_Rarely,Research & Development,5+ yrs,Manager,High,19392,High,2.0,Better,16.0,1.0,2005.0
+1867.0,No,Travel_Rarely,Research & Development,5+ yrs,Research Director,Medium,19665,High,3.0,Better,22.0,1.0,2012.0
+1868.0,Yes,Travel_Frequently,Research & Development,5+ yrs,Research Scientist,Very High,2439,Medium,3.0,Good,1.0,2.0,2020.0
+1869.0,Yes,Travel_Rarely,Sales,5+ yrs,Sales Executive,Medium,7314,High,2.0,Better,8.0,6.0,2018.0
+1870.0,No,Travel_Frequently,Research & Development,1-3 yrs,Research Scientist,Low,4774,High,2.0,Good,7.0,8.0,2025.0
+1871.0,No,Travel_Rarely,Research & Development,1-3 yrs,Research Scientist,Very High,3902,Low,2.0,Better,2.0,10.0,2018.0
+1873.0,No,Travel_Rarely,Research & Development,0-1 yrs,Research Scientist,Very High,2662,High,2.0,Best,5.0,2.0,2024.0
+1875.0,No,Travel_Rarely,Sales,1-3 yrs,Sales Representative,Medium,2856,Medium,3.0,Better,1.0,5.0,2006.0
+1876.0,Yes,Travel_Rarely,Sales,0-1 yrs,Sales Representative,Very High,1081,High,3.0,Good,1.0,5.0,2026.0
+1878.0,Yes,Travel_Rarely,Research & Development,0-1 yrs,Research Scientist,Medium,2472,Medium,2.0,Better,1.0,6.0,2020.0
+1880.0,No,Travel_Rarely,Sales,0-1 yrs,Sales Executive,High,5673,High,4.0,Better,10.0,4.0,2005.0
+1881.0,No,Travel_Rarely,Research & Development,0-1 yrs,Laboratory Technician,High,4197,Low,2.0,Better,10.0,6.0,2005.0
+1882.0,No,Travel_Rarely,Sales,1-3 yrs,Sales Executive,Very High,9713,Low,3.0,Better,5.0,3.0,2013.0
+1883.0,No,Travel_Rarely,Research & Development,1-3 yrs,Laboratory Technician,Low,2062,Medium,2.0,Better,3.0,5.0,2021.0
+1885.0,No,Travel_Rarely,Research & Development,0-1 yrs,Research Scientist,Low,4284,High,2.0,Better,5.0,7.0,2009.0
+1886.0,No,Travel_Rarely,Research & Development,0-1 yrs,Manufacturing Director,Medium,4788,Medium,2.0,Better,3.0,2.0,2014.0
+1888.0,No,Travel_Rarely,Research & Development,5+ yrs,Manufacturing Director,Very High,5906,High,2.0,Good,9.0,2.0,2006.0
+1890.0,No,Travel_Frequently,Human Resources,5+ yrs,Human Resources,Very High,3886,High,2.0,Good,10.0,1.0,2013.0
+1892.0,No,Travel_Rarely,Research & Development,1-3 yrs,Manager,Low,16823,High,3.0,Better,19.0,5.0,2012.0
+1893.0,No,Travel_Rarely,Research & Development,5+ yrs,Research Scientist,High,2933,High,3.0,Good,1.0,10.0,2024.0
+1898.0,No,Travel_Rarely,Sales,0-1 yrs,Sales Executive,High,6500,High,5.0,Good,8.0,4.0,2010.0
+1900.0,No,Travel_Frequently,Research & Development,0-1 yrs,Manager,Very High,17174,Medium,3.0,Better,22.0,8.0,2013.0
+1903.0,No,Travel_Rarely,Research & Development,5+ yrs,Healthcare Representative,Low,5033,Medium,5.0,Better,2.0,3.0,2017.0
+1905.0,Yes,Non-Travel,Research & Development,5+ yrs,Research Scientist,Low,2307,Low,2.0,Better,5.0,10.0,2009.0
+1907.0,Yes,Travel_Rarely,Research & Development,1-3 yrs,Laboratory Technician,Very High,2587,Low,3.0,Better,4.0,10.0,2018.0
+1908.0,No,Travel_Rarely,Sales,5+ yrs,Sales Executive,Medium,5507,High,1.0,Bad,4.0,5.0,2010.0
+1909.0,No,Travel_Rarely,Sales,1-3 yrs,Sales Executive,Medium,4393,High,3.0,Better,5.0,10.0,2008.0
+1911.0,No,Travel_Rarely,Research & Development,5+ yrs,Research Director,Low,13348,Medium,3.0,Best,13.0,1.0,2008.0
+1912.0,No,Travel_Rarely,Sales,1-3 yrs,Sales Executive,Very High,6583,Medium,2.0,Better,5.0,5.0,2021.0
+1915.0,No,Travel_Rarely,Sales,0-1 yrs,Sales Executive,Very High,8103,Low,3.0,Good,4.0,3.0,2015.0
+1916.0,No,Travel_Rarely,Research & Development,1-3 yrs,Laboratory Technician,High,3978,Medium,0.0,Good,2.0,5.0,2023.0
+1918.0,No,Travel_Frequently,Research & Development,0-1 yrs,Laboratory Technician,Very High,2544,Medium,3.0,Better,7.0,6.0,2023.0
+1922.0,No,Travel_Frequently,Research & Development,5+ yrs,Healthcare Representative,High,5399,High,3.0,Better,4.0,10.0,2016.0
+1924.0,No,Travel_Rarely,Sales,5+ yrs,Sales Executive,High,5487,Medium,2.0,Good,10.0,1.0,2014.0
+1927.0,No,Travel_Frequently,Sales,1-3 yrs,Sales Executive,Very High,6834,High,2.0,Better,7.0,7.0,2020.0
+1928.0,Yes,Travel_Frequently,Sales,5+ yrs,Sales Representative,Low,1091,Low,3.0,Better,1.0,1.0,2020.0
+1929.0,No,Non-Travel,Sales,0-1 yrs,Sales Executive,High,5736,Low,1.0,Better,3.0,3.0,2010.0
+1931.0,No,Travel_Rarely,Research & Development,0-1 yrs,Research Scientist,Medium,2226,Medium,3.0,Good,5.0,8.0,2006.0
+1932.0,No,Travel_Frequently,Research & Development,1-3 yrs,Research Scientist,Very High,5747,High,3.0,Better,15.0,6.0,2023.0
+1933.0,Yes,Travel_Rarely,Sales,0-1 yrs,Sales Executive,High,9854,High,0.0,Better,2.0,2.0,2024.0
+1934.0,No,Non-Travel,Research & Development,1-3 yrs,Research Scientist,Medium,5467,Medium,4.0,Best,8.0,1.0,2014.0
+1935.0,No,Travel_Rarely,Sales,5+ yrs,Sales Executive,Low,5380,Low,3.0,Better,0.0,7.0,2025.0
+1936.0,No,Travel_Rarely,Research & Development,5+ yrs,Manufacturing Director,Low,5151,High,3.0,Better,10.0,5.0,2012.0
+1937.0,No,Travel_Frequently,Research & Development,0-1 yrs,Research Scientist,Medium,2133,High,3.0,Better,20.0,7.0,2014.0
+1938.0,No,Travel_Rarely,Sales,5+ yrs,Manager,Very High,17875,High,2.0,Good,1.0,7.0,2020.0
+1939.0,Yes,Travel_Frequently,Research & Development,1-3 yrs,Research Scientist,High,2432,High,2.0,Better,4.0,3.0,2016.0
+1940.0,No,Travel_Rarely,Research & Development,1-3 yrs,Research Scientist,Very High,4771,High,0.0,Best,5.0,7.0,2022.0
+1941.0,No,Travel_Frequently,Research & Development,0-1 yrs,Research Director,Very High,19161,Low,3.0,Better,5.0,4.0,2022.0
+1943.0,No,Travel_Rarely,Sales,0-1 yrs,Sales Executive,Very High,5087,Low,4.0,Better,0.0,1.0,2012.0
+1944.0,Yes,Travel_Frequently,Human Resources,0-1 yrs,Human Resources,Medium,2863,Medium,2.0,Better,1.0,3.0,2011.0
+1945.0,No,Travel_Rarely,Sales,1-3 yrs,Sales Executive,Low,5561,High,2.0,Bad,5.0,1.0,2010.0
+1947.0,No,Non-Travel,Research & Development,0-1 yrs,Research Scientist,High,2144,High,3.0,Good,5.0,6.0,2022.0
+1948.0,No,Non-Travel,Research & Development,1-3 yrs,Research Scientist,Low,3065,Medium,3.0,Best,4.0,1.0,2024.0
+1949.0,No,Non-Travel,Research & Development,1-3 yrs,Laboratory Technician,Medium,2810,High,3.0,Better,5.0,2.0,2018.0
+1950.0,No,Travel_Rarely,Sales,0-1 yrs,Sales Executive,Very High,9888,High,3.0,Good,14.0,6.0,2020.0
+1951.0,No,Travel_Rarely,Sales,0-1 yrs,Sales Executive,High,8628,Medium,2.0,Good,8.0,9.0,2024.0
+1952.0,No,Travel_Rarely,Research & Development,1-3 yrs,Laboratory Technician,Low,2867,Medium,6.0,Good,7.0,3.0,2024.0
+1954.0,No,Travel_Rarely,Research & Development,1-3 yrs,Healthcare Representative,Low,5373,Medium,5.0,Good,5.0,8.0,2026.0
+1955.0,No,Non-Travel,Research & Development,1-3 yrs,Healthcare Representative,Very High,6667,High,6.0,Better,5.0,7.0,2018.0
+1956.0,No,Travel_Frequently,Research & Development,0-1 yrs,Research Scientist,Low,5003,High,6.0,Better,10.0,6.0,2005.0
+1960.0,Yes,Travel_Rarely,Research & Development,1-3 yrs,Laboratory Technician,Very High,2367,High,2.0,Good,4.0,6.0,2022.0
+1961.0,No,Travel_Rarely,Sales,1-3 yrs,Sales Representative,Low,2858,Low,3.0,Good,1.0,10.0,2023.0
+1962.0,No,Travel_Rarely,Sales,1-3 yrs,Sales Executive,Very High,5204,Low,2.0,Better,10.0,9.0,2010.0
+1965.0,No,Travel_Rarely,Sales,0-1 yrs,Sales Executive,Very High,4105,High,5.0,Better,7.0,1.0,2017.0
+1966.0,No,Travel_Rarely,Research & Development,5+ yrs,Manufacturing Director,Very High,9679,Low,1.0,Better,1.0,7.0,2020.0
+1967.0,Yes,Travel_Frequently,Sales,5+ yrs,Sales Executive,Very High,5617,High,4.0,Better,10.0,7.0,2015.0
+1968.0,Yes,Travel_Rarely,Sales,1-3 yrs,Sales Executive,Low,10448,Low,2.0,Good,2.0,5.0,2017.0
+1969.0,No,Travel_Rarely,Research & Development,5+ yrs,Research Scientist,High,2897,High,6.0,Good,4.0,10.0,2024.0
+1970.0,No,Travel_Frequently,Research & Development,0-1 yrs,Healthcare Representative,High,5968,High,2.0,Better,9.0,3.0,2024.0
+1971.0,No,Travel_Rarely,Research & Development,1-3 yrs,Healthcare Representative,High,7510,Medium,1.0,Better,10.0,9.0,2017.0
+1972.0,No,Travel_Frequently,Human Resources,1-3 yrs,Human Resources,Medium,2991,High,2.0,Better,6.0,2.0,2018.0
+1973.0,No,Travel_Rarely,Human Resources,5+ yrs,Manager,Medium,19636,Medium,0.0,Better,10.0,7.0,2024.0
+1974.0,No,Travel_Rarely,Research & Development,5+ yrs,Laboratory Technician,Very High,1129,High,4.0,Better,1.0,3.0,2012.0
+1975.0,No,Travel_Rarely,Sales,0-1 yrs,Sales Executive,Low,13341,Medium,3.0,Better,20.0,1.0,2009.0
+1976.0,No,Non-Travel,Research & Development,5+ yrs,Research Scientist,High,4332,Low,2.0,Better,20.0,2.0,2005.0
+1979.0,No,Non-Travel,Research & Development,1-3 yrs,Research Director,High,11031,Medium,2.0,Best,11.0,5.0,2017.0
+1980.0,No,Travel_Rarely,Research & Development,0-1 yrs,Manufacturing Director,Low,4440,Low,3.0,Better,5.0,10.0,2009.0
+1981.0,No,Travel_Rarely,Research & Development,1-3 yrs,Healthcare Representative,High,4617,Low,2.0,Good,4.0,9.0,2022.0
+1982.0,No,Travel_Rarely,Research & Development,1-3 yrs,Laboratory Technician,Very High,2647,High,6.0,Best,5.0,5.0,2024.0
+1985.0,No,Travel_Frequently,Research & Development,1-3 yrs,Laboratory Technician,High,6323,Low,2.0,Best,10.0,1.0,2012.0
+1986.0,No,Travel_Rarely,Sales,0-1 yrs,Sales Executive,Medium,5677,Medium,4.0,Better,11.0,5.0,2012.0
+1987.0,No,Travel_Rarely,Human Resources,5+ yrs,Human Resources,Medium,2187,Medium,3.0,Better,2.0,5.0,2005.0
+1989.0,No,Travel_Rarely,Research & Development,0-1 yrs,Laboratory Technician,Medium,3748,Medium,6.0,Good,12.0,6.0,2017.0
+1992.0,No,Travel_Rarely,Research & Development,5+ yrs,Laboratory Technician,High,3977,Medium,2.0,Good,2.0,3.0,2015.0
+1993.0,No,Travel_Rarely,Research & Development,0-1 yrs,Healthcare Representative,High,8633,High,3.0,Better,17.0,5.0,2017.0
+1994.0,No,Non-Travel,Research & Development,5+ yrs,Laboratory Technician,High,2008,Medium,2.0,Good,1.0,3.0,2019.0
+1995.0,No,Travel_Rarely,Sales,0-1 yrs,Sales Executive,Medium,4440,High,3.0,Better,15.0,4.0,2018.0
+1996.0,No,Travel_Rarely,Sales,0-1 yrs,Sales Representative,High,3067,Low,1.0,Better,2.0,3.0,2025.0
+1997.0,No,Travel_Frequently,Research & Development,0-1 yrs,Manufacturing Director,High,5321,High,1.0,Better,8.0,8.0,2026.0
+1998.0,No,Travel_Rarely,Research & Development,1-3 yrs,Research Scientist,Low,5410,Low,3.0,Good,4.0,8.0,2018.0
+1999.0,No,Travel_Rarely,Research & Development,0-1 yrs,Research Scientist,Very High,2782,High,3.0,Better,5.0,2.0,2019.0
+2000.0,No,Non-Travel,Research & Development,0-1 yrs,Research Director,Medium,11957,High,3.0,Bad,13.0,1.0,2021.0
+2003.0,No,Travel_Rarely,Research & Development,1-3 yrs,Laboratory Technician,High,2660,Medium,3.0,Better,2.0,8.0,2023.0
+2007.0,No,Travel_Rarely,Research & Development,5+ yrs,Research Scientist,High,3375,High,2.0,Best,3.0,2.0,2009.0
+2008.0,No,Travel_Rarely,Research & Development,0-1 yrs,Research Scientist,High,5098,High,5.0,Better,10.0,5.0,2021.0
+2009.0,No,Travel_Rarely,Research & Development,0-1 yrs,Healthcare Representative,Very High,4878,High,6.0,Better,9.0,2.0,2009.0
+2010.0,No,Travel_Rarely,Research & Development,1-3 yrs,Laboratory Technician,Medium,2837,Medium,3.0,Better,6.0,3.0,2016.0
+2012.0,No,Travel_Rarely,Research & Development,0-1 yrs,Laboratory Technician,Very High,2406,Low,3.0,Good,1.0,6.0,2010.0
+2013.0,No,Travel_Rarely,Sales,0-1 yrs,Sales Representative,Medium,2269,Medium,2.0,Better,2.0,2.0,2011.0
+2014.0,No,Travel_Rarely,Research & Development,1-3 yrs,Research Scientist,Very High,4108,Medium,2.0,Better,7.0,2.0,2026.0
+2015.0,No,Travel_Rarely,Research & Development,0-1 yrs,Research Director,High,13206,High,3.0,Better,18.0,6.0,2019.0
+2016.0,No,Travel_Rarely,Sales,1-3 yrs,Sales Executive,Very High,10422,High,3.0,Better,14.0,6.0,2014.0
+2017.0,No,Travel_Rarely,Research & Development,1-3 yrs,Research Director,Very High,13744,Low,2.0,Better,16.0,4.0,2022.0
+2018.0,No,Travel_Rarely,Sales,0-1 yrs,Sales Executive,High,4907,High,3.0,Good,5.0,6.0,2017.0
+2019.0,No,Non-Travel,Sales,0-1 yrs,Sales Representative,Very High,3482,Medium,3.0,Good,9.0,9.0,2007.0
+2020.0,No,Travel_Rarely,Research & Development,0-1 yrs,Research Scientist,Very High,2436,High,2.0,Better,4.0,4.0,2013.0
+2021.0,No,Travel_Rarely,Sales,0-1 yrs,Sales Representative,Low,2380,Medium,6.0,Better,2.0,4.0,2005.0
+2022.0,No,Non-Travel,Research & Development,0-1 yrs,Manager,Very High,19431,Low,3.0,Good,6.0,1.0,2014.0
+2023.0,Yes,Travel_Frequently,Sales,5+ yrs,Sales Representative,Low,1790,High,3.0,Good,1.0,1.0,2016.0
+2024.0,No,Travel_Rarely,Sales,5+ yrs,Sales Executive,Very High,7644,High,2.0,Better,9.0,1.0,2018.0
+2025.0,No,Travel_Frequently,Research & Development,0-1 yrs,Manufacturing Director,Medium,5131,High,3.0,Better,4.0,5.0,2022.0
+2026.0,No,Non-Travel,Research & Development,1-3 yrs,Healthcare Representative,High,6306,High,2.0,Good,13.0,5.0,2014.0
+2027.0,Yes,Travel_Rarely,Research & Development,1-3 yrs,Research Scientist,Very High,4787,High,3.0,Best,2.0,6.0,2026.0
+2031.0,No,Travel_Rarely,Research & Development,5+ yrs,Manager,High,18880,Medium,2.0,Good,22.0,6.0,2026.0
+2032.0,Yes,Travel_Rarely,Research & Development,1-3 yrs,Laboratory Technician,High,2339,High,4.0,Bad,10.0,1.0,2021.0
+2034.0,No,Travel_Rarely,Research & Development,5+ yrs,Manufacturing Director,Medium,13570,High,3.0,Better,20.0,6.0,2019.0
+2035.0,No,Travel_Rarely,Sales,1-3 yrs,Sales Executive,High,6712,High,2.0,Better,8.0,5.0,2023.0
+2036.0,No,Non-Travel,Sales,1-3 yrs,Sales Executive,Very High,5406,Low,4.0,Good,15.0,10.0,2022.0
+2037.0,No,Travel_Rarely,Sales,1-3 yrs,Sales Executive,Medium,8938,Low,5.0,Better,5.0,10.0,2006.0
+2038.0,No,Travel_Rarely,Research & Development,1-3 yrs,Research Scientist,Low,2439,Medium,4.0,Better,4.0,8.0,2008.0
+2040.0,No,Travel_Rarely,Human Resources,0-1 yrs,Human Resources,Very High,8837,Low,2.0,Better,9.0,3.0,2005.0
+2041.0,No,Travel_Rarely,Sales,1-3 yrs,Sales Executive,Very High,5343,High,1.0,Better,10.0,10.0,2022.0
+2044.0,Yes,Travel_Frequently,Sales,1-3 yrs,Sales Executive,High,6728,Low,3.0,Better,6.0,7.0,2017.0
+2045.0,No,Travel_Rarely,Sales,0-1 yrs,Sales Executive,Very High,6652,Medium,2.0,Good,6.0,7.0,2016.0
+2046.0,No,Travel_Rarely,Sales,5+ yrs,Sales Executive,High,4850,Low,3.0,Better,5.0,1.0,2024.0
+2048.0,No,Travel_Rarely,Research & Development,0-1 yrs,Research Scientist,High,2809,Low,2.0,Better,2.0,9.0,2015.0
+2049.0,No,Travel_Frequently,Research & Development,0-1 yrs,Healthcare Representative,High,5689,High,2.0,Best,10.0,3.0,2015.0
+2051.0,No,Travel_Rarely,Research & Development,5+ yrs,Research Scientist,High,2001,Low,2.0,Better,5.0,4.0,2019.0
+2052.0,No,Travel_Rarely,Research & Development,5+ yrs,Research Scientist,Very High,2977,Medium,5.0,Better,4.0,3.0,2018.0
+2053.0,No,Travel_Rarely,Research & Development,5+ yrs,Laboratory Technician,Medium,4025,High,2.0,Better,4.0,7.0,2018.0
+2054.0,No,Travel_Rarely,Research & Development,0-1 yrs,Research Scientist,Low,3785,Medium,3.0,Bad,5.0,3.0,2020.0
+2055.0,Yes,Travel_Rarely,Sales,0-1 yrs,Sales Executive,Low,10854,Medium,3.0,Better,3.0,9.0,2021.0
+2056.0,No,Travel_Rarely,Sales,5+ yrs,Sales Executive,Very High,12031,High,2.0,Good,20.0,6.0,2019.0
+2057.0,No,Non-Travel,Research & Development,0-1 yrs,Manufacturing Director,Low,9936,High,2.0,Better,9.0,10.0,2019.0
+2060.0,No,Travel_Rarely,Sales,5+ yrs,Sales Representative,High,2966,Medium,2.0,Better,4.0,3.0,2026.0
+2061.0,No,Travel_Frequently,Research & Development,1-3 yrs,Laboratory Technician,Very High,2571,Medium,3.0,Better,5.0,3.0,2026.0
+2062.0,No,Travel_Rarely,Research & Development,5+ yrs,Healthcare Representative,Low,9991,Low,5.0,Better,7.0,3.0,2025.0
+2064.0,No,Travel_Rarely,Research & Development,5+ yrs,Manufacturing Director,Medium,6142,High,0.0,Better,6.0,4.0,2013.0
+2065.0,No,Travel_Frequently,Sales,0-1 yrs,Sales Executive,Medium,5390,,3.0,Good,9.0,8.0,2016.0
+2068.0,No,Travel_Rarely,Research & Development,0-1 yrs,Laboratory Technician,High,4404,,3.0,Best,4.0,8.0,2008.0
